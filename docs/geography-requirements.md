@@ -1,0 +1,7 @@
+# Geographical database requirements
+Status: requirements approved in principle; source selection and exact coverage pending.
+Target: approximately 10,000 real cities across Europe and North America; distribution follows geography and logistics importance, not a hard equal quota.
+Each city must have a stable internal identifier, correct name, country, administrative region, validated latitude and longitude, and a short factual description. Preserve original source identifiers, source attribution, original names and provenance. Population with reference year, elevation, IANA timezone and industrial/logistics classifications must be sourced where available; unknown optional values remain null. Never fabricate missing data.
+Coordinate convention: WGS84 decimal degrees, latitude -90 to 90, longitude -180 to 180. Validate country/region association, coordinate plausibility and duplicate source identifiers. Same-name cities are not automatically duplicates.
+Preserve raw source snapshots separately from normalized records; use versioned imports, staging validation, transactional promotion and stable IDs. Do not silently overwrite curated data or delete referenced cities. Record source licenses and retrieval dates. Do not commit large raw datasets or secrets without approval.
+Exact country/region coverage, source licenses, selection criteria, schema and import process require discussion before implementation. Player-facing times remain browser-local; internal timestamps UTC.

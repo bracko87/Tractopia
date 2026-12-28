@@ -11,15 +11,14 @@ try{await pool.query('SELECT 1');cities=(await pool.query("SELECT ci.id,ci.name,
 if(!cities.length)throw Error('No existing cities for '+iso);
 const query=`SELECT DISTINCT ?item ?itemLabel ?type ?typeLabel ?coord ?place WHERE {
  ?country wdt:P297 "${iso}".
- VALUES ?root { wd:Q83405 wd:Q820477 wd:Q15079663 wd:Q44782 }
+ VALUES ?type { wd:Q83405 }
  ?item wdt:P17 ?country; wdt:P31 ?type; wdt:P625 ?coord.
- ?type wdt:P279* ?root.
  OPTIONAL { ?item wdt:P131 ?place. }
  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} ORDER BY ?item LIMIT 500`;
+} LIMIT 500`;
 const endpoint='https://query.wikidata.org/sparql';
 const response=await fetch(endpoint+'?'+new URLSearchParams({query,format:'json'}),{headers:{'User-Agent':'TractopiaGeographyPilot/1.0 (https://github.com/bracko87/Tractopia)','Accept':'application/sparql-results+json'},signal:AbortSignal.timeout(90000)});
-if(!response.ok)throw Error('Wikidata HTTP '+response.status+'; stop and retry later');
+if(!response.ok){const detail=await response.text();throw Error('Wikidata HTTP '+response.status+'; '+detail.slice(0,1200));}
 const raw=Buffer.from(await response.arrayBuffer());const hash=createHash('sha256').update(raw).digest('hex');
 await writeFile(join(dir,hash+'-wikidata-'+iso+'.json'),raw);
 const rows=JSON.parse(raw).results.bindings;

@@ -38,8 +38,8 @@ try{
   if(!name||!/^\d+$/.test(gid||''))throw Error('Malformed region '+code);
   if(iso==='US'&&!new Set('AK AL AR AZ CA CO CT DC DE FL GA IA ID IL IN KS KY LA MA MD ME MI MN MO MS MT NC ND NE NH NJ NM NV NY OH OK OR PA RI SC SD TN TX UT VA VT WA WI WV WY'.split(' ')).has(code.split('.')[1]))continue;
   if(iso==='MX'&&!mexico.has(name)&&!['Baja California','Sonora','Chihuahua','Coahuila','Nuevo Leon','Tamaulipas'].includes(ascii))continue;
-  if(iso==='RU'){review++;continue;}
-  await db.query('INSERT INTO tractopia.regions(country_id,source_code,name) VALUES($1,$2,$3) ON CONFLICT(country_id,source_code) DO NOTHING',[lookup.get(iso),code,name]);regions++;
+  if(iso==='RU')review++;
+  await db.query('INSERT INTO tractopia.regions(country_id,source_code,name,geonames_id,source_batch_id,coverage_status) VALUES($1,$2,$3,$4,$5,$6) ON CONFLICT(country_id,source_code) DO UPDATE SET geonames_id=COALESCE(tractopia.regions.geonames_id,excluded.geonames_id),source_batch_id=COALESCE(tractopia.regions.source_batch_id,excluded.source_batch_id),coverage_status=CASE WHEN tractopia.regions.coverage_status=\'pending_review\' AND excluded.coverage_status=\'included\' THEN excluded.coverage_status ELSE tractopia.regions.coverage_status END',[lookup.get(iso),code,name,gid,inputs['admin1CodesASCII.txt'].batch,iso==='RU'?'pending_review':'included']);regions++;
  }
  const counts=(await db.query("SELECT c.iso2,count(r.id)::int AS count FROM tractopia.countries c LEFT JOIN tractopia.regions r ON r.country_id=c.id GROUP BY c.iso2 ORDER BY c.iso2")).rows;
  for(const [iso,n] of Object.entries({DE:16,US:50,CA:13,MX:6,TR:81})){if(counts.find(c=>c.iso2===iso)?.count!==n)throw Error('Unexpected region count '+iso+': '+JSON.stringify(counts.find(c=>c.iso2===iso)));}

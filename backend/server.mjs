@@ -7,10 +7,11 @@ const server=http.createServer(async(req,res)=>{
  res.setHeader('Content-Type','application/json');
  res.setHeader('Cache-Control','no-store');
  const send=(status,data)=>{res.statusCode=status;res.end(JSON.stringify(data))};
+ const pathname=new URL(req.url,'http://127.0.0.1:8095').pathname;
  if(req.method!=='GET')return send(405,{error:'Method not allowed'});
  try{
- if(req.url==='/health'){await pool.query('SELECT 1');return send(200,{status:'healthy',database:'connected'})}
- if(req.url==='/worlds'){const {rows}=await pool.query('SELECT w.id,w.name,w.currency,c.game_time,c.paused FROM tractopia.worlds w JOIN tractopia.game_clocks c ON c.world_id=w.id ORDER BY w.id');return send(200,{worlds:rows})}
+ if(pathname==='/health'){await pool.query('SELECT 1');return send(200,{status:'healthy',database:'connected'})}
+ if(pathname==='/worlds'){const {rows}=await pool.query('SELECT w.id,w.name,w.currency,c.game_time,c.paused FROM tractopia.worlds w JOIN tractopia.game_clocks c ON c.world_id=w.id ORDER BY w.id');return send(200,{worlds:rows})}
  return send(404,{error:'Not found'});
  }catch{send(503,{status:'unavailable',error:'Database connection or query failed'})}
 });

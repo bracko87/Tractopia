@@ -36,7 +36,7 @@ try{
   const [code,name,ascii,gid]=r;const iso=code.split('.')[0];
   if(!lookup.has(iso))continue;
   if(!name||!/^\d+$/.test(gid||''))throw Error('Malformed region '+code);
-  if(iso==='US'&&(!/^US\.(0[1-9]|[1-4][0-9]|5[0-6])$/.test(code)||name==='Hawaii'))continue;
+  if(iso==='US'&&!new Set('AK AL AR AZ CA CO CT DC DE FL GA IA ID IL IN KS KY LA MA MD ME MI MN MO MS MT NC ND NE NH NJ NM NV NY OH OK OR PA RI SC SD TN TX UT VA VT WA WI WV WY'.split(' ')).has(code.split('.')[1]))continue;
   if(iso==='MX'&&!mexico.has(name)&&!['Baja California','Sonora','Chihuahua','Coahuila','Nuevo Leon','Tamaulipas'].includes(ascii))continue;
   if(iso==='RU'){review++;continue;}
   await db.query('INSERT INTO tractopia.regions(country_id,source_code,name) VALUES($1,$2,$3) ON CONFLICT(country_id,source_code) DO NOTHING',[lookup.get(iso),code,name]);regions++;

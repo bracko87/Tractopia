@@ -17,12 +17,12 @@ const server=http.createServer(async(req,res)=>{
  let data;try{data=JSON.parse(body)}catch{return send(400,{error:'Invalid JSON'})}
  const {world_id,name,headquarters}=data??{};
  if(!['eu','na'].includes(world_id)||typeof name!=='string'||name.trim().length<3||name.trim().length>50||!cities[world_id].includes(headquarters))return send(400,{error:'Invalid company details'});
- const {rows}=await pool.query('INSERT INTO tractopia.companies(world_id,name,headquarters,owner_id) VALUES ($1,$2,$3,(SELECT id FROM tractopia.players WHERE username='local-admin')) ON CONFLICT(owner_id,world_id) DO NOTHING RETURNING id,world_id,name,headquarters',[world_id,name.trim(),headquarters]);
+ const {rows}=await pool.query(`INSERT INTO tractopia.companies(world_id,name,headquarters,owner_id) VALUES ($1,$2,$3,(SELECT id FROM tractopia.players WHERE username='local-admin')) ON CONFLICT(owner_id,world_id) DO NOTHING RETURNING id,world_id,name,headquarters`,[world_id,name.trim(),headquarters]);
  return rows.length?send(201,{company:rows[0]}):send(409,{error:'Company already exists'});
  }catch{return send(503,{error:'Company creation unavailable'})}}
  if(req.method!=='GET')return send(405,{error:'Method not allowed'});
  try{
- if(pathname==='/companies'){const {rows}=await pool.query('SELECT id,world_id,name,headquarters FROM tractopia.companies WHERE owner_id=(SELECT id FROM tractopia.players WHERE username='local-admin') ORDER BY world_id');return send(200,{companies:rows})}
+ if(pathname==='/companies'){const {rows}=await pool.query("SELECT id,world_id,name,headquarters FROM tractopia.companies WHERE owner_id=(SELECT id FROM tractopia.players WHERE username='local-admin') ORDER BY world_id");return send(200,{companies:rows})}
  if(pathname==='/profile'){const {rows}=await pool.query("SELECT id,username,role FROM tractopia.players WHERE username='local-admin'");return send(200,{profile:rows[0]??null})}
  if(pathname==='/health'){await pool.query('SELECT 1');return send(200,{status:'healthy',database:'connected'})}
  if(pathname==='/worlds'){const {rows}=await pool.query(`SELECT w.id,w.name,w.currency,to_char(c.game_time, 'YYYY-MM-DD HH24:MI:SS') AS game_time,c.paused FROM tractopia.worlds w JOIN tractopia.game_clocks c ON c.world_id=w.id ORDER BY w.id`);return send(200,{worlds:rows})}

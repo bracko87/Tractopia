@@ -1,0 +1,15 @@
+BEGIN;
+CREATE TABLE tractopia.geo_sources(id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,name text NOT NULL UNIQUE,url text NOT NULL,license text NOT NULL);
+CREATE TABLE tractopia.geo_import_batches(id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,source_id bigint NOT NULL REFERENCES tractopia.geo_sources(id),filename text NOT NULL,sha256 text NOT NULL CHECK(sha256 ~ '^[0-9a-f]{64}$'),retrieved_at timestamptz NOT NULL,UNIQUE(source_id,sha256));
+CREATE TABLE tractopia.countries(id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,world_id text NOT NULL REFERENCES tractopia.worlds(id),iso2 text NOT NULL UNIQUE CHECK(iso2 ~ '^[A-Z]{2}$'),name text NOT NULL,coverage text NOT NULL);
+CREATE TABLE tractopia.regions(id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,country_id bigint NOT NULL REFERENCES tractopia.countries(id),source_code text NOT NULL,name text NOT NULL,UNIQUE(country_id,source_code),UNIQUE(id,country_id));
+CREATE TABLE tractopia.cities(id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,geonames_id bigint UNIQUE,wikidata_id text UNIQUE,country_id bigint NOT NULL REFERENCES tractopia.countries(id),region_id bigint NOT NULL,name text NOT NULL,local_name text,latitude numeric NOT NULL CHECK(latitude BETWEEN -90 AND 90),longitude numeric NOT NULL CHECK(longitude BETWEEN -180 AND 180),population bigint CHECK(population>=0),population_year integer,elevation_m integer,timezone text NOT NULL,source_modified_at date,source_batch_id bigint NOT NULL REFERENCES tractopia.geo_import_batches(id),verified_at timestamptz,active boolean NOT NULL DEFAULT false,FOREIGN KEY(region_id,country_id) REFERENCES tractopia.regions(id,country_id),CHECK(NOT active OR verified_at IS NOT NULL));
+CREATE TABLE tractopia.city_names(city_id bigint REFERENCES tractopia.cities(id),language text NOT NULL,name text NOT NULL,source_id bigint NOT NULL REFERENCES tractopia.geo_sources(id),PRIMARY KEY(city_id,language,name));
+CREATE TABLE tractopia.city_descriptions(city_id bigint PRIMARY KEY REFERENCES tractopia.cities(id),description text NOT NULL CHECK(length(trim(description))>0),source_id bigint NOT NULL REFERENCES tractopia.geo_sources(id),source_url text NOT NULL,verified_at timestamptz);
+CREATE TABLE tractopia.city_classifications(city_id bigint REFERENCES tractopia.cities(id),classification text NOT NULL,source_id bigint NOT NULL REFERENCES tractopia.geo_sources(id),evidence_url text NOT NULL,PRIMARY KEY(city_id,classification));
+CREATE TABLE tractopia.city_images(city_id bigint PRIMARY KEY REFERENCES tractopia.cities(id),image_url text NOT NULL,source_url text NOT NULL,creator text,license text NOT NULL,attribution text NOT NULL,verified_at timestamptz);
+CREATE TABLE tractopia.geo_validation_issues(id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,batch_id bigint NOT NULL REFERENCES tractopia.geo_import_batches(id),source_record_id text,issue text NOT NULL,resolved_at timestamptz);
+CREATE INDEX cities_region_idx ON tractopia.cities(region_id);
+CREATE INDEX cities_country_idx ON tractopia.cities(country_id);
+INSERT INTO tractopia.schema_migrations(version) VALUES ('0010_geography');
+COMMIT;

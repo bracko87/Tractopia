@@ -11,7 +11,7 @@ const server=http.createServer(async(req,res)=>{
  if(req.method!=='GET')return send(405,{error:'Method not allowed'});
  try{
  if(pathname==='/health'){await pool.query('SELECT 1');return send(200,{status:'healthy',database:'connected'})}
- if(pathname==='/worlds'){const {rows}=await pool.query('SELECT w.id,w.name,w.currency,c.game_time,c.paused FROM tractopia.worlds w JOIN tractopia.game_clocks c ON c.world_id=w.id ORDER BY w.id');return send(200,{worlds:rows})}
+ if(pathname==='/worlds'){const {rows}=await pool.query(`SELECT w.id,w.name,w.currency,to_char(c.game_time, 'YYYY-MM-DD HH24:MI:SS') AS game_time,c.paused FROM tractopia.worlds w JOIN tractopia.game_clocks c ON c.world_id=w.id ORDER BY w.id`);return send(200,{worlds:rows})}
  return send(404,{error:'Not found'});
  }catch{send(503,{status:'unavailable',error:'Database connection or query failed'})}
 });

@@ -1,0 +1,2 @@
+# Deferred cargo requirements
+CAR-006/007: dimensional, physical-state, temperature, pressure, food-grade, hazardous, waste containment, live animal, fragile and high-value restrictions. Concrete requires dedicated mixer; wet waste cannot default to dry bulk. CAR-010: mass conservation and no duplicate demand for mixed retail or loaded containers. Earlier sector proposals not included in 0044 remain pending review; do not treat as implemented.

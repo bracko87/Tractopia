@@ -1,0 +1,36 @@
+{
+  "version": "geo-008.2-pilot-1",
+  "reviewed_on": "2026-12-31",
+  "sources": {
+    "dundee": {
+      "title": "Dundee City Council — About Dundee 2021, p. 5",
+      "url": "https://www.dundeecity.gov.uk/sites/default/files/publications/about_dundee_2021pdf.pdf#page=6",
+      "method": "Published road distance, attributed to RAC Route Planner; train times not used",
+      "limitations": "Historical rounded miles, not independently confirmed truck restrictions or live road conditions. Selected factual distances only; no source document or route geometry redistributed."
+    },
+    "ny-thruway": {
+      "title": "New York State Thruway Authority — Interchange/Exit Listing",
+      "url": "https://www.thruway.ny.gov/travelers/interchange-exit-listing",
+      "method": "Increasing mainline I-90 milepost differences between named interchanges",
+      "limitations": "Interchange-to-interchange corridor lengths, not city-centre or door-to-door distances. Selected factual mileposts only; no source document or route geometry redistributed."
+    }
+  },
+  "nodes": [
+    {"id":"dundee","world":"eu","country":"GB","region":"GB.SCT","name":"Dundee","geonames_id":2650752,"lat":56.46913,"lon":-2.97489},
+    {"id":"aberdeen","world":"eu","country":"GB","region":"GB.SCT","name":"Aberdeen","geonames_id":2657832,"lat":57.14369,"lon":-2.09814},
+    {"id":"edinburgh","world":"eu","country":"GB","region":"GB.SCT","name":"Edinburgh","geonames_id":2650225,"lat":55.95206,"lon":-3.19648},
+    {"id":"perth","world":"eu","country":"GB","region":"GB.SCT","name":"Perth","geonames_id":2640358,"lat":56.39522,"lon":-3.43139},
+    {"id":"albany","world":"na","country":"US","region":"US.NY","name":"Albany","geonames_id":5106834,"lat":42.65258,"lon":-73.75623},
+    {"id":"utica","world":"na","country":"US","region":"US.NY","name":"Utica","geonames_id":5142056,"lat":43.10090,"lon":-75.23266},
+    {"id":"syracuse","world":"na","country":"US","region":"US.NY","name":"Syracuse","geonames_id":5140405,"lat":43.04812,"lon":-76.14742},
+    {"id":"rochester","world":"na","country":"US","region":"US.NY","name":"Rochester","geonames_id":5134086,"lat":43.15478,"lon":-77.61556}
+  ],
+  "edges": [
+    {"world":"eu","from":"dundee","to":"aberdeen","mode":"road","distance_m":106217,"source":"dundee","ref":"Dundee to Aberdeen, 66 mi","basis":"published road distance"},
+    {"world":"eu","from":"dundee","to":"edinburgh","mode":"road","distance_m":101389,"source":"dundee","ref":"Dundee to Edinburgh, 63 mi","basis":"published road distance"},
+    {"world":"eu","from":"dundee","to":"perth","mode":"road","distance_m":37015,"source":"dundee","ref":"Dundee to Perth, 23 mi","basis":"published road distance"},
+    {"world":"na","from":"albany","to":"utica","mode":"road","distance_m":136311,"source":"ny-thruway","ref":"I-90 exits 24 (148.15 mi) to 31 (232.85 mi)","basis":"interchange mileage difference"},
+    {"world":"na","from":"utica","to":"syracuse","mode":"road","distance_m":74159,"source":"ny-thruway","ref":"I-90 exits 31 (232.85 mi) to 35 (278.93 mi)","basis":"interchange mileage difference"},
+    {"world":"na","from":"syracuse","to":"rochester","mode":"road","distance_m":134396,"source":"ny-thruway","ref":"I-90 exits 35 (278.93 mi) to 46 (362.44 mi)","basis":"interchange mileage difference"}
+  ]
+}

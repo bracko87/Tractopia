@@ -1,5 +1,6 @@
 import http from 'node:http';
 import pg from 'pg';
+import {pilotCatalogue,pilotRoute} from './route-pilot.mjs';
 const pool=new pg.Pool({host:'127.0.0.1',port:Number(process.env.PGPORT||5432),database:'tractopia_dev',user:process.env.PGUSER,password:process.env.PGPASSWORD,connectionTimeoutMillis:3000});
 const cities={eu:['Hamburg, Germany','Berlin, Germany','Rotterdam, Netherlands','Paris, France','London, United Kingdom','Stockholm, Sweden','Belgrade, Serbia','Warsaw, Poland','Milan, Italy','Madrid, Spain','Dublin, Ireland'],na:['Chicago, USA','Detroit, USA','Dallas, USA','Los Angeles, USA','New York, USA','Toronto, Canada','Montreal, Canada','Vancouver, Canada','Monterrey, Mexico']};
 const server=http.createServer(async(req,res)=>{
@@ -56,6 +57,14 @@ const server=http.createServer(async(req,res)=>{
  }
  if(req.method!=='GET')return send(405,{error:'Method not allowed'});
  try{
+ if(pathname==='/routing/pilot'){
+ const result=pilotCatalogue(url.searchParams.get('world'));return result?send(200,result):send(400,{error:'Invalid world'});
+ }
+ if(pathname==='/routing/pilot/route'){
+ const world=url.searchParams.get('world'),from=url.searchParams.get('from'),to=url.searchParams.get('to');
+ if(!from||!to||from.length>80||to.length>80)return send(400,{error:'Choose two different cities in this pilot world.'});
+ const result=pilotRoute(world,from,to);return send(result.status==='invalid'?400:200,result);
+ }
  if(pathname.startsWith('/readiness/')){
  const q=url.searchParams,world=q.get('world');if(!['eu','na'].includes(world))return send(400,{error:'Invalid world'});
  if(pathname==='/readiness/cargo'){

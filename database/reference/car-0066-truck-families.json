@@ -1,0 +1,1262 @@
+[
+  {
+    "world": "eu",
+    "manufacturer": "Mercedes-Benz",
+    "model": "Atego",
+    "available_from_year": 2000,
+    "production_status": "current",
+    "profiles": [
+      "L",
+      "M"
+    ],
+    "market_source": "https://www.mercedes-benz-trucks.com/gb/en/trucks/atego-distribution.html",
+    "year_status_source": "https://www.mercedes-benz-trucks-retail.pl/content/dam/retail/global/Mercedes-Benz-Truck-Retrofitting-en.pdf.coredownload.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Mercedes-Benz",
+    "model": "Actros",
+    "available_from_year": 2000,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "S",
+      "T",
+      "X"
+    ],
+    "market_source": "https://www.mercedes-benz-trucks.com/gb/en/trucks.html",
+    "year_status_source": "https://www.mercedes-benz-trucks-retail.pl/content/dam/retail/global/Mercedes-Benz-Truck-Retrofitting-en.pdf.coredownload.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Mercedes-Benz",
+    "model": "Arocs",
+    "available_from_year": 2022,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.mercedes-benz-trucks.com/gb/en/trucks.html",
+    "year_status_source": "https://special.mercedes-benz-trucks.com/fileadmin/user_upload/Documents/Defence/DT_defence_br_2022_screen.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Mercedes-Benz",
+    "model": "Axor",
+    "available_from_year": 2001,
+    "production_status": "used-only",
+    "profiles": [
+      "H",
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.tso-int.com/DE/de/axor.html",
+    "year_status_source": "https://www.tuev-verband.de/fileadmin/user_upload/Content_local/2019_TUEV-Verband_Nutzfahrzeug-Report.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "MAN",
+    "model": "TGL",
+    "available_from_year": 2005,
+    "production_status": "current",
+    "profiles": [
+      "L",
+      "M"
+    ],
+    "market_source": "https://www.man.eu/de/de/lkw/lkw-fuer-branchen/baufahrzeuge-und-betonmischer/baumaschinen-und-betonmischer.html",
+    "year_status_source": "https://public.man.eu/media/service/asp/media/pl/74231.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "MAN",
+    "model": "TGM",
+    "available_from_year": 2005,
+    "production_status": "current",
+    "profiles": [
+      "M",
+      "H",
+      "W"
+    ],
+    "market_source": "https://www.man.eu/de/de/lkw/lkw-fuer-branchen/baufahrzeuge-und-betonmischer/baumaschinen-und-betonmischer.html",
+    "year_status_source": "https://public.man.eu/media/service/asp/media/pl/74231.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "MAN",
+    "model": "TGS",
+    "available_from_year": 2008,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "S",
+      "X"
+    ],
+    "market_source": "https://www.man.eu/de/de/lkw/lkw-fuer-branchen/baufahrzeuge-und-betonmischer/baumaschinen-und-betonmischer.html",
+    "year_status_source": "https://public.man.eu/media/service/asp/media/pl/74231.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "MAN",
+    "model": "TGX",
+    "available_from_year": 2008,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T",
+      "X"
+    ],
+    "market_source": "https://www.man.eu/de/de/lkw/lkw-fuer-branchen/baufahrzeuge-und-betonmischer/baumaschinen-und-betonmischer.html",
+    "year_status_source": "https://public.man.eu/media/service/asp/media/pl/74231.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "DAF",
+    "model": "XB",
+    "available_from_year": 2023,
+    "production_status": "current",
+    "profiles": [
+      "L",
+      "M"
+    ],
+    "market_source": "https://www.daf.com/en/products-and-services/daf-model-range",
+    "year_status_source": "https://www.daf.com/en/about-daf/daf-history/timeline"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "DAF",
+    "model": "XD",
+    "available_from_year": 2022,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "S"
+    ],
+    "market_source": "https://www.daf.com/en/products-and-services/daf-model-range",
+    "year_status_source": "https://www.daf.com/en/about-daf/daf-history/timeline"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "DAF",
+    "model": "XF",
+    "available_from_year": 2002,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.daf.com/en/products-and-services/daf-model-range",
+    "year_status_source": "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2018-02/daf-in-action-summer-2018-en-71083.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "DAF",
+    "model": "XG",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "T"
+    ],
+    "market_source": "https://www.daf.com/en/products-and-services/daf-model-range",
+    "year_status_source": "https://www.daf.com/en/about-daf/daf-history/timeline"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "DAF",
+    "model": "XG+",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "T"
+    ],
+    "market_source": "https://www.daf.com/en/products-and-services/daf-model-range",
+    "year_status_source": "https://www.daf.com/en/about-daf/daf-history/timeline"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "DAF",
+    "model": "LF",
+    "available_from_year": 2002,
+    "production_status": "used-only",
+    "profiles": [
+      "L",
+      "M"
+    ],
+    "market_source": "https://www.daf.com/en/products-and-services/daf-model-range",
+    "year_status_source": "https://www.verkehrsrundschau.de/nachrichten/nfz-fuhrpark/neuer-daf-xb-beerbt-lf-3436621"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "DAF",
+    "model": "CF",
+    "available_from_year": 2002,
+    "production_status": "used-only",
+    "profiles": [
+      "H",
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.daf.com/en/products-and-services/daf-model-range",
+    "year_status_source": "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2018-02/daf-in-action-summer-2018-en-71083.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Volvo",
+    "model": "FL",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "L",
+      "M"
+    ],
+    "market_source": "https://www.volvotrucks.com/en-en/trucks/models.html",
+    "year_status_source": "https://www.tuev-verband.de/fileadmin/user_upload/Content_local/2021_TUEV-Verband_TUEV_Nutzfahrzeug-Report.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Volvo",
+    "model": "FE",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "M",
+      "H",
+      "W"
+    ],
+    "market_source": "https://www.volvotrucks.com/en-en/trucks/models.html",
+    "year_status_source": "https://www.tuev-verband.de/fileadmin/user_upload/Content_local/2021_TUEV-Verband_TUEV_Nutzfahrzeug-Report.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Volvo",
+    "model": "FM",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.volvotrucks.com/en-en/trucks/models.html",
+    "year_status_source": "https://www.tuev-verband.de/fileadmin/user_upload/Content_local/2021_TUEV-Verband_TUEV_Nutzfahrzeug-Report.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Volvo",
+    "model": "FMX",
+    "available_from_year": 2010,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.volvotrucks.com/en-en/trucks/models.html",
+    "year_status_source": "https://www.volvotrucks.com/en-en/news-stories/press-releases/2020/oct/volvo-trucks-celebrates-ten-years-in-the-construction-industry.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Volvo",
+    "model": "FH",
+    "available_from_year": 2000,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.volvotrucks.com/en-en/trucks/models.html",
+    "year_status_source": "https://www.tuev-verband.de/fileadmin/user_upload/Content_local/2021_TUEV-Verband_TUEV_Nutzfahrzeug-Report.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Volvo",
+    "model": "FH16",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "T",
+      "X"
+    ],
+    "market_source": "https://www.volvotrucks.com/en-en/trucks/models.html",
+    "year_status_source": "https://www.volvotrucks.com/en-en/trucks/models/volvo-fh16.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Renault Trucks",
+    "model": "D",
+    "available_from_year": 2013,
+    "production_status": "current",
+    "profiles": [
+      "L",
+      "M"
+    ],
+    "market_source": "https://www.renault-trucks.co.uk/product/our-diesel-range",
+    "year_status_source": "https://transport-online.de/galerien/renault-trucks-praesentation-der-neuen-baureihen-1890.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Renault Trucks",
+    "model": "D Wide",
+    "available_from_year": 2013,
+    "production_status": "current",
+    "profiles": [
+      "M",
+      "H",
+      "W"
+    ],
+    "market_source": "https://www.renault-trucks.co.uk/product/our-diesel-range",
+    "year_status_source": "https://transport-online.de/galerien/renault-trucks-praesentation-der-neuen-baureihen-1890.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Renault Trucks",
+    "model": "C",
+    "available_from_year": 2013,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "S",
+      "X"
+    ],
+    "market_source": "https://www.renault-trucks.co.uk/product/our-diesel-range",
+    "year_status_source": "https://www.renault-trucks.com/en/newsroom/press-releases/renault-trucks-t-t-high-c-k-evolution-2021-more-comfortable-reliable-and"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Renault Trucks",
+    "model": "K",
+    "available_from_year": 2013,
+    "production_status": "current",
+    "profiles": [
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.renault-trucks.co.uk/product/our-diesel-range",
+    "year_status_source": "https://www.renault-trucks.com/en/newsroom/press-releases/renault-trucks-t-t-high-c-k-evolution-2021-more-comfortable-reliable-and"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Renault Trucks",
+    "model": "T",
+    "available_from_year": 2013,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.renault-trucks.co.uk/product/our-diesel-range",
+    "year_status_source": "https://www.renault-trucks.com/en/newsroom/press-releases/renault-trucks-t-t-high-c-k-evolution-2021-more-comfortable-reliable-and"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Renault Trucks",
+    "model": "T High",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "T"
+    ],
+    "market_source": "https://www.renault-trucks.co.uk/product/our-diesel-range",
+    "year_status_source": "https://www.renault-trucks.com/en/newsroom/press-releases/renault-trucks-t-t-high-c-k-evolution-2021-more-comfortable-reliable-and"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Renault Trucks",
+    "model": "Midlum",
+    "available_from_year": 2013,
+    "production_status": "used-only",
+    "profiles": [
+      "L",
+      "M"
+    ],
+    "market_source": "https://www.renault-trucks.co.uk/product/our-diesel-range",
+    "year_status_source": "https://transport-online.de/galerien/renault-trucks-praesentation-der-neuen-baureihen-1890.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Renault Trucks",
+    "model": "Premium",
+    "available_from_year": 2000,
+    "production_status": "used-only",
+    "profiles": [
+      "H",
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.renault-trucks.co.uk/product/our-diesel-range",
+    "year_status_source": "https://www.trucker.de/nachrichten/transport/das-sind-die-neuen-renault-trucks-2429631"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Renault Trucks",
+    "model": "Magnum",
+    "available_from_year": 2013,
+    "production_status": "used-only",
+    "profiles": [
+      "T"
+    ],
+    "market_source": "https://www.renault-trucks.co.uk/product/our-diesel-range",
+    "year_status_source": "https://transport-online.de/galerien/renault-trucks-praesentation-der-neuen-baureihen-1890.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Renault Trucks",
+    "model": "Kerax",
+    "available_from_year": 2013,
+    "production_status": "used-only",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.renault-trucks.co.uk/product/our-diesel-range",
+    "year_status_source": "https://transport-online.de/galerien/renault-trucks-praesentation-der-neuen-baureihen-1890.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Scania",
+    "model": "L-series",
+    "available_from_year": 2017,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W"
+    ],
+    "market_source": "https://www.scania.com/group/en/home/products-and-services/trucks/gas-truck.html",
+    "year_status_source": "https://www.scania.com/group/en/home/newsroom/news/2017/lowering-threshold-for-urban-deliveries.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Scania",
+    "model": "P-series",
+    "available_from_year": 2017,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "S"
+    ],
+    "market_source": "https://www.scania.com/group/en/home/products-and-services/trucks/gas-truck.html",
+    "year_status_source": "https://www.scania.com/group/en/home/about-scania/heritage/corporate-milestones/2017-the-xt-range-introduced.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Scania",
+    "model": "G-series",
+    "available_from_year": 2017,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "S"
+    ],
+    "market_source": "https://www.scania.com/group/en/home/products-and-services/trucks/gas-truck.html",
+    "year_status_source": "https://www.scania.com/group/en/home/about-scania/heritage/corporate-milestones/2017-the-xt-range-introduced.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Scania",
+    "model": "R-series",
+    "available_from_year": 2016,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T",
+      "X"
+    ],
+    "market_source": "https://www.scania.com/group/en/home/products-and-services/trucks/gas-truck.html",
+    "year_status_source": "https://publish-prod.bbp.aem-cloud.scania.com/trucks/en/help/searching-for-information/terms-and-abbreviations.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Scania",
+    "model": "S-series",
+    "available_from_year": 2016,
+    "production_status": "current",
+    "profiles": [
+      "T"
+    ],
+    "market_source": "https://www.scania.com/group/en/home/products-and-services/trucks/gas-truck.html",
+    "year_status_source": "https://publish-prod.bbp.aem-cloud.scania.com/trucks/en/help/searching-for-information/terms-and-abbreviations.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Scania",
+    "model": "4-series",
+    "available_from_year": 2000,
+    "production_status": "used-only",
+    "profiles": [
+      "H",
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.scania.com/group/en/home/products-and-services/trucks/gas-truck.html",
+    "year_status_source": "https://www.scania.com/group/en/home/about-scania/heritage/corporate-milestones/1995-4-series-line-up-unveiled.html"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Iveco",
+    "model": "Eurocargo",
+    "available_from_year": 2000,
+    "production_status": "current",
+    "profiles": [
+      "L",
+      "M",
+      "H",
+      "W"
+    ],
+    "market_source": "https://www.iveco.com/germany/New-IVECO-Range-2026/Der-neue-IVECO-Eurocargo?cat=All+vehicles",
+    "year_status_source": "https://www.iveco.com/czech/press-room/kit/Documents/Eurocargo/eurocargo_press.pdf"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Iveco",
+    "model": "S-Way",
+    "available_from_year": 2019,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.iveco.com/germany/Aufgaben/Off-road",
+    "year_status_source": "https://www.iveco.com/spain/Descubre-IVECO/Sala-prensa/Nota-de-prensa/2022/Las-siete-novedades-que-marcan-la-diferencia-del-nuevo-vehiculo-IVECO-S-WAY-"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Iveco",
+    "model": "X-Way",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "S",
+      "X"
+    ],
+    "market_source": "https://www.iveco.com/germany/Aufgaben/Off-road",
+    "year_status_source": "https://www.iveco.com/germany/iveco-entdecken/Pressebereich/Presseinformation/2021/iveco-t-way"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Iveco",
+    "model": "T-Way",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.iveco.com/germany/Aufgaben/Off-road",
+    "year_status_source": "https://www.iveco.com/germany/iveco-entdecken/Pressebereich/Presseinformation/2021/iveco-t-way"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Iveco",
+    "model": "Stralis",
+    "available_from_year": 2019,
+    "production_status": "used-only",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.iveco.com/germany/Aufgaben/Off-road",
+    "year_status_source": "https://www.iveco.com/spain/Descubre-IVECO/Sala-prensa/Nota-de-prensa/2022/Las-siete-novedades-que-marcan-la-diferencia-del-nuevo-vehiculo-IVECO-S-WAY-"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "Iveco",
+    "model": "Trakker",
+    "available_from_year": 2021,
+    "production_status": "used-only",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.iveco.com/germany/Aufgaben/Off-road",
+    "year_status_source": "https://www.iveco.com/germany/iveco-entdecken/Pressebereich/Presseinformation/2021/iveco-t-way"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "FUSO",
+    "model": "Canter 7C15",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "l"
+    ],
+    "market_source": "https://www.fuso-trucks.com/de/produkte/canter/8-55-tonnen/",
+    "year_status_source": "https://www.fuso-trucks.com/de/produkte/canter/8-55-tonnen/"
+  },
+  {
+    "world": "eu",
+    "manufacturer": "FUSO",
+    "model": "Canter 7C18",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "l"
+    ],
+    "market_source": "https://www.fuso-trucks.com/de/produkte/canter/8-55-tonnen/",
+    "year_status_source": "https://www.fuso-trucks.com/de/produkte/canter/8-55-tonnen/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Isuzu",
+    "model": "NQR",
+    "available_from_year": 2019,
+    "production_status": "current",
+    "profiles": [
+      "l"
+    ],
+    "market_source": "https://www.isuzucv.com/en/app/site/pdf?file=2026_Pocket_Guide.pdf",
+    "year_status_source": "https://www.isuzucv.com/en/app/site/pdf?file=full_line_brochure.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Isuzu",
+    "model": "NRR",
+    "available_from_year": 2019,
+    "production_status": "current",
+    "profiles": [
+      "L"
+    ],
+    "market_source": "https://www.isuzucv.com/en/app/site/pdf?file=2026_Pocket_Guide.pdf",
+    "year_status_source": "https://www.isuzucv.com/en/app/site/pdf?file=full_line_brochure.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Isuzu",
+    "model": "FTR",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "M"
+    ],
+    "market_source": "https://www.isuzucv.com/en/app/site/pdf?file=2026_Pocket_Guide.pdf",
+    "year_status_source": "https://www.isuzucv.com/en/app/site/pdf?file=2026F-Series_specs.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Isuzu",
+    "model": "FVR",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "M"
+    ],
+    "market_source": "https://www.isuzucv.com/en/app/site/pdf?file=2026_Pocket_Guide.pdf",
+    "year_status_source": "https://www.isuzucv.com/en/app/site/pdf?file=2026F-Series_specs.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Ford",
+    "model": "F-550 Chassis Cab",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "l"
+    ],
+    "market_source": "https://www.ford.com/f-series/gallery/",
+    "year_status_source": "https://www.ford.com/f-series/gallery/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Ford",
+    "model": "F-600 Chassis Cab",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "L"
+    ],
+    "market_source": "https://www.ford.com/f-series/gallery/",
+    "year_status_source": "https://www.ford.com/f-series/gallery/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Ford",
+    "model": "F-650",
+    "available_from_year": 2019,
+    "production_status": "current",
+    "profiles": [
+      "L",
+      "M"
+    ],
+    "market_source": "https://www.ford.com/f-series/gallery/",
+    "year_status_source": "https://www.ford.com/cmslibs/content/dam/brand_ford/en_us/brand/resources/general/pdf/brochures/19_650_750_Accessiblity_full.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Ford",
+    "model": "F-750",
+    "available_from_year": 2019,
+    "production_status": "current",
+    "profiles": [
+      "M"
+    ],
+    "market_source": "https://www.ford.com/f-series/gallery/",
+    "year_status_source": "https://www.ford.com/cmslibs/content/dam/brand_ford/en_us/brand/resources/general/pdf/brochures/19_650_750_Accessiblity_full.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Freightliner",
+    "model": "M2 106 Plus",
+    "available_from_year": 2023,
+    "production_status": "current",
+    "profiles": [
+      "M",
+      "H",
+      "W"
+    ],
+    "market_source": "https://www.freightliner.com/trucks/",
+    "year_status_source": "https://northamerica.daimlertruck.com/news-stories/2022/freightliner-upgrades-industry-favorite-models-in-new-plus-series"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Freightliner",
+    "model": "M2 112 Plus",
+    "available_from_year": 2023,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "S"
+    ],
+    "market_source": "https://www.freightliner.com/trucks/",
+    "year_status_source": "https://northamerica.daimlertruck.com/news-stories/2022/freightliner-upgrades-industry-favorite-models-in-new-plus-series"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Freightliner",
+    "model": "108SD Plus",
+    "available_from_year": 2023,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W"
+    ],
+    "market_source": "https://www.freightliner.com/trucks/108sd-plus/",
+    "year_status_source": "https://northamerica.daimlertruck.com/news-stories/2022/freightliner-upgrades-industry-favorite-models-in-new-plus-series"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Freightliner",
+    "model": "114SD Plus",
+    "available_from_year": 2023,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.freightliner.com/trucks/114sd-plus/specifications/",
+    "year_status_source": "https://northamerica.daimlertruck.com/news-stories/2022/freightliner-upgrades-industry-favorite-models-in-new-plus-series"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Freightliner",
+    "model": "Cascadia",
+    "available_from_year": 2007,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.freightliner.com/trucks/",
+    "year_status_source": "https://www.freightliner.com/why-freightliner/a-tradition-of-innovation/background-a-tradition-of-innovation/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Freightliner",
+    "model": "M2 106 (pre-Plus)",
+    "available_from_year": 2015,
+    "production_status": "used-only",
+    "profiles": [
+      "M",
+      "H",
+      "W"
+    ],
+    "market_source": "https://www.freightliner.com/trucks/",
+    "year_status_source": "https://dtnacontent-dtna.prd.freightliner.com/content/dam/enterprise/documents/SmartPlex_InfoGuide%20122015.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Freightliner",
+    "model": "M2 112 (pre-Plus)",
+    "available_from_year": 2015,
+    "production_status": "used-only",
+    "profiles": [
+      "H",
+      "S"
+    ],
+    "market_source": "https://www.freightliner.com/trucks/",
+    "year_status_source": "https://dtnacontent-dtna.prd.freightliner.com/content/dam/enterprise/documents/SmartPlex_InfoGuide%20122015.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Kenworth",
+    "model": "T180",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "l"
+    ],
+    "market_source": "https://kenworth.anthology-digital.com/trucks/",
+    "year_status_source": "https://www.kenworth.com/media/1zffc4ui/t180-t-280-single-page-flyer-04-15-2021.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Kenworth",
+    "model": "T280",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "L",
+      "M"
+    ],
+    "market_source": "https://kenworth.anthology-digital.com/trucks/",
+    "year_status_source": "https://www.kenworth.com/media/1zffc4ui/t180-t-280-single-page-flyer-04-15-2021.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Kenworth",
+    "model": "T380",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "M"
+    ],
+    "market_source": "https://kenworth.anthology-digital.com/trucks/",
+    "year_status_source": "https://www.oemoffhighway.com/market-analysis/trends/news/21366312/kenworth-revamps-mediumduty-product-lineup"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Kenworth",
+    "model": "T480",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W"
+    ],
+    "market_source": "https://kenworth.anthology-digital.com/trucks/",
+    "year_status_source": "https://www.oemoffhighway.com/market-analysis/trends/news/21366312/kenworth-revamps-mediumduty-product-lineup"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Kenworth",
+    "model": "T680",
+    "available_from_year": 2012,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://kenworth.anthology-digital.com/trucks/",
+    "year_status_source": "https://www.kenworth.com/media/oylf5riy/20120321_kenworth-2520t680.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Kenworth",
+    "model": "T880",
+    "available_from_year": 2025,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://kenworth.anthology-digital.com/trucks/",
+    "year_status_source": "https://www.kenworth.com/media/wrwfz0j4/kenworth-cpo-brochure2.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Kenworth",
+    "model": "W990",
+    "available_from_year": 2025,
+    "production_status": "current",
+    "profiles": [
+      "T"
+    ],
+    "market_source": "https://kenworth.anthology-digital.com/trucks/",
+    "year_status_source": "https://www.kenworth.com/media/wrwfz0j4/kenworth-cpo-brochure2.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Kenworth",
+    "model": "T660",
+    "available_from_year": 2006,
+    "production_status": "used-only",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://kenworth.anthology-digital.com/trucks/",
+    "year_status_source": "https://www.kenworth.com/media/p2hnrueq/t660-farewell-1.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Peterbilt",
+    "model": "535",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "l"
+    ],
+    "market_source": "https://www.peterbilt.com/trucks/",
+    "year_status_source": "https://www.fleetowner.com/equipment/trucks-trailers/media-gallery/21160621/peterbilt-unveils-new-medium-duty-line"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Peterbilt",
+    "model": "536",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "L",
+      "M"
+    ],
+    "market_source": "https://www.peterbilt.com/trucks/",
+    "year_status_source": "https://www.fleetowner.com/equipment/trucks-trailers/media-gallery/21160621/peterbilt-unveils-new-medium-duty-line"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Peterbilt",
+    "model": "537",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "M"
+    ],
+    "market_source": "https://www.peterbilt.com/trucks/",
+    "year_status_source": "https://www.fleetowner.com/equipment/trucks-trailers/media-gallery/21160621/peterbilt-unveils-new-medium-duty-line"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Peterbilt",
+    "model": "548",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W"
+    ],
+    "market_source": "https://www.peterbilt.com/trucks/",
+    "year_status_source": "https://www.fleetowner.com/equipment/trucks-trailers/media-gallery/21160621/peterbilt-unveils-new-medium-duty-line"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Peterbilt",
+    "model": "579",
+    "available_from_year": 2012,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.peterbilt.com/trucks/",
+    "year_status_source": "https://www.peterbilt.com/why-peterbilt/pride-and-class"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Peterbilt",
+    "model": "567",
+    "available_from_year": 2022,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.peterbilt.com/trucks/",
+    "year_status_source": "https://www.peterbilt.com/static-assets/documents/resources/heavy_duty_body_builder_manual.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Peterbilt",
+    "model": "589",
+    "available_from_year": 2024,
+    "production_status": "current",
+    "profiles": [
+      "T"
+    ],
+    "market_source": "https://www.peterbilt.com/trucks/",
+    "year_status_source": "https://www.peterbilt.com/news-and-events/press-releases/peterbilt-legendary-model-589-now-available-for-order-production-begins-january-2024"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Peterbilt",
+    "model": "389",
+    "available_from_year": 2006,
+    "production_status": "used-only",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.peterbilt.com/trucks/",
+    "year_status_source": "https://www.peterbilt.com/trucks/commemorative/389"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Peterbilt",
+    "model": "379",
+    "available_from_year": 2000,
+    "production_status": "used-only",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.peterbilt.com/trucks/",
+    "year_status_source": "https://www.peterbilt.com/why-peterbilt/pride-and-class"
+  },
+  {
+    "world": "na",
+    "manufacturer": "International",
+    "model": "CV",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "l"
+    ],
+    "market_source": "https://www.international.com/configurator",
+    "year_status_source": "https://www.international.com/configurator"
+  },
+  {
+    "world": "na",
+    "manufacturer": "International",
+    "model": "MV",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "M"
+    ],
+    "market_source": "https://www.international.com/configurator",
+    "year_status_source": "https://www.autotransporte.mx/navistar/expone-navistar-atributos-de-nuevas-cabinas-de-los-camiones-international/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "International",
+    "model": "HV",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W"
+    ],
+    "market_source": "https://www.international.com/configurator",
+    "year_status_source": "https://www.autotransporte.mx/navistar/expone-navistar-atributos-de-nuevas-cabinas-de-los-camiones-international/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "International",
+    "model": "LT",
+    "available_from_year": 2021,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.international.com/configurator",
+    "year_status_source": "https://www.autotransporte.mx/navistar/expone-navistar-atributos-de-nuevas-cabinas-de-los-camiones-international/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "International",
+    "model": "RH",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "S"
+    ],
+    "market_source": "https://www.international.com/configurator",
+    "year_status_source": "https://www.international.com/configurator"
+  },
+  {
+    "world": "na",
+    "manufacturer": "International",
+    "model": "HX",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.international.com/configurator",
+    "year_status_source": "https://www.international.com/configurator"
+  },
+  {
+    "world": "na",
+    "manufacturer": "International",
+    "model": "DuraStar",
+    "available_from_year": 2008,
+    "production_status": "used-only",
+    "profiles": [
+      "M"
+    ],
+    "market_source": "https://www.international.com/configurator",
+    "year_status_source": "https://news.international.com/news?item=122"
+  },
+  {
+    "world": "na",
+    "manufacturer": "International",
+    "model": "ProStar",
+    "available_from_year": 2008,
+    "production_status": "used-only",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.international.com/configurator",
+    "year_status_source": "https://news.international.com/news?asPDF=1&item=78"
+  },
+  {
+    "world": "na",
+    "manufacturer": "International",
+    "model": "WorkStar",
+    "available_from_year": 2008,
+    "production_status": "used-only",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.international.com/configurator",
+    "year_status_source": "https://news.international.com/news?asPDF=1&item=78"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Mack",
+    "model": "MD",
+    "available_from_year": 2020,
+    "production_status": "current",
+    "profiles": [
+      "M"
+    ],
+    "market_source": "https://www.macktrucks.com/trucks/",
+    "year_status_source": "https://www.macktrucks.com/media/files/bulldog-magazine/bulldog-1221-final-singles.pdf"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Mack",
+    "model": "Granite",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.macktrucks.com/trucks/",
+    "year_status_source": "https://www.macktrucks.com/trucks/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Mack",
+    "model": "Anthem",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.macktrucks.com/trucks/",
+    "year_status_source": "https://www.macktrucks.com/trucks/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Mack",
+    "model": "Pinnacle",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.macktrucks.com/trucks/",
+    "year_status_source": "https://www.macktrucks.com/trucks/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Mack",
+    "model": "Pioneer",
+    "available_from_year": 2025,
+    "production_status": "current",
+    "profiles": [
+      "T"
+    ],
+    "market_source": "https://www.macktrucks.com/trucks/",
+    "year_status_source": "https://www.macktrucks.com/mack-news/2025/mack-trucks-begins-production-of-all-new-mack-pioneer-at-lehigh-valley-operations"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Volvo",
+    "model": "VNL",
+    "available_from_year": 2017,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.volvotrucks.us/trucks/",
+    "year_status_source": "https://www.volvogroup.com/en/news-and-media/news/2017/jul/news-2613536.html"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Volvo",
+    "model": "VNR",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "S",
+      "T"
+    ],
+    "market_source": "https://www.volvotrucks.us/trucks/",
+    "year_status_source": "https://www.volvotrucks.us/trucks/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Volvo",
+    "model": "VHD",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.volvotrucks.us/trucks/",
+    "year_status_source": "https://www.volvotrucks.us/trucks/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Western Star",
+    "model": "47X",
+    "available_from_year": 2026,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W"
+    ],
+    "market_source": "https://www.westernstartrucks.com/trucks/",
+    "year_status_source": "https://www.westernstartrucks.com/trucks/"
+  },
+  {
+    "world": "na",
+    "manufacturer": "Western Star",
+    "model": "49X",
+    "available_from_year": 2020,
+    "production_status": "current",
+    "profiles": [
+      "H",
+      "W",
+      "X"
+    ],
+    "market_source": "https://www.westernstartrucks.com/trucks/",
+    "year_status_source": "https://www.westernstartrucks.com/trucks/"
+  }
+]

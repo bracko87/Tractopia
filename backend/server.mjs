@@ -1,6 +1,7 @@
 import http from 'node:http';
 import pg from 'pg';
 import {pilotCatalogue,pilotRoute} from './route-pilot.mjs';
+import {reviewedCatalogue,reviewedRoute} from './reviewed-routing.mjs';
 const pool=new pg.Pool({host:'127.0.0.1',port:Number(process.env.PGPORT||5432),database:'tractopia_dev',user:process.env.PGUSER,password:process.env.PGPASSWORD,connectionTimeoutMillis:3000});
 const cities={eu:['Hamburg, Germany','Berlin, Germany','Rotterdam, Netherlands','Paris, France','London, United Kingdom','Stockholm, Sweden','Belgrade, Serbia','Warsaw, Poland','Milan, Italy','Madrid, Spain','Dublin, Ireland'],na:['Chicago, USA','Detroit, USA','Dallas, USA','Los Angeles, USA','New York, USA','Toronto, Canada','Montreal, Canada','Vancouver, Canada','Monterrey, Mexico']};
 const server=http.createServer(async(req,res)=>{
@@ -57,6 +58,12 @@ const server=http.createServer(async(req,res)=>{
  }
  if(req.method!=='GET')return send(405,{error:'Method not allowed'});
  try{
+ if(pathname==='/routing/reviewed'){
+ const result=await reviewedCatalogue(pool,url.searchParams.get('world'));return result?send(200,result):send(400,{error:'Invalid world'});
+ }
+ if(pathname==='/routing/reviewed/route'){
+ const q=url.searchParams,result=await reviewedRoute(pool,q.get('world'),q.get('from'),q.get('to'));return send(result.status==='invalid'?400:200,result);
+ }
  if(pathname==='/routing/pilot'){
  const result=pilotCatalogue(url.searchParams.get('world'));return result?send(200,result):send(400,{error:'Invalid world'});
  }

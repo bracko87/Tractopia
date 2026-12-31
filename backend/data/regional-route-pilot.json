@@ -1,5 +1,5 @@
 {
-  "version": "geo-008.2-pilot-1",
+  "version": "geo-008.3-pilot-1",
   "reviewed_on": "2026-12-31",
   "sources": {
     "dundee": {
@@ -13,17 +13,252 @@
       "url": "https://www.thruway.ny.gov/travelers/interchange-exit-listing",
       "method": "Increasing mainline I-90 milepost differences between named interchanges",
       "limitations": "Interchange-to-interchange corridor lengths, not city-centre or door-to-door distances. Selected factual mileposts only; no source document or route geometry redistributed."
+    },
+    "tm-glasgow-london": {
+      "title": "Travelmath — Glasgow, United Kingdom to London, United Kingdom",
+      "url": "https://www.travelmath.com/drive-distance/from/Glasgow%2C%2BUnited%2BKingdom/to/London%2C%2BUnited%2BKingdom",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-london-dover": {
+      "title": "Travelmath — London, United Kingdom to Dover, United Kingdom",
+      "url": "https://www.travelmath.com/drive-distance/from/London%2C%2BUnited%2BKingdom/to/Dover%2C%2BUnited%2BKingdom",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "dover-district": {
+      "title": "Dover District Council — Getting Around",
+      "url": "https://www.dover.gov.uk/Transport%2C-Streets--Parking/Transport--Streets/Getting-Around.aspx",
+      "method": "Published road distances from Dover",
+      "limitations": "Approximate general road distances, not truck restrictions."
+    },
+    "channel-distance": {
+      "title": "Kent and Medway Economic Partnership — Operation Brock 2022, p. 15",
+      "url": "https://www.kmep.org.uk/app/uploads/2024/08/KMEP-Survey-of-Business-Views-Operation-Brock-2022.pdf#page=15",
+      "method": "Published port-to-port sea distance (27 nautical miles)",
+      "limitations": "Approximate sailing distance, not narrowest strait width."
+    },
+    "channel-freight": {
+      "title": "P&O Freight — Dover–Calais",
+      "url": "https://www.pofreight.com/route/dover-calais-freight",
+      "method": "Published freight crossing duration, both directions",
+      "limitations": "Typical sailing time; booking, check-in, weather, waiting and port approach excluded."
+    },
+    "tm-calais-paris": {
+      "title": "Travelmath — Calais, France to Paris, France",
+      "url": "https://www.travelmath.com/drive-distance/from/Calais%2C%2BFrance/to/Paris%2C%2BFrance",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-paris-brussels": {
+      "title": "Travelmath — Paris, France to Brussels, Belgium",
+      "url": "https://www.travelmath.com/drive-distance/from/Paris%2C%2BFrance/to/Brussels%2C%2BBelgium",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-brussels-hamburg": {
+      "title": "Travelmath — Brussels, Belgium to Hamburg, Germany",
+      "url": "https://www.travelmath.com/drive-distance/from/Brussels%2C%2BBelgium/to/Hamburg%2C%2BGermany",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-hamburg-brussels": {
+      "title": "Travelmath — Hamburg, Germany to Brussels, Belgium",
+      "url": "https://www.travelmath.com/drive-distance/from/Hamburg%2C%2BGermany/to/Brussels%2C%2BBelgium",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-hamburg-prague": {
+      "title": "Travelmath — Hamburg, Germany to Prague, Czech Republic",
+      "url": "https://www.travelmath.com/drive-distance/from/Hamburg%2C%2BGermany/to/Prague%2C%2BCzech%2BRepublic",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-brussels-prague": {
+      "title": "Travelmath — Brussels, Belgium to Prague, Czech Republic",
+      "url": "https://www.travelmath.com/drive-distance/from/Brussels%2C%2BBelgium/to/Prague%2C%2BCzech%2BRepublic",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "bratislava-travel": {
+      "title": "Bratislava Tourist Board — Getting to Bratislava",
+      "url": "https://www.visitbratislava.com/arrival/",
+      "method": "Approximate road distances to Bratislava",
+      "limitations": "General road estimates, not commercial truck restrictions."
+    },
+    "tm-bratislava-vienna": {
+      "title": "Travelmath — Bratislava, Slovakia to Vienna, Austria",
+      "url": "https://www.travelmath.com/drive-distance/from/Bratislava%2C%2BSlovakia/to/Vienna%2C%2BAustria",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-bratislava-budapest": {
+      "title": "Travelmath — Bratislava, Slovakia to Budapest, Hungary",
+      "url": "https://www.travelmath.com/drive-distance/from/Bratislava%2C%2BSlovakia/to/Budapest%2C%2BHungary",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-buffalo-chicago": {
+      "title": "Travelmath — Buffalo, NY to Chicago, IL",
+      "url": "https://www.travelmath.com/drive-distance/from/Buffalo%2C%2BNY/to/Chicago%2C%2BIL",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-chicago-buffalo": {
+      "title": "Travelmath — Chicago, IL to Buffalo, NY",
+      "url": "https://www.travelmath.com/drive-distance/from/Chicago%2C%2BIL/to/Buffalo%2C%2BNY",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-toronto-buffalo": {
+      "title": "Travelmath — Toronto, Canada to Buffalo, NY",
+      "url": "https://www.travelmath.com/drive-distance/from/Toronto%2C%2BCanada/to/Buffalo%2C%2BNY",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-buffalo-toronto": {
+      "title": "Travelmath — Buffalo, NY to Toronto, Canada",
+      "url": "https://www.travelmath.com/drive-distance/from/Buffalo%2C%2BNY/to/Toronto%2C%2BCanada",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-albany-montreal": {
+      "title": "Travelmath — Albany, NY to Montreal, Canada",
+      "url": "https://www.travelmath.com/drive-distance/from/Albany%2C%2BNY/to/Montreal%2C%2BCanada",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-montreal-albany": {
+      "title": "Travelmath — Montreal, Canada to Albany, NY",
+      "url": "https://www.travelmath.com/drive-distance/from/Montreal%2C%2BCanada/to/Albany%2C%2BNY",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-toronto-montreal": {
+      "title": "Travelmath — Toronto, Canada to Montreal, Canada",
+      "url": "https://www.travelmath.com/drive-distance/from/Toronto%2C%2BCanada/to/Montreal%2C%2BCanada",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-montreal-halifax": {
+      "title": "Travelmath — Montreal, Canada to Halifax, Canada",
+      "url": "https://www.travelmath.com/drive-distance/from/Montreal%2C%2BCanada/to/Halifax%2C%2BCanada",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "nova-scotia": {
+      "title": "Tourism Nova Scotia — 2026 Road Map",
+      "url": "https://novascotia.com/wp-content/uploads/2026/03/2026-Nova-Scotia-Lap-Map.pdf#page=2",
+      "method": "Published driving distance table",
+      "limitations": "General road corridor, not truck routing."
+    },
+    "marine-atlantic": {
+      "title": "Marine Atlantic — Sailing Routes",
+      "url": "https://www.marineatlantic.ca/sailing-information/sailing-routes",
+      "method": "Published commercial ferry distance and crossing time, both directions",
+      "limitations": "Year-round service; published time excludes all waiting, check-in and port approach."
+    },
+    "tm-glasgow-dundee": {
+      "title": "Travelmath — Glasgow, United Kingdom to Dundee, United Kingdom",
+      "url": "https://www.travelmath.com/drive-distance/from/Glasgow%2C%2BUnited%2BKingdom/to/Dundee%2C%2BUnited%2BKingdom",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-london-glasgow": {
+      "title": "Travelmath — London, United Kingdom to Glasgow, United Kingdom",
+      "url": "https://www.travelmath.com/drive-distance/from/London%2C%2BUnited%2BKingdom/to/Glasgow%2C%2BUnited%2BKingdom",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-aberdeen-dundee": {
+      "title": "Travelmath — Aberdeen, United Kingdom to Dundee, United Kingdom",
+      "url": "https://www.travelmath.com/drive-distance/from/Aberdeen%2C%2BUnited%2BKingdom/to/Dundee%2C%2BUnited%2BKingdom",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-edinburgh-dundee": {
+      "title": "Travelmath — Edinburgh, United Kingdom to Dundee, United Kingdom",
+      "url": "https://www.travelmath.com/drive-distance/from/Edinburgh%2C%2BUnited%2BKingdom/to/Dundee%2C%2BUnited%2BKingdom",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-perth-dundee": {
+      "title": "Travelmath — Perth, United Kingdom to Dundee, United Kingdom",
+      "url": "https://www.travelmath.com/drive-distance/from/Perth%2C%2BUnited%2BKingdom/to/Dundee%2C%2BUnited%2BKingdom",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-paris-calais": {
+      "title": "Travelmath — Paris, France to Calais, France",
+      "url": "https://www.travelmath.com/drive-distance/from/Paris%2C%2BFrance/to/Calais%2C%2BFrance",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-brussels-paris": {
+      "title": "Travelmath — Brussels, Belgium to Paris, France",
+      "url": "https://www.travelmath.com/drive-distance/from/Brussels%2C%2BBelgium/to/Paris%2C%2BFrance",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-prague-hamburg": {
+      "title": "Travelmath — Prague, Czech Republic to Hamburg, Germany",
+      "url": "https://www.travelmath.com/drive-distance/from/Prague%2C%2BCzech%2BRepublic/to/Hamburg%2C%2BGermany",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-bratislava-prague": {
+      "title": "Travelmath — Bratislava, Slovakia to Prague, Czech Republic",
+      "url": "https://www.travelmath.com/drive-distance/from/Bratislava%2C%2BSlovakia/to/Prague%2C%2BCzech%2BRepublic",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-montreal-toronto": {
+      "title": "Travelmath — Montreal, Canada to Toronto, Canada",
+      "url": "https://www.travelmath.com/drive-distance/from/Montreal%2C%2BCanada/to/Toronto%2C%2BCanada",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-halifax-montreal": {
+      "title": "Travelmath — Halifax, Canada to Montreal, Canada",
+      "url": "https://www.travelmath.com/drive-distance/from/Halifax%2C%2BCanada/to/Montreal%2C%2BCanada",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
+    },
+    "tm-north-sydney-halifax": {
+      "title": "Travelmath — North Sydney, Canada to Halifax, Canada",
+      "url": "https://www.travelmath.com/drive-distance/from/North%2BSydney%2C%2BCanada/to/Halifax%2C%2BCanada",
+      "method": "Published general road driving distance",
+      "limitations": "Approximate passenger-road corridor distance; truck routing and border restrictions not verified."
     }
   },
+  "coordinate_attribution": "GeoNames (https://www.geonames.org/), CC BY; approximate city anchors, not terminals or actual turn-by-turn coordinates. North Sydney and Channel-Port aux Basques anchors also checked using Natural Resources Canada official place names.",
   "nodes": [
     {"id":"dundee","world":"eu","country":"GB","region":"GB.SCT","name":"Dundee","geonames_id":2650752,"lat":56.46913,"lon":-2.97489},
     {"id":"aberdeen","world":"eu","country":"GB","region":"GB.SCT","name":"Aberdeen","geonames_id":2657832,"lat":57.14369,"lon":-2.09814},
     {"id":"edinburgh","world":"eu","country":"GB","region":"GB.SCT","name":"Edinburgh","geonames_id":2650225,"lat":55.95206,"lon":-3.19648},
     {"id":"perth","world":"eu","country":"GB","region":"GB.SCT","name":"Perth","geonames_id":2640358,"lat":56.39522,"lon":-3.43139},
     {"id":"albany","world":"na","country":"US","region":"US.NY","name":"Albany","geonames_id":5106834,"lat":42.65258,"lon":-73.75623},
-    {"id":"utica","world":"na","country":"US","region":"US.NY","name":"Utica","geonames_id":5142056,"lat":43.10090,"lon":-75.23266},
+    {"id":"utica","world":"na","country":"US","region":"US.NY","name":"Utica","geonames_id":5142056,"lat":43.1009,"lon":-75.23266},
     {"id":"syracuse","world":"na","country":"US","region":"US.NY","name":"Syracuse","geonames_id":5140405,"lat":43.04812,"lon":-76.14742},
-    {"id":"rochester","world":"na","country":"US","region":"US.NY","name":"Rochester","geonames_id":5134086,"lat":43.15478,"lon":-77.61556}
+    {"id":"rochester","world":"na","country":"US","region":"US.NY","name":"Rochester","geonames_id":5134086,"lat":43.15478,"lon":-77.61556},
+    {"id":"glasgow","world":"eu","country":"GB","region":"GB.SCT","name":"Glasgow","geonames_id":2648579,"lat":55.86515,"lon":-4.25763},
+    {"id":"london","world":"eu","country":"GB","region":"GB.ENG","name":"London","geonames_id":2643743,"lat":51.5074,"lon":-0.12759},
+    {"id":"dover","world":"eu","country":"GB","region":"GB.ENG","name":"Dover","geonames_id":2651048,"lat":51.12598,"lon":1.31257},
+    {"id":"calais","world":"eu","country":"FR","region":"FR.32","name":"Calais","geonames_id":3029162,"lat":50.95194,"lon":1.85635},
+    {"id":"paris","world":"eu","country":"FR","region":"FR.11","name":"Paris","geonames_id":2988507,"lat":48.85341,"lon":2.3488},
+    {"id":"brussels","world":"eu","country":"BE","region":"BE.BRU","name":"Brussels","geonames_id":2800866,"lat":50.85045,"lon":4.34878},
+    {"id":"hamburg","world":"eu","country":"DE","region":"DE.04","name":"Hamburg","geonames_id":2911298,"lat":53.55073,"lon":9.99302},
+    {"id":"prague","world":"eu","country":"CZ","region":"CZ.52","name":"Prague","geonames_id":3067696,"lat":50.08804,"lon":14.42076},
+    {"id":"bratislava","world":"eu","country":"SK","region":"SK.02","name":"Bratislava","geonames_id":3060972,"lat":48.14816,"lon":17.10674},
+    {"id":"vienna","world":"eu","country":"AT","region":"AT.09","name":"Vienna","geonames_id":2761369,"lat":48.20849,"lon":16.37208},
+    {"id":"budapest","world":"eu","country":"HU","region":"HU.05","name":"Budapest","geonames_id":3054643,"lat":47.49835,"lon":19.04045},
+    {"id":"buffalo","world":"na","country":"US","region":"US.NY","name":"Buffalo","geonames_id":5110629,"lat":42.88645,"lon":-78.87837},
+    {"id":"chicago","world":"na","country":"US","region":"US.IL","name":"Chicago","geonames_id":4887398,"lat":41.85003,"lon":-87.65005},
+    {"id":"toronto","world":"na","country":"CA","region":"CA.08","name":"Toronto","geonames_id":6167865,"lat":43.70011,"lon":-79.4163},
+    {"id":"montreal","world":"na","country":"CA","region":"CA.10","name":"Montréal","geonames_id":6077243,"lat":45.50884,"lon":-73.58781},
+    {"id":"halifax","world":"na","country":"CA","region":"CA.07","name":"Halifax","geonames_id":6324729,"lat":44.64269,"lon":-63.57688},
+    {"id":"north-sydney","world":"na","country":"CA","region":"CA.07","name":"North Sydney","geonames_id":6090698,"lat":46.21,"lon":-60.255},
+    {"id":"port-aux-basques","world":"na","country":"CA","region":"CA.05","name":"Channel-Port aux Basques","geonames_id":5919815,"lat":47.59558,"lon":-59.13529}
   ],
   "edges": [
     {"world":"eu","from":"dundee","to":"aberdeen","mode":"road","distance_m":106217,"source":"dundee","ref":"Dundee to Aberdeen, 66 mi","basis":"published road distance"},
@@ -31,6 +266,52 @@
     {"world":"eu","from":"dundee","to":"perth","mode":"road","distance_m":37015,"source":"dundee","ref":"Dundee to Perth, 23 mi","basis":"published road distance"},
     {"world":"na","from":"albany","to":"utica","mode":"road","distance_m":136311,"source":"ny-thruway","ref":"I-90 exits 24 (148.15 mi) to 31 (232.85 mi)","basis":"interchange mileage difference"},
     {"world":"na","from":"utica","to":"syracuse","mode":"road","distance_m":74159,"source":"ny-thruway","ref":"I-90 exits 31 (232.85 mi) to 35 (278.93 mi)","basis":"interchange mileage difference"},
-    {"world":"na","from":"syracuse","to":"rochester","mode":"road","distance_m":134396,"source":"ny-thruway","ref":"I-90 exits 35 (278.93 mi) to 46 (362.44 mi)","basis":"interchange mileage difference"}
+    {"world":"na","from":"syracuse","to":"rochester","mode":"road","distance_m":134396,"source":"ny-thruway","ref":"I-90 exits 35 (278.93 mi) to 46 (362.44 mi)","basis":"interchange mileage difference"},
+    {"world":"eu","to":"glasgow","mode":"road","distance_m":130357,"source":"dundee","ref":"Dundee to Glasgow, 81 mi","basis":"published approximate driving distance","from":"dundee"},
+    {"world":"eu","to":"london","mode":"road","distance_m":663000,"source":"tm-glasgow-london","ref":"Glasgow, United Kingdom to London, United Kingdom, 663 km","basis":"published approximate driving distance","from":"glasgow"},
+    {"world":"eu","to":"dover","mode":"road","distance_m":122000,"source":"tm-london-dover","ref":"London, United Kingdom to Dover, United Kingdom, 122 km","basis":"published approximate driving distance","from":"london"},
+    {"world":"eu","to":"london","mode":"road","distance_m":126000,"source":"dover-district","ref":"Dover to London, 126 km","basis":"published approximate driving distance","from":"dover"},
+    {"world":"eu","to":"edinburgh","mode":"road","distance_m":736000,"source":"dover-district","ref":"Dover to Edinburgh, 736 km","basis":"published approximate driving distance","from":"dover"},
+    {"world":"eu","to":"calais","mode":"ferry","distance_m":50004,"source":"channel-distance","ref":"Dover–Calais port distance, about 27 nautical miles","basis":"published sea corridor distance","crossing_minutes":90,"duration_source":"channel-freight","from":"dover"},
+    {"world":"eu","to":"dover","mode":"ferry","distance_m":50004,"source":"channel-distance","ref":"Dover–Calais port distance, about 27 nautical miles","basis":"published sea corridor distance","crossing_minutes":90,"duration_source":"channel-freight","from":"calais"},
+    {"world":"eu","to":"paris","mode":"road","distance_m":290000,"source":"tm-calais-paris","ref":"Calais, France to Paris, France, 290 km","basis":"published approximate driving distance","from":"calais"},
+    {"world":"eu","to":"brussels","mode":"road","distance_m":304000,"source":"tm-paris-brussels","ref":"Paris, France to Brussels, Belgium, 304 km","basis":"published approximate driving distance","from":"paris"},
+    {"world":"eu","to":"hamburg","mode":"road","distance_m":595000,"source":"tm-brussels-hamburg","ref":"Brussels, Belgium to Hamburg, Germany, 595 km","basis":"published approximate driving distance","from":"brussels"},
+    {"world":"eu","to":"brussels","mode":"road","distance_m":595000,"source":"tm-hamburg-brussels","ref":"Hamburg, Germany to Brussels, Belgium, 595 km","basis":"published approximate driving distance","from":"hamburg"},
+    {"world":"eu","to":"prague","mode":"road","distance_m":639000,"source":"tm-hamburg-prague","ref":"Hamburg, Germany to Prague, Czech Republic, 639 km","basis":"published approximate driving distance","from":"hamburg"},
+    {"world":"eu","to":"prague","mode":"road","distance_m":916000,"source":"tm-brussels-prague","ref":"Brussels, Belgium to Prague, Czech Republic, 916 km","basis":"published approximate driving distance","from":"brussels"},
+    {"world":"eu","to":"bratislava","mode":"road","distance_m":330000,"source":"bratislava-travel","ref":"Prague to Bratislava, 330 km","basis":"published approximate driving distance","from":"prague"},
+    {"world":"eu","to":"bratislava","mode":"road","distance_m":65000,"source":"bratislava-travel","ref":"Vienna to Bratislava, 65 km","basis":"published approximate driving distance","from":"vienna"},
+    {"world":"eu","to":"bratislava","mode":"road","distance_m":200000,"source":"bratislava-travel","ref":"Budapest to Bratislava, 200 km","basis":"published approximate driving distance","from":"budapest"},
+    {"world":"eu","to":"vienna","mode":"road","distance_m":80000,"source":"tm-bratislava-vienna","ref":"Bratislava, Slovakia to Vienna, Austria, 80 km","basis":"published approximate driving distance","from":"bratislava"},
+    {"world":"eu","to":"budapest","mode":"road","distance_m":204000,"source":"tm-bratislava-budapest","ref":"Bratislava, Slovakia to Budapest, Hungary, 204 km","basis":"published approximate driving distance","from":"bratislava"},
+    {"world":"na","to":"buffalo","mode":"road","distance_m":102563,"source":"ny-thruway","ref":"I-90 exits 46 (362.44 mi) to 53 (426.17 mi)","basis":"interchange mileage difference","from":"rochester"},
+    {"world":"na","to":"albany","mode":"road","distance_m":136311,"source":"ny-thruway","ref":"I-90 exits 24 (148.15 mi) to 31 (232.85 mi); opposite mainline direction","basis":"same documented mainline milepost difference","from":"utica"},
+    {"world":"na","to":"utica","mode":"road","distance_m":74159,"source":"ny-thruway","ref":"I-90 exits 31 (232.85 mi) to 35 (278.93 mi); opposite mainline direction","basis":"same documented mainline milepost difference","from":"syracuse"},
+    {"world":"na","to":"syracuse","mode":"road","distance_m":134396,"source":"ny-thruway","ref":"I-90 exits 35 (278.93 mi) to 46 (362.44 mi); opposite mainline direction","basis":"same documented mainline milepost difference","from":"rochester"},
+    {"world":"na","to":"rochester","mode":"road","distance_m":102563,"source":"ny-thruway","ref":"I-90 exits 46 (362.44 mi) to 53 (426.17 mi); opposite mainline direction","basis":"same documented mainline milepost difference","from":"buffalo"},
+    {"world":"na","to":"chicago","mode":"road","distance_m":863000,"source":"tm-buffalo-chicago","ref":"Buffalo, NY to Chicago, IL, 863 km","basis":"published approximate driving distance","from":"buffalo"},
+    {"world":"na","to":"buffalo","mode":"road","distance_m":863000,"source":"tm-chicago-buffalo","ref":"Chicago, IL to Buffalo, NY, 863 km","basis":"published approximate driving distance","from":"chicago"},
+    {"world":"na","to":"buffalo","mode":"road","distance_m":158000,"source":"tm-toronto-buffalo","ref":"Toronto, Canada to Buffalo, NY, 158 km","basis":"published approximate driving distance","from":"toronto"},
+    {"world":"na","to":"toronto","mode":"road","distance_m":158000,"source":"tm-buffalo-toronto","ref":"Buffalo, NY to Toronto, Canada, 158 km","basis":"published approximate driving distance","from":"buffalo"},
+    {"world":"na","to":"montreal","mode":"road","distance_m":357000,"source":"tm-albany-montreal","ref":"Albany, NY to Montreal, Canada, 357 km","basis":"published approximate driving distance","from":"albany"},
+    {"world":"na","to":"albany","mode":"road","distance_m":357000,"source":"tm-montreal-albany","ref":"Montreal, Canada to Albany, NY, 357 km","basis":"published approximate driving distance","from":"montreal"},
+    {"world":"na","to":"montreal","mode":"road","distance_m":544000,"source":"tm-toronto-montreal","ref":"Toronto, Canada to Montreal, Canada, 544 km","basis":"published approximate driving distance","from":"toronto"},
+    {"world":"na","to":"halifax","mode":"road","distance_m":1247000,"source":"tm-montreal-halifax","ref":"Montreal, Canada to Halifax, Canada, 1247 km","basis":"published approximate driving distance","from":"montreal"},
+    {"world":"na","to":"north-sydney","mode":"road","distance_m":408000,"source":"nova-scotia","ref":"Halifax to North Sydney, 408 km","basis":"published approximate driving distance","from":"halifax"},
+    {"world":"na","to":"port-aux-basques","mode":"ferry","distance_m":178000,"source":"marine-atlantic","ref":"North Sydney ↔ Port aux Basques, 178 km, about 7 hours","basis":"published sea corridor distance","crossing_minutes":420,"duration_source":"marine-atlantic","from":"north-sydney"},
+    {"world":"na","to":"north-sydney","mode":"ferry","distance_m":178000,"source":"marine-atlantic","ref":"North Sydney ↔ Port aux Basques, 178 km, about 7 hours","basis":"published sea corridor distance","crossing_minutes":420,"duration_source":"marine-atlantic","from":"port-aux-basques"},
+    {"world":"eu","from":"glasgow","to":"dundee","mode":"road","distance_m":134000,"source":"tm-glasgow-dundee","ref":"Glasgow, United Kingdom to Dundee, United Kingdom, 134 km","basis":"published approximate driving distance"},
+    {"world":"eu","from":"london","to":"glasgow","mode":"road","distance_m":663000,"source":"tm-london-glasgow","ref":"London, United Kingdom to Glasgow, United Kingdom, 663 km","basis":"published approximate driving distance"},
+    {"world":"eu","from":"aberdeen","to":"dundee","mode":"road","distance_m":101000,"source":"tm-aberdeen-dundee","ref":"Aberdeen, United Kingdom to Dundee, United Kingdom, 101 km","basis":"published approximate driving distance"},
+    {"world":"eu","from":"edinburgh","to":"dundee","mode":"road","distance_m":105000,"source":"tm-edinburgh-dundee","ref":"Edinburgh, United Kingdom to Dundee, United Kingdom, 105 km","basis":"published approximate driving distance"},
+    {"world":"eu","from":"perth","to":"dundee","mode":"road","distance_m":40000,"source":"tm-perth-dundee","ref":"Perth, United Kingdom to Dundee, United Kingdom, 40 km","basis":"published approximate driving distance"},
+    {"world":"eu","from":"paris","to":"calais","mode":"road","distance_m":290000,"source":"tm-paris-calais","ref":"Paris, France to Calais, France, 290 km","basis":"published approximate driving distance"},
+    {"world":"eu","from":"brussels","to":"paris","mode":"road","distance_m":304000,"source":"tm-brussels-paris","ref":"Brussels, Belgium to Paris, France, 304 km","basis":"published approximate driving distance"},
+    {"world":"eu","from":"prague","to":"hamburg","mode":"road","distance_m":639000,"source":"tm-prague-hamburg","ref":"Prague, Czech Republic to Hamburg, Germany, 639 km","basis":"published approximate driving distance"},
+    {"world":"eu","from":"bratislava","to":"prague","mode":"road","distance_m":328000,"source":"tm-bratislava-prague","ref":"Bratislava, Slovakia to Prague, Czech Republic, 328 km","basis":"published approximate driving distance"},
+    {"world":"na","from":"montreal","to":"toronto","mode":"road","distance_m":544000,"source":"tm-montreal-toronto","ref":"Montreal, Canada to Toronto, Canada, 544 km","basis":"published approximate driving distance"},
+    {"world":"na","from":"halifax","to":"montreal","mode":"road","distance_m":1247000,"source":"tm-halifax-montreal","ref":"Halifax, Canada to Montreal, Canada, 1247 km","basis":"published approximate driving distance"},
+    {"world":"na","from":"north-sydney","to":"halifax","mode":"road","distance_m":398000,"source":"tm-north-sydney-halifax","ref":"North Sydney, Canada to Halifax, Canada, 398 km","basis":"published approximate driving distance"}
   ]
 }

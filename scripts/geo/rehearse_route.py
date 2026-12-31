@@ -2,9 +2,9 @@
 import argparse, json, pathlib, sys
 from prepare_osm import shortest, demand
 
-def route_facilities(route, edges, facilities):
+def route_facilities(route, edges, facilities, edge_index=None):
     if not route:return []
-    by_id={e["id"]:e for e in edges}
+    by_id=edge_index if edge_index is not None else {e["id"]:e for e in edges}
     offsets={route["from_road_node"]:0};offset=0
     for ref in route["edge_ids"]:
         e=by_id[ref]

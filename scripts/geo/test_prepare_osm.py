@@ -52,8 +52,8 @@ class PreparationTest(unittest.TestCase):
         xml='''<osm version="0.6" generator="test"><node id="1" lat="50" lon="10"/><node id="2" lat="50" lon="10.01"><tag k="highway" v="rest_area"/></node><node id="3" lat="50" lon="10.02"/><node id="4" lat="50.01" lon="10.01"><tag k="barrier" v="gate"/></node><node id="5" lat="50.02" lon="10.01"/><way id="10"><nd ref="1"/><nd ref="2"/><nd ref="3"/><tag k="highway" v="primary"/></way><way id="20"><nd ref="2"/><nd ref="4"/><tag k="highway" v="primary"/></way><way id="30"><nd ref="2"/><nd ref="5"/><tag k="highway" v="secondary"/></way></osm>'''
         with tempfile.TemporaryDirectory() as d:
             p=pathlib.Path(d)/"fixture.osm";p.write_text(xml)
-            a=read_extract(p,set());b=read_extract(p,{30})
-        self.assertEqual(set(a.ways),{10});self.assertEqual(set(b.ways),{10,30})
+            a=read_extract(p,set());b=read_extract(p,{30});c=read_extract(p,set(),major_secondary=True);bounded=read_extract(p,set(),major_secondary=True,bounds=(9.99,49.99,10.03,50.005))
+        self.assertEqual(set(a.ways),{10});self.assertEqual(set(b.ways),{10,30});self.assertEqual(set(c.ways),{10,30});self.assertEqual(set(bounded.ways),{10})
         self.assertEqual(a.holds["barrier-or-restricted-node"],1)
         self.assertEqual(a.facilities[0]["kind"],"rest-area")
     def test_route_stop_offsets_are_candidates_only(self):

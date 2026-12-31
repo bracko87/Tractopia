@@ -78,7 +78,9 @@ def facility(ref, tags, coords=None):
             "truck_access_tag": tags.get("hgv"), "overnight_tags": {k:v for k,v in tags.items() if "overnight" in k or k in ("parking:condition", "maxstay", "opening_hours")},
             "overnight_confirmed": False, "direction_confirmed": False, "review_required": True}
 
-def read_extract(path, connectors):
+def read_extract(path, connectors, major_secondary=False, bounds=None):
+    def inside(p):
+        return bounds is None or (bounds[0]<=p[0]<=bounds[2] and bounds[1]<=p[1]<=bounds[3])
     import osmium
     class Handler(osmium.SimpleHandler):
         def __init__(self):
@@ -100,6 +102,7 @@ def read_extract(path, connectors):
             if not n.location.valid():
                 return
             xy = [n.location.lon, n.location.lat]
+            if not inside(xy):return
             self.add_facility(facility("n"+str(n.id), t, xy))
             if t.get("place") in ("city","town","village") and t.get("name"):
                 demand(len(self.places) < MAX_CITIES, "Place limit; choose smaller extract")
@@ -110,7 +113,7 @@ def read_extract(path, connectors):
             if f:
                 self.add_facility(f)
             cls = t.get("highway")
-            if cls not in MAIN and not (cls in CONNECTORS and w.id in connectors):
+            if cls not in MAIN and not (major_secondary and cls in ("secondary","secondary_link")) and not (cls in CONNECTORS and w.id in connectors):
                 return
             ds, reason = directions(t)
             if not ds:
@@ -119,6 +122,9 @@ def read_extract(path, connectors):
             refs = [(n.ref, [n.location.lon,n.location.lat] if n.location.valid() else None) for n in w.nodes]
             if len(refs)<2 or any(xy is None for _,xy in refs) or any(a[0]==b[0] for a,b in zip(refs,refs[1:])):
                 self.holds["incomplete-or-degenerate-way"] += 1
+                return
+            if bounds is not None and not all(inside(xy) for _,xy in refs):
+                self.holds["outside-source-bounds"]+=1
                 return
             if any(n in self.blocked_nodes for n,_ in refs):
                 self.holds["barrier-or-restricted-node"] += 1
@@ -204,14 +210,18 @@ def nearest_nodes(items, coords, radius=2500):
         out.append({**item,"candidate_road_node":best[1] if best[0]<=radius else None,"candidate_distance_m":round(best[0]) if best[0]<=radius else None,"access_verified":False})
     return out
 
-def shortest(nodes, edges, turns, start, end):
-    if start==end or start not in nodes or end not in nodes:
-        return None
+def search_index(edges, turns):
     adj=collections.defaultdict(list); rules=collections.defaultdict(list)
     for e in edges:
         adj[e["from"]].append(e)
     for fw,n,tw,r in turns:
         rules[(n,fw)].append((tw,r))
+    return adj,rules
+
+def shortest(nodes, edges, turns, start, end, prepared=None):
+    if start==end or start not in nodes or end not in nodes:
+        return None
+    adj,rules=prepared if prepared is not None else search_index(edges,turns)
     # Keep incoming way state so restrictions at shared junctions are respected.
     origin=(start,0); scores={origin:0}; prev={}; q=[(0,start,0)]
     while q:
@@ -256,10 +266,17 @@ def main():
     parser.add_argument("--out",required=True,type=pathlib.Path)
     parser.add_argument("--catalogue",type=pathlib.Path,help="Local approved city export: {world,cities:[id,name,country,lat,lon]}")
     parser.add_argument("--connectors",type=pathlib.Path,help="Owner-selected real OSM connector way IDs, JSON array")
+    parser.add_argument("--major-secondary",action="store_true",help="Allow secondary through-road source geometry offline; final network stays sparse and candidate-only")
+    parser.add_argument("--bounds",nargs=4,type=float,metavar=("WEST","SOUTH","EAST","NORTH"),help="Bound offline source preparation; not an administrative boundary")
     parser.add_argument("--route",nargs=2,metavar=("PLACE_A","PLACE_B"),help="Rehearse between proposed road anchors, not city-centre routes")
     args=parser.parse_args()
-    demand(region_allowed(args.world,args.country,args.region),"Region does not belong to selected game world; check approved geographical coverage")
-    demand(args.source.is_file() and 0<args.source.stat().st_size<=MAX_INPUT,"Use a regional source file up to 256 MiB")
+    mexico_border=args.world=="na" and args.country=="MX" and args.region=="Mexico border states" and args.bounds is not None
+    demand(region_allowed(args.world,args.country,args.region) or mexico_border,"Region does not belong to selected game world; check approved geographical coverage")
+    if args.bounds is not None:
+        w,s,e,n=args.bounds
+        demand(-180<=w<e<=180 and -90<=s<n<=90 and e-w<=30 and n-s<=20,"Invalid or oversized source bounds")
+    limit=768*1024*1024 if mexico_border else MAX_INPUT
+    demand(args.source.is_file() and 0<args.source.stat().st_size<=limit,"Use a bounded regional source file")
     demand(args.source_url.startswith("https://download.geofabrik.de/"),"Explicit Geofabrik source URL required")
     demand(args.out.resolve()!=args.source.resolve() and not args.out.exists(),"Use a new separate output path")
     connectors=set(json.loads(args.connectors.read_text())) if args.connectors else set()
@@ -269,10 +286,10 @@ def main():
     try: stamp=reader.header().get("osmosis_replication_timestamp")
     finally: reader.close()
     with args.source.open("rb") as f: digest=hashlib.file_digest(f,"sha256").hexdigest()
-    h=read_extract(args.source,connectors)
+    h=read_extract(args.source,connectors,args.major_secondary,args.bounds)
     # Geofabrik extracts can extend across borders. No country membership or city connection is asserted by an extract name.
     used_coords={n:h.coords[n] for _,_,refs in h.ways.values() for n in refs}
-    places=nearest_nodes(h.places,used_coords)
+    places=nearest_nodes(h.places,used_coords) if not args.catalogue or args.route else []
     cities=[]
     if args.catalogue:
         c=json.loads(args.catalogue.read_text())
@@ -289,7 +306,7 @@ def main():
     extra={x["candidate_road_node"] for x in places+cities+facilities if x["candidate_road_node"] is not None}
     nodes,edges=compact(h.ways,h.coords,extra,h.turns)
     report=audit(nodes,edges)
-    report.update({"source_road_vertices":len(used_coords),"source_road_ways":len(h.ways),"facility_candidates":len(facilities),"facility_types":dict(collections.Counter(f["kind"] for f in facilities)),"facilities_with_proposed_road_anchor":sum(f["candidate_road_node"] is not None for f in facilities),"overnight_confirmed":0,"place_candidates":len(places),"catalogue_provided":bool(args.catalogue),"catalogue_city_candidates":len(cities),"catalogue_with_proposed_anchor":sum(c["candidate_road_node"] is not None for c in cities),"catalogue_confirmed_connections":0,"hold_counts":dict(h.holds),"simple_turn_restrictions":len(h.turns)})
+    report.update({"source_road_vertices":len(used_coords),"source_road_ways":len(h.ways),"facility_candidates":len(facilities),"facility_types":dict(collections.Counter(f["kind"] for f in facilities)),"facilities_with_proposed_road_anchor":sum(f["candidate_road_node"] is not None for f in facilities),"overnight_confirmed":0,"place_candidates":len(places),"catalogue_provided":bool(args.catalogue),"major_secondary":args.major_secondary,"source_bounds":args.bounds,"catalogue_city_candidates":len(cities),"catalogue_with_proposed_anchor":sum(c["candidate_road_node"] is not None for c in cities),"catalogue_confirmed_connections":0,"hold_counts":dict(h.holds),"simple_turn_restrictions":len(h.turns)})
     route=None
     if args.route:
         endpoints=[]

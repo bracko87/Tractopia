@@ -1,6 +1,6 @@
 """Offline sparse city-corridor proposals. Actual city access and activation require review."""
 import argparse,collections,heapq,json,math,pathlib,sys
-from prepare_osm import COUNTRIES,demand,nearest_nodes,shortest
+from prepare_osm import COUNTRIES,demand,nearest_nodes,shortest,search_index
 from rehearse_route import route_facilities
 from simplify_corridors import simplify,stops_for_corridor
 MAX_REGIONAL_CITIES=500
@@ -67,7 +67,7 @@ def build_corridor(graph,route,a,b,index):
         demand(not source_nodes or source_nodes[-1]==edge["nodes"][0],"Discontinuous sourced road")
         source_nodes.extend(edge["nodes"] if not source_nodes else edge["nodes"][1:])
     points=simplify([graph["coordinates"][str(n)] for n in source_nodes])
-    stops=stops_for_corridor(route_facilities(route,graph["edges"],graph["facility_candidates"]),route["distance_m"])
+    stops=stops_for_corridor(route_facilities(route,graph["edges"],graph["facility_candidates"],index),route["distance_m"])
     return {"from_city_id":a["city_id"],"to_city_id":b["city_id"],"from":a["name"],"to":b["name"],"from_road_node":route["from_road_node"],"to_road_node":route["to_road_node"],
             "road_anchor_distance_m":route["distance_m"],"anchor_offsets_m":[a["candidate_distance_m"],b["candidate_distance_m"]],
             "display_points":points,"source_edge_ids":route["edge_ids"],"selected_facilities":stops,
@@ -114,7 +114,7 @@ def connect(graph,catalogue):
     collision_ids={c for ids in occupied.values() if len(ids)>1 for c in ids}
     unresolved=[{"city_id":c["city_id"],"name":c["name"],"reason":"shared-road-anchor" if c["city_id"] in collision_ids else "no-nearby-retained-road-node"} for c in cities if c["city_id"] not in anchors]
     pairs=pair_candidates(coords,graph["edges"],anchors)
-    index={e["id"]:e for e in graph["edges"]};corridors=[];held=[];attempts=0
+    index={e["id"]:e for e in graph["edges"]};prepared=search_index(graph["edges"],graph["turn_restrictions"]);corridors=[];held=[];attempts=0
     parent={c:c for c in anchors}
     def root(a):
         while parent[a]!=a:parent[a]=parent[parent[a]];a=parent[a]
@@ -125,7 +125,7 @@ def connect(graph,catalogue):
         if root(a)==root(b):deferred.append((a,b));continue
         attempts+=1;added=[]
         for x,y in [(a,b),(b,a)]:
-            route=shortest(coords,graph["edges"],graph["turn_restrictions"],anchors[x],anchors[y])
+            route=shortest(coords,graph["edges"],graph["turn_restrictions"],anchors[x],anchors[y],prepared)
             if not route:
                 held.append({"from_city_id":x,"to_city_id":y,"reason":"no-sourced-directed-road"});continue
             try:added.append(build_corridor(graph,route,by_city[x],by_city[y],index))
@@ -138,7 +138,7 @@ def connect(graph,catalogue):
         if a in extras or b in extras or all(x in outgoing and x in incoming for x in (a,b)):continue
         attempts+=1;added=[]
         for x,y in [(a,b),(b,a)]:
-            route=shortest(coords,graph["edges"],graph["turn_restrictions"],anchors[x],anchors[y])
+            route=shortest(coords,graph["edges"],graph["turn_restrictions"],anchors[x],anchors[y],prepared)
             if not route:held.append({"from_city_id":x,"to_city_id":y,"reason":"no-sourced-directed-road"});continue
             try:added.append(build_corridor(graph,route,by_city[x],by_city[y],index))
             except ValueError as exc:held.append({"from_city_id":x,"to_city_id":y,"reason":str(exc)})

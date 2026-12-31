@@ -1,0 +1,286 @@
+{
+  "version": 1,
+  "review_date": "2026-12-31",
+  "status": "candidate-only",
+  "city_source": {
+    "name": "GeoNames",
+    "license": "CC BY",
+    "url": "https://www.geonames.org/export/",
+    "attribution": "GeoNames; individual records at https://www.geonames.org/{geonames_id}"
+  },
+  "groups": [
+    {
+      "id": "poland-motorways",
+      "source": {
+        "name": "Polish GDDKiA published motorway lengths",
+        "url": "https://www.gov.pl/",
+        "license": "Gov.pl public official materials / text CC BY-SA 4.0, third-party exceptions",
+        "reuse_basis": "open-license",
+        "terms_url": "https://www.gov.pl/web/gov/prawa-autorskie",
+        "attribution": "Source: GDDKiA, Gov.pl; factual lengths. Preserve applicable CC BY-SA 4.0 attribution/share-alike and check exclusions."
+      },
+      "cities": [
+        {
+          "geonames_id": 3099434,
+          "world": "eu",
+          "country": "PL",
+          "region": "PL.82",
+          "name": "Gdańsk",
+          "lat": 54.35227,
+          "lon": 18.64912
+        },
+        {
+          "geonames_id": 3083271,
+          "world": "eu",
+          "country": "PL",
+          "region": "PL.73",
+          "name": "Toruń",
+          "lat": 53.01375,
+          "lon": 18.59814
+        },
+        {
+          "geonames_id": 3084464,
+          "world": "eu",
+          "country": "PL",
+          "region": "PL.74",
+          "name": "Stryków",
+          "lat": 51.90224,
+          "lon": 19.60536
+        },
+        {
+          "geonames_id": 3095321,
+          "world": "eu",
+          "country": "PL",
+          "region": "PL.86",
+          "name": "Konin",
+          "lat": 52.22338,
+          "lon": 18.25121
+        }
+      ],
+      "corridors": [
+        {
+          "world": "eu",
+          "from_geonames_id": 3099434,
+          "to_geonames_id": 3083271,
+          "road_class": "motorway",
+          "published_distance": 152,
+          "published_unit": "km",
+          "source_record_ref": "GDDKiA A1 Rusocin–Toruń Południe concession section",
+          "evidence_url": "https://www.gov.pl/web/gddkia/stanowisko-gddkia-w-sprawie-oplat-na-koncesyjnym-odcinku-autostrady-a2-1",
+          "scope": "Approximate interchange corridor extent; city anchors require review."
+        },
+        {
+          "world": "eu",
+          "from_geonames_id": 3083271,
+          "to_geonames_id": 3084464,
+          "road_class": "motorway",
+          "published_distance": 144,
+          "published_unit": "km",
+          "source_record_ref": "GDDKiA Bydgoszcz A1 Toruń–Stryków completed project length",
+          "evidence_url": "https://www.gov.pl/web/gddkia-bydgoszcz/20-lat-inwestycji-drogowych-z-dofinansowaniem-ue",
+          "scope": "Project length; review interchange continuity and city access."
+        },
+        {
+          "world": "eu",
+          "from_geonames_id": 3084464,
+          "to_geonames_id": 3095321,
+          "road_class": "motorway",
+          "published_distance": 99,
+          "published_unit": "km",
+          "source_record_ref": "GDDKiA A2 Konin–Stryków toll section length",
+          "evidence_url": "https://www.gov.pl/web/gddkia/wakacyjne-podroze-po-bezplatnych-autostradach",
+          "scope": "Toll-section extent; direction shown is a draft orientation; review city access."
+        }
+      ]
+    },
+    {
+      "id": "us-regional-interstates",
+      "source": {
+        "name": "FHWA Interstate Route Log",
+        "url": "https://www.fhwa.dot.gov/",
+        "license": "US federal government route log facts; public domain subject to third-party exceptions",
+        "reuse_basis": "public-domain",
+        "terms_url": "https://www.fhwa.dot.gov/publications/research/general/15058/024.cfm",
+        "attribution": "Source: U.S. Department of Transportation, Federal Highway Administration, Interstate Route Log, Table 1."
+      },
+      "cities": [
+        {
+          "geonames_id": 5525577,
+          "world": "na",
+          "country": "US",
+          "region": "US.TX",
+          "name": "Lubbock",
+          "lat": 33.57786,
+          "lon": -101.85517
+        },
+        {
+          "geonames_id": 5516233,
+          "world": "na",
+          "country": "US",
+          "region": "US.TX",
+          "name": "Amarillo",
+          "lat": 35.222,
+          "lon": -101.8313
+        },
+        {
+          "geonames_id": 5003132,
+          "world": "na",
+          "country": "US",
+          "region": "US.MI",
+          "name": "Muskegon",
+          "lat": 43.23418,
+          "lon": -86.24839
+        },
+        {
+          "geonames_id": 4990729,
+          "world": "na",
+          "country": "US",
+          "region": "US.MI",
+          "name": "Detroit",
+          "lat": 42.33143,
+          "lon": -83.04575
+        }
+      ],
+      "corridors": [
+        {
+          "world": "na",
+          "from_geonames_id": 5525577,
+          "to_geonames_id": 5516233,
+          "road_class": "motorway",
+          "published_distance": 128.44,
+          "published_unit": "mi",
+          "source_record_ref": "FHWA Interstate route log table 1, I-27, Texas",
+          "evidence_url": "https://www.fhwa.dot.gov/planning/national_highway_system/interstate_highway_system/routefinder/table01.cfm",
+          "scope": "Published route extent; verify termini and mileage scope before city use."
+        },
+        {
+          "world": "na",
+          "from_geonames_id": 5003132,
+          "to_geonames_id": 4990729,
+          "road_class": "motorway",
+          "published_distance": 187.05,
+          "published_unit": "mi",
+          "source_record_ref": "FHWA Interstate route log table 1, I-96, Michigan",
+          "evidence_url": "https://www.fhwa.dot.gov/planning/national_highway_system/interstate_highway_system/routefinder/table01.cfm",
+          "scope": "Published route from Muskegon area (Norton Shores) to Detroit, not city-centre routing."
+        }
+      ]
+    }
+  ],
+  "held": [
+    {
+      "id": "arizona-i10",
+      "world": "na",
+      "mode": "road",
+      "from_name": "Phoenix",
+      "to_name": "Tucson",
+      "published_distance": 110,
+      "published_unit": "mi",
+      "duration_minutes": null,
+      "evidence_url": "https://azdot.gov/blog-article/marking-miles-one-milepost-time",
+      "reason": "Computed difference of published markers 255 and 145. This would connect two prior Arizona candidates; verify source reuse and actual anchor/access scope before drafting.",
+      "status": "held-not-importable"
+    },
+    {
+      "id": "whitehorse-haines-junction",
+      "world": "na",
+      "mode": "road",
+      "from_name": "Whitehorse",
+      "to_name": "Haines Junction",
+      "published_distance": 160,
+      "published_unit": "km",
+      "duration_minutes": null,
+      "evidence_url": "https://parks.canada.ca/pn-np/yt/kluane/visit/directions",
+      "reason": "Canadian government website requires prior permission for commercial redistribution unless specified; confirm reusable source and catalogue anchors.",
+      "status": "held-not-importable"
+    },
+    {
+      "id": "haines-border",
+      "world": "na",
+      "mode": "road",
+      "from_name": "Haines (Alaska)",
+      "to_name": "Haines Junction (Yukon)",
+      "published_distance": 249,
+      "published_unit": "km",
+      "duration_minutes": null,
+      "evidence_url": "https://parks.canada.ca/pn-np/yt/kluane/visit/directions",
+      "reason": "Cross-border road; source permission, seasonal truck access and anchors require review.",
+      "status": "held-not-importable"
+    },
+    {
+      "id": "skagway-border",
+      "world": "na",
+      "mode": "road",
+      "from_name": "Skagway (Alaska)",
+      "to_name": "Whitehorse (Yukon)",
+      "published_distance": 179,
+      "published_unit": "km",
+      "duration_minutes": null,
+      "evidence_url": "https://parks.canada.ca/pn-np/yt/kluane/visit/directions",
+      "reason": "Cross-border road; source permission, seasonal truck access and anchors require review.",
+      "status": "held-not-importable"
+    },
+    {
+      "id": "belle-isle-ferry",
+      "world": "na",
+      "mode": "ferry",
+      "from_name": "St. Barbe",
+      "to_name": "Blanc-Sablon",
+      "published_distance": 36,
+      "published_unit": "km",
+      "duration_minutes": 105,
+      "evidence_url": "https://www.gov.nl.ca/ti/ferryservices/schedules/j-pollo/",
+      "reason": "Province publishes vehicle capacity including tractor trailers and a crossing duration; commercial reuse and actual eligible port anchors unresolved.",
+      "status": "held-not-importable"
+    },
+    {
+      "id": "ambassador-bridge",
+      "world": "na",
+      "mode": "road",
+      "from_name": "Detroit",
+      "to_name": "Windsor",
+      "published_distance": 1.6,
+      "published_unit": "mi",
+      "duration_minutes": null,
+      "evidence_url": "https://ops.fhwa.dot.gov/freight/documents/ambass_brdg_over.pdf",
+      "reason": "Historic tollbooth-to-inspection extent is not full city-to-city road distance; verify source provenance, current cross-border conditions and city connector length.",
+      "status": "held-not-importable"
+    },
+    {
+      "id": "oresund-link",
+      "world": "eu",
+      "mode": "road",
+      "from_name": "Copenhagen",
+      "to_name": "Malmö",
+      "published_distance": 16,
+      "published_unit": "km",
+      "duration_minutes": null,
+      "evidence_url": "https://data.oresundsbron.com/cms/download/%C3%98resundsbron%20och%20regionen%202009.pdf",
+      "reason": "Bridge/tunnel extent only, not city-to-city distance; find reusable corridor and connector evidence.",
+      "status": "held-not-importable"
+    },
+    {
+      "id": "brodick-troon",
+      "world": "eu",
+      "mode": "ferry",
+      "from_name": "Brodick",
+      "to_name": "Troon",
+      "published_distance": 15,
+      "published_unit": "nm",
+      "duration_minutes": 70,
+      "evidence_url": "https://www.transport.gov.scot/media/35913/pba-report-final-for-publication-12-april.pdf",
+      "reason": "Historic appraisal length and 70-minute estimated crossing at 14.5 knots, not confirmed current sailing schedule. Third-party rights and freight access require review.",
+      "status": "held-not-importable"
+    }
+  ],
+  "discovered_sources": [
+    {
+      "id": "alberta-distance-matrix",
+      "url": "https://open.canada.ca/data/en/dataset/6bac5dab-8c85-4c24-9216-9ae6b98956cc",
+      "download_url": "https://open.alberta.ca/dataset/6bac5dab-8c85-4c24-9216-9ae6b98956cc/resource/8857d9d1-9e5e-481f-91e0-e3b2b2583f26/download/alberta-driving-distance-matrix.csv",
+      "license": "Open Government Licence - Alberta",
+      "status": "raw file unavailable; no rows imported",
+      "scope": "393 municipality driving-distance matrix; select sparse connecting corridors only after inspecting CSV and reviewing truck access."
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import pg from 'pg';
 import {auditConnectivity,worldMap} from '../world-map.mjs';
 import {reviewedRoute} from '../reviewed-routing.mjs';
@@ -35,6 +36,11 @@ test('GEO-008.8 local PostgreSQL map isolation, geographic shapes, truck stops a
   }
   const a=await addCity('eu','DE','DE.fixture','Fixture A',52,10,99000001),b=await addCity('eu','DE','DE.fixture','Fixture B',52,11,99000002),c=await addCity('eu','DE','DE.fixture','Fixture isolated',53,11,99000003);
   const na=await addCity('na','CA','CA.fixture','Fixture Canada',50,-110,99000004);
+  const exportSql=fs.readFileSync(new URL('../../database/audits/geo-00811-city-export.sql',import.meta.url),'utf8');
+  const {rows:[exported]}=await db.query(exportSql);const {worlds}=exported.catalogue;
+  assert.deepEqual(worlds.find(w=>w.world==='eu').cities.map(x=>x.id),[a,b,c]);
+  assert.deepEqual(worlds.find(w=>w.world==='na').cities.map(x=>x.id),[na]);
+  assert.equal(worlds.find(w=>w.world==='eu').cities[0].geonames_id,'99000001');
   const add=async(from,to)=>db.query("INSERT INTO tractopia.route_links(world_id,from_city_id,to_city_id,transport_mode,road_class,distance_m,source_batch_id,source_record_ref,evidence_url,verified_at) VALUES('eu',$1,$2,'road','motorway',90000,$3,'test road','https://example.invalid/map',now())",[from,to,batch]);
   await add(a,b);await add(b,a);
   const addShape=points=>db.query("INSERT INTO tractopia.route_link_shapes VALUES('eu',$1,$2,'road',$3,$4,'fixture trace',now())",[a,b,JSON.stringify(points),batch]);
@@ -52,6 +58,7 @@ test('GEO-008.8 local PostgreSQL map isolation, geographic shapes, truck stops a
   await assert.rejects(api.query('SELECT * FROM tractopia.route_rest_stops'),/permission denied/);
   await assert.rejects(api.query('SELECT * FROM tractopia.route_link_shapes'),/permission denied/);
   await db.query('UPDATE tractopia.cities SET active=false WHERE id=$1',[b]);const changed=await worldMap(api,'eu');assert.equal(changed.links.length,0);assert.equal(changed.stops.length,0);assert.equal(changed.cities.length,2);
+  const later=(await db.query(exportSql)).rows[0].catalogue;assert.deepEqual(later.worlds.find(w=>w.world==='eu').cities.map(x=>x.id),[a,c]);
  }finally{
   await db.query('BEGIN');try{
    await db.query('DELETE FROM tractopia.route_links WHERE source_batch_id=ANY($1::bigint[])',[batchIds]);

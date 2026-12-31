@@ -1,0 +1,694 @@
+{
+  "status": "candidate-only",
+  "catalogue_kind": "OSM-place-sample-not-game-catalogue",
+  "regions": [
+    {
+      "world": "eu",
+      "country": "LI",
+      "region": "Liechtenstein",
+      "source_sha256": "401eada0a1bb474172a2e7ccec3af1bc750c825046013d203e84bbe92003cc6d",
+      "audit": {
+        "regional_cities": 21,
+        "cities_with_any_candidate": 16,
+        "cities_with_both_directions": 16,
+        "weak_components": 10,
+        "largest_component": 5,
+        "roundtrip_at_largest_anchor": 5,
+        "coverage_gaps": [
+          {
+            "city_id": "sample:liechtenstein:n32011242",
+            "name": "Planken",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n240060684",
+            "name": "Schaanwald",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n240077147",
+            "name": "Schellenberg",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n240079149",
+            "name": "Schaan",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n240092661",
+            "name": "Triesen",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n240100249",
+            "name": "Balzers",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n240106262",
+            "name": "Triesenberg",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n240120066",
+            "name": "Ruggell",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n347290636",
+            "name": "Malbun",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n935278226",
+            "name": "Rotenboden",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n1796218506",
+            "name": "Steg",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n1932181216",
+            "name": "Vaduz",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n3577169505",
+            "name": "Ebenholz",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n4458494629",
+            "name": "Masescha",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n4740289308",
+            "name": "Mühleholz",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:liechtenstein:n6388202794",
+            "name": "Mäls",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          }
+        ],
+        "catalogue_total": 21,
+        "outside_regional_extent_same_country": 0,
+        "unique_proposed_anchors": 16,
+        "unresolved_anchors": 5,
+        "candidate_neighbor_pairs": 11,
+        "attempted_pairs": 11,
+        "directed_corridors": 22,
+        "selected_facility_records": 0,
+        "confirmed_city_connections": 0,
+        "activated": 0
+      }
+    },
+    {
+      "world": "eu",
+      "country": "DE",
+      "region": "Hamburg",
+      "source_sha256": "4da7c6360a13d491e17b6e9eb559fddc065989bef0ef0413cdb10f42f4e1a62c",
+      "audit": {
+        "regional_cities": 10,
+        "cities_with_any_candidate": 0,
+        "cities_with_both_directions": 0,
+        "weak_components": 10,
+        "largest_component": 1,
+        "roundtrip_at_largest_anchor": 1,
+        "coverage_gaps": [
+          {
+            "city_id": "sample:hamburg:n20833623",
+            "name": "Hamburg",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:hamburg:n286510955",
+            "name": "Fünfhausen",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:hamburg:n308819658",
+            "name": "Howe",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:hamburg:n374105086",
+            "name": "Beckedorf",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:hamburg:n375788139",
+            "name": "Hoopte",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:hamburg:n504587234",
+            "name": "Wiemerskamp",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:hamburg:n1588721448",
+            "name": "Fliegenberg",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming"
+            ]
+          },
+          {
+            "city_id": "sample:hamburg:n1588721454",
+            "name": "Over",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:hamburg:n1665807707",
+            "name": "Havighorst",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:hamburg:n6946359961",
+            "name": "Voßmoor",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          }
+        ],
+        "catalogue_total": 10,
+        "outside_regional_extent_same_country": 0,
+        "unique_proposed_anchors": 3,
+        "unresolved_anchors": 7,
+        "candidate_neighbor_pairs": 0,
+        "attempted_pairs": 0,
+        "directed_corridors": 0,
+        "selected_facility_records": 0,
+        "confirmed_city_connections": 0,
+        "activated": 0
+      }
+    },
+    {
+      "world": "na",
+      "country": "US",
+      "region": "Rhode-Island",
+      "source_sha256": "4718862f01b122d010367c85b0ba8574f7996b9653ab0bbd8e53f5271fd5f46f",
+      "audit": {
+        "regional_cities": 38,
+        "cities_with_any_candidate": 30,
+        "cities_with_both_directions": 24,
+        "weak_components": 11,
+        "largest_component": 22,
+        "roundtrip_at_largest_anchor": 1,
+        "coverage_gaps": [
+          {
+            "city_id": "sample:rhode-island:n158811174",
+            "name": "Westerly",
+            "gaps": [
+              "no-incoming"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158811402",
+            "name": "Little Compton",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158811732",
+            "name": "Coventry",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158811904",
+            "name": "Providence",
+            "gaps": [
+              "no-outgoing",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158813296",
+            "name": "Barrington",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158814108",
+            "name": "Central Falls",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158815340",
+            "name": "Pawtucket",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158816155",
+            "name": "North Smithfield",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158817217",
+            "name": "Cranston",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158837846",
+            "name": "Newport",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158838236",
+            "name": "North Providence",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158846593",
+            "name": "Middletown",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158846678",
+            "name": "Narragansett",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158851245",
+            "name": "Portsmouth",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158851731",
+            "name": "Woonsocket",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158855386",
+            "name": "Exeter",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158855884",
+            "name": "East Providence",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158858013",
+            "name": "Hopkinton",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158858104",
+            "name": "Warren",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158858609",
+            "name": "Bristol",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158861643",
+            "name": "Jamestown",
+            "gaps": [
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158863860",
+            "name": "Warwick",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158871579",
+            "name": "North Kingstown",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158902941",
+            "name": "East Greenwich",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158903543",
+            "name": "Smithfield",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158903676",
+            "name": "West Warwick",
+            "gaps": [
+              "no-outgoing",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158906053",
+            "name": "Charlestown",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158918194",
+            "name": "Foster",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n158919155",
+            "name": "Cumberland",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n2418128723",
+            "name": "Richmond",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n2439158519",
+            "name": "South Kingstown",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n2439163623",
+            "name": "Burrillville",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n2440676405",
+            "name": "Scituate",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n2440679314",
+            "name": "Glocester",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n2440680202",
+            "name": "Lincoln",
+            "gaps": [
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n2440685822",
+            "name": "Johnston",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n2440687051",
+            "name": "West Greenwich",
+            "gaps": [
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:rhode-island:n5287431477",
+            "name": "Tiverton",
+            "gaps": [
+              "no-outgoing",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          }
+        ],
+        "catalogue_total": 39,
+        "outside_regional_extent_same_country": 1,
+        "unique_proposed_anchors": 34,
+        "unresolved_anchors": 4,
+        "candidate_neighbor_pairs": 35,
+        "attempted_pairs": 29,
+        "directed_corridors": 47,
+        "selected_facility_records": 4,
+        "confirmed_city_connections": 0,
+        "activated": 0
+      }
+    },
+    {
+      "world": "na",
+      "country": "CA",
+      "region": "Prince-Edward-Island",
+      "source_sha256": "4791c00e92045b7951717236895cf2733cbfdb769cc2b9884bd216f853855bc7",
+      "audit": {
+        "regional_cities": 12,
+        "cities_with_any_candidate": 7,
+        "cities_with_both_directions": 6,
+        "weak_components": 6,
+        "largest_component": 7,
+        "roundtrip_at_largest_anchor": 6,
+        "coverage_gaps": [
+          {
+            "city_id": "sample:pei:n410372338",
+            "name": "Summerside",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:pei:n470026844",
+            "name": "Stratford",
+            "gaps": [
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:pei:n1635888508",
+            "name": "Borden-Carleton",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:pei:n1760402193",
+            "name": "North Rustico",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:pei:n1806547173",
+            "name": "Tignish",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          },
+          {
+            "city_id": "sample:pei:n1806668377",
+            "name": "Alberton",
+            "gaps": [
+              "no-outgoing",
+              "no-incoming",
+              "not-roundtrip-with-largest-component-anchor"
+            ]
+          }
+        ],
+        "catalogue_total": 12,
+        "outside_regional_extent_same_country": 0,
+        "unique_proposed_anchors": 10,
+        "unresolved_anchors": 2,
+        "candidate_neighbor_pairs": 7,
+        "attempted_pairs": 6,
+        "directed_corridors": 11,
+        "selected_facility_records": 2,
+        "confirmed_city_connections": 0,
+        "activated": 0
+      }
+    }
+  ],
+  "world_totals": {
+    "eu": {
+      "catalogue_total": 31,
+      "regional_cities": 31,
+      "unique_proposed_anchors": 19,
+      "cities_with_any_candidate": 16,
+      "cities_with_both_directions": 16,
+      "directed_corridors": 22,
+      "selected_facility_records": 0,
+      "unresolved_anchors": 12
+    },
+    "na": {
+      "catalogue_total": 51,
+      "regional_cities": 50,
+      "unique_proposed_anchors": 44,
+      "cities_with_any_candidate": 37,
+      "cities_with_both_directions": 30,
+      "directed_corridors": 58,
+      "selected_facility_records": 6,
+      "unresolved_anchors": 6
+    }
+  },
+  "actual_game_city_connections_confirmed": 0,
+  "activated": 0,
+  "tests": {
+    "offline_passed": 17,
+    "backend_passed": 21,
+    "export_fixture_regression_passed": true
+  },
+  "actual_private_catalogue_counts": {
+    "eu": 0,
+    "na": 0
+  }
+}

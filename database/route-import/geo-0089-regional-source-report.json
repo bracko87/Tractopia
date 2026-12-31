@@ -1,0 +1,308 @@
+{
+  "status": "candidate-only",
+  "attribution": "© OpenStreetMap contributors; ODbL 1.0; https://www.openstreetmap.org/copyright",
+  "regions": [
+    {
+      "world": "eu",
+      "country": "LI",
+      "region": "Liechtenstein",
+      "source": {
+        "url": "https://download.geofabrik.de/europe/liechtenstein-latest.osm.pbf",
+        "sha256": "401eada0a1bb474172a2e7ccec3af1bc750c825046013d203e84bbe92003cc6d",
+        "bytes": 3532505,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T20:57:34.533729+00:00"
+      },
+      "audit": {
+        "junction_nodes": 306,
+        "directed_edges": 529,
+        "weak_components": 7,
+        "largest_component": 84,
+        "no_outgoing": 2,
+        "no_incoming": 1,
+        "source_road_vertices": 1977,
+        "source_road_ways": 280,
+        "facility_candidates": 14,
+        "facility_types": {
+          "fuel-station": 12,
+          "truck-parking": 1,
+          "rest-area": 1
+        },
+        "facilities_with_proposed_road_anchor": 7,
+        "overnight_confirmed": 0,
+        "place_candidates": 21,
+        "catalogue_provided": false,
+        "catalogue_city_candidates": 0,
+        "catalogue_with_proposed_anchor": 0,
+        "catalogue_confirmed_connections": 0,
+        "hold_counts": {
+          "conditional-or-vehicle-limit": 20,
+          "unsupported-restriction-relation": 7,
+          "way-held-for-restriction": 3
+        },
+        "simple_turn_restrictions": 85
+      }
+    },
+    {
+      "world": "eu",
+      "country": "DE",
+      "region": "Hamburg",
+      "source": {
+        "url": "https://download.geofabrik.de/europe/germany/hamburg-latest.osm.pbf",
+        "sha256": "4da7c6360a13d491e17b6e9eb559fddc065989bef0ef0413cdb10f42f4e1a62c",
+        "bytes": 54528074,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T21:01:01.576050+00:00"
+      },
+      "audit": {
+        "junction_nodes": 5255,
+        "directed_edges": 6408,
+        "weak_components": 265,
+        "largest_component": 309,
+        "no_outgoing": 405,
+        "no_incoming": 410,
+        "source_road_vertices": 18443,
+        "source_road_ways": 5214,
+        "facility_candidates": 270,
+        "facility_types": {
+          "fuel-station": 236,
+          "truck-parking": 25,
+          "service-area": 9
+        },
+        "facilities_with_proposed_road_anchor": 126,
+        "overnight_confirmed": 0,
+        "place_candidates": 10,
+        "catalogue_provided": false,
+        "catalogue_city_candidates": 0,
+        "catalogue_with_proposed_anchor": 0,
+        "catalogue_confirmed_connections": 0,
+        "hold_counts": {
+          "conditional-or-vehicle-limit": 810,
+          "barrier-or-restricted-node": 6,
+          "access-not-cleared": 10,
+          "unsupported-restriction-relation": 280,
+          "way-held-for-restriction": 155
+        },
+        "simple_turn_restrictions": 4256
+      }
+    },
+    {
+      "world": "na",
+      "country": "US",
+      "region": "Rhode-Island",
+      "source": {
+        "url": "https://download.geofabrik.de/north-america/us/rhode-island-latest.osm.pbf",
+        "sha256": "4718862f01b122d010367c85b0ba8574f7996b9653ab0bbd8e53f5271fd5f46f",
+        "bytes": 52673088,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T20:59:54.175070+00:00"
+      },
+      "audit": {
+        "junction_nodes": 5800,
+        "directed_edges": 8245,
+        "weak_components": 96,
+        "largest_component": 4602,
+        "no_outgoing": 415,
+        "no_incoming": 393,
+        "source_road_vertices": 57933,
+        "source_road_ways": 5648,
+        "facility_candidates": 230,
+        "facility_types": {
+          "fuel-station": 222,
+          "rest-area": 6,
+          "truck-parking": 1,
+          "service-area": 1
+        },
+        "facilities_with_proposed_road_anchor": 106,
+        "overnight_confirmed": 0,
+        "place_candidates": 99,
+        "catalogue_provided": false,
+        "catalogue_city_candidates": 0,
+        "catalogue_with_proposed_anchor": 0,
+        "catalogue_confirmed_connections": 0,
+        "hold_counts": {
+          "conditional-or-vehicle-limit": 269,
+          "access-not-cleared": 5,
+          "barrier-or-restricted-node": 8,
+          "unsupported-restriction-relation": 173,
+          "way-held-for-restriction": 146
+        },
+        "simple_turn_restrictions": 1203
+      }
+    },
+    {
+      "world": "na",
+      "country": "CA",
+      "region": "Prince-Edward-Island",
+      "source": {
+        "url": "https://download.geofabrik.de/north-america/canada/prince-edward-island-latest.osm.pbf",
+        "sha256": "4791c00e92045b7951717236895cf2733cbfdb769cc2b9884bd216f853855bc7",
+        "bytes": 11686502,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T21:01:11.335193+00:00"
+      },
+      "audit": {
+        "junction_nodes": 1059,
+        "directed_edges": 1847,
+        "weak_components": 8,
+        "largest_component": 904,
+        "no_outgoing": 27,
+        "no_incoming": 23,
+        "source_road_vertices": 8287,
+        "source_road_ways": 945,
+        "facility_candidates": 85,
+        "facility_types": {
+          "fuel-station": 82,
+          "rest-area": 3
+        },
+        "facilities_with_proposed_road_anchor": 36,
+        "overnight_confirmed": 0,
+        "place_candidates": 357,
+        "catalogue_provided": false,
+        "catalogue_city_candidates": 0,
+        "catalogue_with_proposed_anchor": 0,
+        "catalogue_confirmed_connections": 0,
+        "hold_counts": {
+          "conditional-or-vehicle-limit": 38,
+          "barrier-or-restricted-node": 2,
+          "unsupported-restriction-relation": 42,
+          "way-held-for-restriction": 20
+        },
+        "simple_turn_restrictions": 212
+      }
+    }
+  ],
+  "journey_rehearsals": [
+    {
+      "status": "candidate-route-found",
+      "world": "eu",
+      "region": "Liechtenstein",
+      "source_sha256": "401eada0a1bb474172a2e7ccec3af1bc750c825046013d203e84bbe92003cc6d",
+      "from": "Schaanwald",
+      "to": "Bendern",
+      "road_anchor_offsets_m": [
+        681,
+        117
+      ],
+      "road_distance_m": 5269,
+      "directed_segments": 46,
+      "facility_candidates_along_route": 2,
+      "overnight_confirmed": 0,
+      "city_access_confirmed": false
+    },
+    {
+      "status": "no-candidate-route",
+      "world": "eu",
+      "region": "Liechtenstein",
+      "source_sha256": "401eada0a1bb474172a2e7ccec3af1bc750c825046013d203e84bbe92003cc6d",
+      "from": "Vaduz",
+      "to": "Schaan",
+      "road_anchor_offsets_m": [
+        92,
+        61
+      ],
+      "road_distance_m": null,
+      "directed_segments": 0,
+      "facility_candidates_along_route": 0,
+      "overnight_confirmed": 0,
+      "city_access_confirmed": false
+    },
+    {
+      "status": "candidate-route-found",
+      "world": "na",
+      "region": "Rhode-Island",
+      "source_sha256": "4718862f01b122d010367c85b0ba8574f7996b9653ab0bbd8e53f5271fd5f46f",
+      "from": "Westerly",
+      "to": "Warwick",
+      "road_anchor_offsets_m": [
+        8,
+        112
+      ],
+      "road_distance_m": 56970,
+      "directed_segments": 124,
+      "facility_candidates_along_route": 0,
+      "overnight_confirmed": 0,
+      "city_access_confirmed": false
+    },
+    {
+      "status": "no-candidate-route",
+      "world": "na",
+      "region": "Rhode-Island",
+      "source_sha256": "4718862f01b122d010367c85b0ba8574f7996b9653ab0bbd8e53f5271fd5f46f",
+      "from": "Warwick",
+      "to": "Westerly",
+      "road_anchor_offsets_m": [
+        112,
+        8
+      ],
+      "road_distance_m": null,
+      "directed_segments": 0,
+      "facility_candidates_along_route": 0,
+      "overnight_confirmed": 0,
+      "city_access_confirmed": false
+    },
+    {
+      "status": "candidate-route-found",
+      "world": "na",
+      "region": "Prince-Edward-Island",
+      "source_sha256": "4791c00e92045b7951717236895cf2733cbfdb769cc2b9884bd216f853855bc7",
+      "from": "Charlottetown",
+      "to": "Souris",
+      "road_anchor_offsets_m": [
+        4,
+        252
+      ],
+      "road_distance_m": 81334,
+      "directed_segments": 121,
+      "facility_candidates_along_route": 10,
+      "overnight_confirmed": 0,
+      "city_access_confirmed": false
+    },
+    {
+      "status": "candidate-route-found",
+      "world": "na",
+      "region": "Prince-Edward-Island",
+      "source_sha256": "4791c00e92045b7951717236895cf2733cbfdb769cc2b9884bd216f853855bc7",
+      "from": "Charlottetown",
+      "to": "Montague",
+      "road_anchor_offsets_m": [
+        4,
+        201
+      ],
+      "road_distance_m": 93829,
+      "directed_segments": 134,
+      "facility_candidates_along_route": 11,
+      "overnight_confirmed": 0,
+      "city_access_confirmed": false
+    }
+  ],
+  "totals": {
+    "junction_nodes": 12420,
+    "directed_edges": 17029,
+    "source_road_vertices": 86640,
+    "facility_candidates": 599,
+    "facilities_with_proposed_road_anchor": 275,
+    "overnight_confirmed": 0,
+    "catalogue_confirmed_connections": 0
+  },
+  "catalogue_export_counts": {
+    "eu": 0,
+    "na": 0
+  },
+  "activated_routes": 0,
+  "activated_stops": 0,
+  "backend_tests_passed": 21,
+  "offline_tests_passed": 8
+}

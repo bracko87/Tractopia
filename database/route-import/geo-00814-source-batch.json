@@ -1,0 +1,596 @@
+{
+  "status": "offline-source-batch-only",
+  "budget_bytes": 4246732800,
+  "selected_bytes": 4244358936,
+  "target_cities": 1805,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "turkey",
+      "country": "TR",
+      "region": "Turkey",
+      "url": "https://download.geofabrik.de/europe/turkey/turkey-latest.osm.pbf",
+      "source_bytes": 658690497,
+      "target_cities": 367,
+      "other_country_targets_held": 0,
+      "bounds": [
+        25.65574,
+        35.42508,
+        44.93716,
+        42.676829999999995
+      ],
+      "file_stem": "turkey"
+    },
+    {
+      "world": "na",
+      "source_id": "us/illinois",
+      "country": "US",
+      "region": "Illinois",
+      "url": "https://download.geofabrik.de/north-america/us/illinois/illinois-latest.osm.pbf",
+      "source_bytes": 368336123,
+      "target_cities": 164,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -92.05987,
+        37.07727,
+        -86.87948999999999,
+        43.096129999999995
+      ],
+      "file_stem": "us-illinois"
+    },
+    {
+      "world": "eu",
+      "source_id": "ile-de-france",
+      "country": "FR",
+      "region": "Ile De France",
+      "url": "https://download.geofabrik.de/europe/france/ile-de-france/ile-de-france-latest.osm.pbf",
+      "source_bytes": 342090112,
+      "target_cities": 199,
+      "other_country_targets_held": 0,
+      "bounds": [
+        1.0667,
+        47.785070000000005,
+        3.52885,
+        49.699999999999996
+      ],
+      "file_stem": "ile-de-france"
+    },
+    {
+      "world": "na",
+      "source_id": "southcoast-admreg",
+      "country": "CA",
+      "region": "British Columbia",
+      "url": "https://download.geofabrik.de/north-america/canada/british-columbia/southcoast-admreg/southcoast-admreg-latest.osm.pbf",
+      "source_bytes": 119145212,
+      "target_cities": 64,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -123.83840000000001,
+        48.36667,
+        -121.30256999999999,
+        50.34925
+      ],
+      "file_stem": "southcoast-admreg"
+    },
+    {
+      "world": "eu",
+      "source_id": "greater-london",
+      "country": "GB",
+      "region": "Greater London",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/greater-london/greater-london-latest.osm.pbf",
+      "source_bytes": 131479755,
+      "target_cities": 83,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -1.13211,
+        50.67002,
+        0.8666400000000001,
+        52.31669
+      ],
+      "file_stem": "greater-london"
+    },
+    {
+      "world": "na",
+      "source_id": "socal",
+      "country": "US",
+      "region": "California",
+      "url": "https://download.geofabrik.de/north-america/us/california/socal/socal-latest.osm.pbf",
+      "source_bytes": 675546823,
+      "target_cities": 250,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -121.34100000000001,
+        31.93394,
+        -114.84888,
+        36.418839999999996
+      ],
+      "file_stem": "socal"
+    },
+    {
+      "world": "eu",
+      "source_id": "cataluna",
+      "country": "ES",
+      "region": "Cataluna",
+      "url": "https://download.geofabrik.de/europe/spain/cataluna/cataluna-latest.osm.pbf",
+      "source_bytes": 276281060,
+      "target_cities": 113,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -0.12840000000000007,
+        40.05995,
+        3.8131,
+        42.91645
+      ],
+      "file_stem": "cataluna"
+    },
+    {
+      "world": "na",
+      "source_id": "us/new-york",
+      "country": "US",
+      "region": "New York",
+      "url": "https://download.geofabrik.de/north-america/us/new-york/new-york-latest.osm.pbf",
+      "source_bytes": 501611132,
+      "target_cities": 178,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -79.88533000000001,
+        39.8915,
+        -72.21759999999999,
+        44.62478
+      ],
+      "file_stem": "us-new-york"
+    },
+    {
+      "world": "eu",
+      "source_id": "north-caucasus-fed-district",
+      "country": "RU",
+      "region": "North Caucasus Fed District",
+      "url": "https://download.geofabrik.de/russia/north-caucasus-fed-district/north-caucasus-fed-district-latest.osm.pbf",
+      "source_bytes": 130219587,
+      "target_cities": 59,
+      "other_country_targets_held": 0,
+      "bounds": [
+        40.5753,
+        41.41622,
+        48.93759,
+        46.36801
+      ],
+      "file_stem": "north-caucasus-fed-district"
+    },
+    {
+      "world": "na",
+      "source_id": "us/florida",
+      "country": "US",
+      "region": "Florida",
+      "url": "https://download.geofabrik.de/north-america/us/florida/florida-latest.osm.pbf",
+      "source_bytes": 665687295,
+      "target_cities": 203,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -87.98998,
+        23.905240000000003,
+        -79.40337,
+        31.412129999999998
+      ],
+      "file_stem": "us-florida"
+    },
+    {
+      "world": "eu",
+      "source_id": "andalucia",
+      "country": "ES",
+      "region": "Andalucia",
+      "url": "https://download.geofabrik.de/europe/spain/andalucia/andalucia-latest.osm.pbf",
+      "source_bytes": 201201628,
+      "target_cities": 82,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -8.05807,
+        35.48326,
+        -1.5559500000000002,
+        38.86896
+      ],
+      "file_stem": "andalucia"
+    },
+    {
+      "world": "na",
+      "source_id": "us/utah",
+      "country": "US",
+      "region": "Utah",
+      "url": "https://download.geofabrik.de/north-america/us/utah/utah-latest.osm.pbf",
+      "source_bytes": 174069712,
+      "target_cities": 43,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -114.23412,
+        36.45415,
+        -110.96074999999999,
+        42.38549
+      ],
+      "file_stem": "us-utah"
+    }
+  ],
+  "held": [
+    {
+      "world": "eu",
+      "source_id": "ukraine",
+      "reason": "unknown-or-oversized-source",
+      "pending_cities": 298
+    },
+    {
+      "world": "eu",
+      "source_id": "central-fed-district",
+      "reason": "unknown-or-oversized-source",
+      "pending_cities": 283
+    },
+    {
+      "world": "na",
+      "source_id": "ontario",
+      "reason": "unknown-or-oversized-source",
+      "pending_cities": 147
+    },
+    {
+      "world": "eu",
+      "source_id": "northwestern-fed-district",
+      "reason": "needs-smaller-source-envelope",
+      "pending_cities": 101
+    },
+    {
+      "world": "na",
+      "source_id": "quebec",
+      "reason": "unknown-or-oversized-source",
+      "pending_cities": 95
+    },
+    {
+      "world": "eu",
+      "source_id": "sweden",
+      "reason": "unknown-or-oversized-source",
+      "pending_cities": 82
+    },
+    {
+      "world": "eu",
+      "source_id": "austria",
+      "reason": "unknown-or-oversized-source",
+      "pending_cities": 46
+    },
+    {
+      "world": "eu",
+      "source_id": "sud",
+      "reason": "batch-byte-budget",
+      "pending_cities": 152
+    },
+    {
+      "world": "na",
+      "source_id": "us/massachusetts",
+      "reason": "batch-byte-budget",
+      "pending_cities": 98
+    },
+    {
+      "world": "na",
+      "source_id": "us/ohio",
+      "reason": "batch-byte-budget",
+      "pending_cities": 90
+    },
+    {
+      "world": "na",
+      "source_id": "norcal",
+      "reason": "batch-byte-budget",
+      "pending_cities": 142
+    },
+    {
+      "world": "na",
+      "source_id": "us/texas",
+      "reason": "batch-byte-budget",
+      "pending_cities": 149
+    }
+  ],
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "turkey",
+      "parts": [
+        {
+          "name": "turkey-west",
+          "bounds": [
+            25.65574,
+            35.42508,
+            33.22446,
+            42.676829999999995
+          ],
+          "status": "processed",
+          "reason": null
+        },
+        {
+          "name": "turkey-east",
+          "bounds": [
+            32.324459999999995,
+            35.42508,
+            44.93716,
+            42.676829999999995
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/illinois",
+      "parts": [
+        {
+          "name": "us-illinois",
+          "bounds": [
+            -92.05987,
+            37.07727,
+            -86.87948999999999,
+            43.096129999999995
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "ile-de-france",
+      "parts": [
+        {
+          "name": "ile-de-france",
+          "bounds": [
+            1.0667,
+            47.785070000000005,
+            3.52885,
+            49.699999999999996
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "southcoast-admreg",
+      "parts": [
+        {
+          "name": "southcoast-admreg",
+          "bounds": [
+            -123.83840000000001,
+            48.36667,
+            -121.30256999999999,
+            50.34925
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "greater-london",
+      "parts": [
+        {
+          "name": "greater-london",
+          "bounds": [
+            -1.13211,
+            50.67002,
+            0.8666400000000001,
+            52.31669
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "socal",
+      "parts": [
+        {
+          "name": "socal-west",
+          "bounds": [
+            -121.34100000000001,
+            31.93394,
+            -117.622985,
+            36.418839999999996
+          ],
+          "status": "processed",
+          "reason": null
+        },
+        {
+          "name": "socal-east",
+          "bounds": [
+            -118.32298499999999,
+            31.93394,
+            -114.84888,
+            36.418839999999996
+          ],
+          "status": "held",
+          "reason": "Road limit; use a smaller regional extract\n"
+        }
+      ],
+      "status": "partial-or-held"
+    },
+    {
+      "world": "eu",
+      "source_id": "cataluna",
+      "parts": [
+        {
+          "name": "cataluna",
+          "bounds": [
+            -0.12840000000000007,
+            40.05995,
+            3.8131,
+            42.91645
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/new-york",
+      "parts": [
+        {
+          "name": "us-new-york",
+          "bounds": [
+            -79.88533000000001,
+            39.8915,
+            -72.21759999999999,
+            44.62478
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "north-caucasus-fed-district",
+      "parts": [
+        {
+          "name": "north-caucasus-fed-district",
+          "bounds": [
+            40.5753,
+            41.41622,
+            48.93759,
+            46.36801
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/florida",
+      "parts": [
+        {
+          "name": "us-florida-south",
+          "bounds": [
+            -87.98998,
+            23.905240000000003,
+            -79.40337,
+            28.26993
+          ],
+          "status": "processed",
+          "reason": null
+        },
+        {
+          "name": "us-florida-north",
+          "bounds": [
+            -87.98998,
+            27.36993,
+            -79.40337,
+            31.412129999999998
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "andalucia",
+      "parts": [
+        {
+          "name": "andalucia",
+          "bounds": [
+            -8.05807,
+            35.48326,
+            -1.5559500000000002,
+            38.86896
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/utah",
+      "parts": [
+        {
+          "name": "us-utah",
+          "bounds": [
+            -114.23412,
+            36.45415,
+            -110.96074999999999,
+            42.38549
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "us-florida-north",
+        "us-florida-south"
+      ],
+      "shared_junction_ids": 38062,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "turkey-east",
+        "turkey-west"
+      ],
+      "shared_junction_ids": 17526,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "connecticut",
+        "us-new-york"
+      ],
+      "shared_junction_ids": 74,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "cataluna",
+        "valencia"
+      ],
+      "shared_junction_ids": 68,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "new-jersey",
+        "us-new-york"
+      ],
+      "shared_junction_ids": 56,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "andalucia",
+        "murcia"
+      ],
+      "shared_junction_ids": 30,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "nevada",
+        "us-utah"
+      ],
+      "shared_junction_ids": 25,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_source_bytes": 4244358936
+}

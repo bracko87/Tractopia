@@ -1,5 +1,5 @@
-import copy, unittest
-from expand_catalogue import seam_graph,seam_candidates,retain_unique
+import copy, unittest, tempfile, pathlib, json, zipfile
+from expand_catalogue import seam_graph,seam_candidates,retain_unique,packaged_baseline
 
 def fragment(country,region,x,y,city,way,reverse=True):
     points={str(n):[10+n*.01,50] for n in (x,y)}
@@ -42,4 +42,18 @@ class ExpandTest(unittest.TestCase):
         self.assertEqual((len(first["corridors"]),held),(2,0))
         second,held=retain_unique(copy.deepcopy(pack),seen)
         self.assertEqual((len(second["corridors"]),held),(0,2))
+    def test_packaged_baseline_exact_bytes_required(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=pathlib.Path(d);review=root/"review";review.mkdir()
+            audit={"status":"candidate-only","catalogue_sha256":"same","total_directed_corridors":1}
+            (review/"audit.json").write_text(json.dumps(audit))
+            pack=review/"one-actual-corridors.json";pack.write_text("{}")
+            z=root/"review.zip"
+            with zipfile.ZipFile(z,"w") as f:
+                for p in review.iterdir():f.write(p,p.name)
+            a,files=packaged_baseline(review,z,"same")
+            self.assertEqual(a["total_directed_corridors"],1)
+            self.assertEqual(len(files),1)
+            pack.write_text("{ }")
+            with self.assertRaises(ValueError):packaged_baseline(review,z,"same")
 if __name__=="__main__":unittest.main()

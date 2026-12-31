@@ -1,5 +1,5 @@
 """Cumulative offline sparse expansion, with exact-OSM-node seam proposals."""
-import argparse, collections, hashlib, json, pathlib, sys
+import argparse, collections, hashlib, json, pathlib, sys, zipfile
 from prepare_osm import demand, shortest, search_index
 from connect_catalogue import pair_candidates, build_corridor, connect, connectivity
 from actual_catalogue import normalize, summarize, verify_pack, match_published
@@ -94,16 +94,48 @@ def retain_unique(pack,seen):
     pack["audit"].update({"directed_corridors":len(retained),"selected_facility_records":sum(len(c["selected_facilities"]) for c in retained),"cumulative_alternative_directions_held":held,"confirmed_city_connections":0,"activated":0})
     return pack,held
 
+def packaged_baseline(directory,package,export_sha):
+    """Reuse the previous replay evidence only when every candidate pack matches the saved ZIP exactly."""
+    files=sorted(directory.glob("*-actual-corridors.json"))
+    with zipfile.ZipFile(package) as z:
+        names=z.namelist()
+        demand(len(names)==len(set(names)) and z.testzip() is None,"Invalid prior review ZIP")
+        demand({n for n in names if n.endswith("-actual-corridors.json")}=={f.name for f in files},"Previous review pack-set mismatch")
+        b=(directory/"audit.json").read_bytes()
+        demand(b==z.read("audit.json"),"Prior audit differs from saved review")
+        audit=json.loads(b)
+        demand(audit["status"]=="candidate-only" and audit["catalogue_sha256"]==export_sha,"Prior review catalogue mismatch")
+        for f in files:demand(f.read_bytes()==z.read(f.name),"Prior candidate pack differs from saved review: "+f.name)
+    return audit,files
+
 def main():
-    q=argparse.ArgumentParser(description=__doc__);q.add_argument("export",type=pathlib.Path);q.add_argument("--out",required=True,type=pathlib.Path);q.add_argument("--baseline",required=True,type=pathlib.Path);q.add_argument("--baseline-graphs",required=True,type=pathlib.Path);q.add_argument("--graphs",required=True,type=pathlib.Path);q.add_argument("--seams",type=pathlib.Path);q.add_argument("--prebuilt",type=pathlib.Path);q.add_argument("--published",nargs="*",type=pathlib.Path,default=[]);a=q.parse_args()
+    q=argparse.ArgumentParser(description=__doc__);q.add_argument("export",type=pathlib.Path);q.add_argument("--out",required=True,type=pathlib.Path);q.add_argument("--baseline",required=True,type=pathlib.Path);q.add_argument("--baseline-graphs",required=True,type=pathlib.Path);q.add_argument("--baseline-package",type=pathlib.Path);q.add_argument("--graphs",required=True,type=pathlib.Path);q.add_argument("--seams",type=pathlib.Path);q.add_argument("--prebuilt",type=pathlib.Path);q.add_argument("--published",nargs="*",type=pathlib.Path,default=[]);a=q.parse_args()
     catalogue,status=normalize(read(a.export));a.out.mkdir(parents=True,exist_ok=False)
-    packs=[];seen=set();baseline_count=0;replayed=0;duplicates=0
-    for f in sorted(a.baseline.glob("*-actual-corridors.json")):
-        pack=read(f);g=a.baseline_graphs/(f.name.replace("-actual-corridors.json",".json"))
-        graph=read(g);demand(graph["source"]["sha256"]==pack["source"]["sha256"],"Baseline source mismatch")
-        replayed+=verify_pack(graph,pack);pack,held=retain_unique(pack,seen)
+    packs=[];seen=set();baseline_count=0;replayed=0;duplicates=0;previous=None;prior_replays=0
+    export_sha=hashlib.sha256(a.export.read_bytes()).hexdigest()
+    if a.baseline_package:
+        previous,baseline_files=packaged_baseline(a.baseline,a.baseline_package,export_sha)
+        prior_replays=previous.get("total_replay_evidence_count",previous["replayed_candidate_corridors"])
+    else:baseline_files=sorted(a.baseline.glob("*-actual-corridors.json"))
+    for f in baseline_files:
+        pack=read(f)
+        if previous is None:
+            g=a.baseline_graphs/(f.name.replace("-actual-corridors.json",".json"))
+            graph=read(g);demand(graph["source"]["sha256"]==pack["source"]["sha256"],"Baseline source mismatch")
+            replayed+=verify_pack(graph,pack)
+        retained,held=retain_unique(pack,seen)
         demand(held==0,"Baseline duplicate direction: reconcile before expansion");baseline_count+=len(pack["corridors"])
-        packs.append(pack);write(a.out/("base-"+f.name),pack)
+        if previous is not None:
+            packs.append(pack)
+            with (a.out/f.name).open("xb") as o:o.write(f.read_bytes())
+        else:packs.append(retained);write(a.out/("base-"+f.name),retained)
+    if previous is not None:
+        demand(baseline_count==previous["total_directed_corridors"],"Prior directed total mismatch")
+        summary=summarize(catalogue,packs,status)
+        for w,r in summary.items():
+            for k in ("catalogue_cities","cities_with_any_candidate","directed_candidate_corridors","activated"):
+                demand(r[k]==previous["worlds"][w][k],"Prior aggregate coverage mismatch")
+
     graph_files=sorted(a.graphs.glob("*-candidates.json"));graph_holds=[];processed_graphs=0
     for f in graph_files:
         graph=read(f)
@@ -119,7 +151,9 @@ def main():
         pack["source_scope"]={"major_secondary":bool(graph["audit"].get("major_secondary")),"bounds":graph["audit"].get("source_bounds"),"administrative_scope_confirmed":False}
         processed_graphs+=1
         replayed+=verify_pack(graph,pack);pack,held=retain_unique(pack,seen);duplicates+=held;packs.append(pack)
-        write(a.out/("expanded-"+f.stem+"-actual-corridors.json"),pack)
+        out=a.out/("expanded-"+f.stem+"-actual-corridors.json")
+        if out.exists():out=a.out/("new-"+out.name)
+        write(out,pack)
         print(f"{f.stem}: {len(pack['corridors'])} new, {held} alternatives held",file=sys.stderr,flush=True)
     seam_reports=[]
     for x,y in read(a.seams) if a.seams else []:
@@ -133,13 +167,15 @@ def main():
         info["pair"]=[x,y]
         if pack:
             replayed+=len(pack["corridors"]);pack,held=retain_unique(pack,seen);duplicates+=held;info["new_directed_candidates"]=len(pack["corridors"]);packs.append(pack)
-            write(a.out/("seam-"+x+"-"+y+"-actual-corridors.json"),pack)
+            out=a.out/("seam-"+x+"-"+y+"-actual-corridors.json")
+            if out.exists():out=a.out/("new-"+out.name)
+            write(out,pack)
         seam_reports.append(info);print("seam",x,y,info.get("new_directed_candidates",0),file=sys.stderr,flush=True)
     gaps=[];worlds=summarize(catalogue,packs,status,gaps)
     ref=match_published(catalogue,[read(p) for p in a.published])
     report={"version":1,"status":"candidate-only","catalogue_sha256":hashlib.sha256(a.export.read_bytes()).hexdigest(),"worlds":worlds,
             "baseline_directed_corridors":baseline_count,"new_directed_corridors":len(seen)-baseline_count,"total_directed_corridors":len(seen),"replayed_candidate_corridors":replayed,
-            "alternative_directions_held":duplicates,"regional_graphs_prepared":len(graph_files),"regional_graphs_processed":processed_graphs,"held_regional_graphs":graph_holds,"seam_checks":seam_reports,"published_scope_held":len(ref),
+            "baseline_replay_evidence_count":prior_replays,"total_replay_evidence_count":prior_replays+replayed,"baseline_package_sha256":hashlib.sha256(a.baseline_package.read_bytes()).hexdigest() if a.baseline_package else None,"alternative_directions_held":duplicates,"regional_graphs_prepared":len(graph_files),"regional_graphs_processed":processed_graphs,"held_regional_graphs":graph_holds,"seam_checks":seam_reports,"published_scope_held":len(ref),
             "regions_processed":[{"world":p["world"],"region":p["region"],"cities":len(p["cities"]),"corridors":len(p["corridors"]),"facilities":p["audit"]["selected_facility_records"]} for p in packs],
             "notes":"Complete catalogue audited; regional source coverage is incomplete. No city/road activation or runtime DB writes."}
     write(a.out/"audit.json",report);write(a.out/"unconnected-city-gaps.json",gaps);write(a.out/"published-scope-held.json",ref)

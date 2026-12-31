@@ -150,7 +150,12 @@ def read_extract(path, connectors, major_secondary=False, bounds=None):
                 self.holds["unsupported-restriction-relation"]+=1
     h=Handler()
     # Read the source once; libosmium keeps a local node-location index.
-    h.apply_file(str(path),locations=True,idx="flex_mem",filters=[osmium.filter.EmptyTagFilter()])
+    # Native prefilter only ways the handler could retain or use as a facility.
+    # All tagged nodes and relations still pass the original checks, including unusual conditions.
+    classes=MAIN|({"secondary","secondary_link"} if major_secondary else set())|(CONNECTORS if connectors else set())|{"services","rest_area"}
+    tags=[("highway",cls) for cls in sorted(classes)]+[("amenity","truck_stop"),("amenity","parking"),("amenity","fuel"),("service","truck_stop")]
+    way_filter=osmium.filter.TagFilter(*tags).enable_for(osmium.osm.WAY)
+    h.apply_file(str(path),locations=True,idx="flex_mem",filters=[osmium.filter.EmptyTagFilter(),way_filter])
     for w in h.held_ways:
         if h.ways.pop(w,None):
             h.holds["way-held-for-restriction"]+=1
@@ -268,6 +273,7 @@ def main():
     parser.add_argument("--connectors",type=pathlib.Path,help="Owner-selected real OSM connector way IDs, JSON array")
     parser.add_argument("--major-secondary",action="store_true",help="Allow secondary through-road source geometry offline; final network stays sparse and candidate-only")
     parser.add_argument("--bounds",nargs=4,type=float,metavar=("WEST","SOUTH","EAST","NORTH"),help="Bound offline source preparation; not an administrative boundary")
+    parser.add_argument("--source-plan-batch",action="store_true",help="Permit bounded extract preparation up to 768 MiB; offline only")
     parser.add_argument("--route",nargs=2,metavar=("PLACE_A","PLACE_B"),help="Rehearse between proposed road anchors, not city-centre routes")
     args=parser.parse_args()
     mexico_border=args.world=="na" and args.country=="MX" and args.region=="Mexico border states" and args.bounds is not None
@@ -275,7 +281,8 @@ def main():
     if args.bounds is not None:
         w,s,e,n=args.bounds
         demand(-180<=w<e<=180 and -90<=s<n<=90 and e-w<=30 and n-s<=20,"Invalid or oversized source bounds")
-    limit=768*1024*1024 if mexico_border else MAX_INPUT
+    demand(not args.source_plan_batch or args.bounds is not None,"Source-plan batches require an explicit bounded envelope")
+    limit=768*1024*1024 if mexico_border or args.source_plan_batch else MAX_INPUT
     demand(args.source.is_file() and 0<args.source.stat().st_size<=limit,"Use a bounded regional source file")
     demand(args.source_url.startswith("https://download.geofabrik.de/"),"Explicit Geofabrik source URL required")
     demand(args.out.resolve()!=args.source.resolve() and not args.out.exists(),"Use a new separate output path")

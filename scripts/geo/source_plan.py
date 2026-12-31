@@ -51,7 +51,7 @@ def choose(x,y,entries):
     return None
 
 def plan(catalogue,gaps,index,processed):
-    entries=extract_index(index);wanted={(c["world"],c["city_id"]) for c in gaps};groups={};unmatched=[]
+    entries=extract_index(index);reasons={(c["world"],c["city_id"]):c.get("reason","connection-review-pending") for c in gaps};wanted=set(reasons);groups={};unmatched=[]
     demand(len(wanted)==len(gaps),"Duplicate city gap")
     for w in catalogue["worlds"]:
         world=w["world"]
@@ -62,8 +62,10 @@ def plan(catalogue,gaps,index,processed):
             if not source:unmatched.append({"world":world,"city_id":c["id"],"region":c["region"]});continue
             ident,url=source;key=(world,ident)
             basename=url.split("/")[-1]
-            group=groups.setdefault(key,{"world":world,"source_id":ident,"source_url":url,"source_previously_prepared":(world,basename) in processed,"city_ids":[]})
+            group=groups.setdefault(key,{"world":world,"source_id":ident,"source_url":url,"source_previously_prepared":(world,basename) in processed,"city_ids":[],"source_coverage_pending_cities":0,"connection_review_pending_cities":0})
             group["city_ids"].append(c["id"])
+            field="source_coverage_pending_cities" if reasons[k]=="source-coverage-pending" else "connection_review_pending_cities"
+            group[field]+=1
     demand(not wanted,"Gap contains unknown catalogue city")
     result=sorted(groups.values(),key=lambda g:(g["source_previously_prepared"],-len(g["city_ids"]),g["world"],g["source_id"]))
     return {"status":"source-plan-only","matched_cities":sum(len(g["city_ids"]) for g in result),"unmatched_cities":len(unmatched),"sources":[{**g,"pending_cities":len(g["city_ids"])} for g in result],"unmatched":unmatched}

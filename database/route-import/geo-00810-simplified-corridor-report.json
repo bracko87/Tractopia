@@ -1,0 +1,132 @@
+{
+  "status": "candidate-only",
+  "note": "Explicit selected pilot corridors; not a full regional connectivity comparison. No actual game city or stop access approved.",
+  "regions": [
+    {
+      "region": "Liechtenstein",
+      "audit": {
+        "selected_directions": 2,
+        "retained_corridors": 1,
+        "held": 1,
+        "source_segments_used": 46,
+        "source_geometry_points": 327,
+        "display_geometry_points": 6,
+        "raw_facility_candidates": 2,
+        "selected_facilities": 0,
+        "overnight_confirmed": 0,
+        "activated": 0
+      },
+      "held": [
+        {
+          "from": "Vaduz",
+          "to": "Schaan",
+          "reason": "No sourced directed route"
+        }
+      ],
+      "corridors": [
+        {
+          "from": "Schaanwald",
+          "to": "Bendern",
+          "distance_m": 5269,
+          "source_segments": 46,
+          "source_geometry_points": 327,
+          "display_points": 6,
+          "raw_facility_candidates": 2,
+          "retained_facilities": 0,
+          "facility_types": []
+        }
+      ]
+    },
+    {
+      "region": "Rhode-Island",
+      "audit": {
+        "selected_directions": 2,
+        "retained_corridors": 1,
+        "held": 1,
+        "source_segments_used": 124,
+        "source_geometry_points": 1141,
+        "display_geometry_points": 33,
+        "raw_facility_candidates": 0,
+        "selected_facilities": 0,
+        "overnight_confirmed": 0,
+        "activated": 0
+      },
+      "held": [
+        {
+          "from": "Warwick",
+          "to": "Westerly",
+          "reason": "No sourced directed route"
+        }
+      ],
+      "corridors": [
+        {
+          "from": "Westerly",
+          "to": "Warwick",
+          "distance_m": 56970,
+          "source_segments": 124,
+          "source_geometry_points": 1141,
+          "display_points": 33,
+          "raw_facility_candidates": 0,
+          "retained_facilities": 0,
+          "facility_types": []
+        }
+      ]
+    },
+    {
+      "region": "Prince-Edward-Island",
+      "audit": {
+        "selected_directions": 2,
+        "retained_corridors": 2,
+        "held": 0,
+        "source_segments_used": 255,
+        "source_geometry_points": 2068,
+        "display_geometry_points": 102,
+        "raw_facility_candidates": 21,
+        "selected_facilities": 2,
+        "overnight_confirmed": 0,
+        "activated": 0
+      },
+      "held": [],
+      "corridors": [
+        {
+          "from": "Charlottetown",
+          "to": "Souris",
+          "distance_m": 81334,
+          "source_segments": 121,
+          "source_geometry_points": 1015,
+          "display_points": 52,
+          "raw_facility_candidates": 10,
+          "retained_facilities": 1,
+          "facility_types": [
+            "rest-area"
+          ]
+        },
+        {
+          "from": "Charlottetown",
+          "to": "Montague",
+          "distance_m": 93829,
+          "source_segments": 134,
+          "source_geometry_points": 1053,
+          "display_points": 50,
+          "raw_facility_candidates": 11,
+          "retained_facilities": 1,
+          "facility_types": [
+            "rest-area"
+          ]
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "selected_directions": 6,
+    "retained_corridors": 4,
+    "held": 2,
+    "source_segments_used": 425,
+    "source_geometry_points": 3536,
+    "display_geometry_points": 141,
+    "raw_facility_candidates": 23,
+    "selected_facilities": 2,
+    "overnight_confirmed": 0,
+    "activated": 0
+  }
+}

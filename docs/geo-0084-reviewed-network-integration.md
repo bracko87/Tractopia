@@ -42,7 +42,7 @@ Manifest fields:
 
 - version: 1; source_batch_id: existing positive numeric source snapshot ID.
 - reviewed_by: reviewer name; reviewed_at: ISO UTC review date/time (not earlier than source retrieval or in the future).
-- reuse_basis: open-license, written-permission, or own-data. reuse_evidence: documented permission/terms reference. Restricted provider URLs need written permission; other sources still require owner review. The script checks structure, not the truth or legal sufficiency of this evidence.
+- reuse_basis: open-license, public-domain (added GEO-008.5), written-permission, or own-data. reuse_evidence: documented permission/terms reference. Restricted provider URLs need written permission; other sources still require owner review. The script checks structure, not the truth or legal sufficiency of this evidence.
 - cities: one record per endpoint, with geonames_id, world (eu/na), country (ISO2), region (existing source code e.g. GB.ENG), name, lat, lon.
 - routes: world, from_geonames_id, to_geonames_id, mode (road/ferry), road_class (motorway/main-road/local-road; null for ferry), distance_m (positive integer), duration_minutes (positive integer for ferry; null or positive integer for road), source_record_ref, evidence_url, truck_access_confirmed:true, city_identity_confirmed:true. Never infer reverse links, class, evidence or missing truck access. 1–500 reviewed edges per batch. Do not mark an unreviewed route as confirmed.
 

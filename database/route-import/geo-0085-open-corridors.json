@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "review_date": "2026-12-31",
+  "status": "candidate-only",
+  "city_source": {
+    "name": "GeoNames",
+    "license": "CC BY",
+    "url": "https://www.geonames.org/export/",
+    "attribution": "GeoNames; individual records at https://www.geonames.org/{geonames_id}"
+  },
+  "groups": [
+    {
+      "id": "scotland",
+      "source": {
+        "name": "Transport Scotland published corridor lengths",
+        "url": "https://www.transport.gov.scot/",
+        "license": "Open Government Licence (agency material only; third-party exceptions)",
+        "reuse_basis": "open-license",
+        "terms_url": "https://www.transport.gov.scot/terms-conditions/",
+        "attribution": "Contains public sector information from Transport Scotland, subject to the Open Government Licence; check any report-specific exclusions."
+      },
+      "cities": [
+        {
+          "geonames_id": 2640358,
+          "world": "eu",
+          "country": "GB",
+          "region": "GB.SCT",
+          "name": "Perth",
+          "lat": 56.39522,
+          "lon": -3.43139
+        },
+        {
+          "geonames_id": 2646088,
+          "world": "eu",
+          "country": "GB",
+          "region": "GB.SCT",
+          "name": "Inverness",
+          "lat": 57.47908,
+          "lon": -4.22398
+        },
+        {
+          "geonames_id": 2657832,
+          "world": "eu",
+          "country": "GB",
+          "region": "GB.SCT",
+          "name": "Aberdeen",
+          "lat": 57.14369,
+          "lon": -2.09814
+        }
+      ],
+      "corridors": [
+        {
+          "world": "eu",
+          "from_geonames_id": 2640358,
+          "to_geonames_id": 2646088,
+          "road_class": "main-road",
+          "published_distance": 177,
+          "published_unit": "km",
+          "source_record_ref": "A9 dualling programme corridor, Perth–Inverness",
+          "evidence_url": "https://www.transport.gov.scot/publication/a9-dualling-programme-strategic-environmental-assessment-non-technical-summary/j280543-03/",
+          "scope": "Approximate scheme corridor; not a city-centre or truck-specific distance."
+        },
+        {
+          "world": "eu",
+          "from_geonames_id": 2646088,
+          "to_geonames_id": 2657832,
+          "road_class": "main-road",
+          "published_distance": 159,
+          "published_unit": "km",
+          "source_record_ref": "A96 corridor study, Raigmore Interchange–Haudagain Roundabout",
+          "evidence_url": "https://www.transport.gov.scot/publication/aberdeen-to-inverness-transport-corridor-study-stag-pre-appraisal-final-report/j8773a-03/",
+          "scope": "Historic study corridor extent; verify current route and road termini before use."
+        }
+      ]
+    },
+    {
+      "id": "us-interstates",
+      "source": {
+        "name": "FHWA Interstate Route Log",
+        "url": "https://www.fhwa.dot.gov/",
+        "license": "US federal government route log facts; public domain subject to third-party exceptions",
+        "reuse_basis": "public-domain",
+        "terms_url": "https://www.fhwa.dot.gov/publications/research/general/15058/024.cfm",
+        "attribution": "Source: U.S. Department of Transportation, Federal Highway Administration, Interstate Route Log, Table 1."
+      },
+      "cities": [
+        {
+          "geonames_id": 4207400,
+          "world": "na",
+          "country": "US",
+          "region": "US.GA",
+          "name": "Macon",
+          "lat": 32.84069,
+          "lon": -83.6324
+        },
+        {
+          "geonames_id": 4221552,
+          "world": "na",
+          "country": "US",
+          "region": "US.GA",
+          "name": "Savannah",
+          "lat": 32.08354,
+          "lon": -81.09983
+        },
+        {
+          "geonames_id": 5308655,
+          "world": "na",
+          "country": "US",
+          "region": "US.AZ",
+          "name": "Phoenix",
+          "lat": 33.44838,
+          "lon": -112.07404
+        },
+        {
+          "geonames_id": 5294810,
+          "world": "na",
+          "country": "US",
+          "region": "US.AZ",
+          "name": "Flagstaff",
+          "lat": 35.19807,
+          "lon": -111.65127
+        },
+        {
+          "geonames_id": 5318313,
+          "world": "na",
+          "country": "US",
+          "region": "US.AZ",
+          "name": "Tucson",
+          "lat": 32.22174,
+          "lon": -110.92648
+        },
+        {
+          "geonames_id": 5306611,
+          "world": "na",
+          "country": "US",
+          "region": "US.AZ",
+          "name": "Nogales",
+          "lat": 31.34038,
+          "lon": -110.93425
+        },
+        {
+          "geonames_id": 4726206,
+          "world": "na",
+          "country": "US",
+          "region": "US.TX",
+          "name": "San Antonio",
+          "lat": 29.42412,
+          "lon": -98.49363
+        },
+        {
+          "geonames_id": 4683416,
+          "world": "na",
+          "country": "US",
+          "region": "US.TX",
+          "name": "Corpus Christi",
+          "lat": 27.80058,
+          "lon": -97.39638
+        },
+        {
+          "geonames_id": 4684888,
+          "world": "na",
+          "country": "US",
+          "region": "US.TX",
+          "name": "Dallas",
+          "lat": 32.78306,
+          "lon": -96.80667
+        },
+        {
+          "geonames_id": 4692883,
+          "world": "na",
+          "country": "US",
+          "region": "US.TX",
+          "name": "Galveston",
+          "lat": 29.30135,
+          "lon": -94.7977
+        }
+      ],
+      "corridors": [
+        {
+          "world": "na",
+          "from_geonames_id": 4207400,
+          "to_geonames_id": 4221552,
+          "road_class": "motorway",
+          "published_distance": 165.71,
+          "published_unit": "mi",
+          "source_record_ref": "FHWA Interstate route log table 1, I-16, Georgia",
+          "evidence_url": "https://www.fhwa.dot.gov/planning/national_highway_system/interstate_highway_system/routefinder/table01.cfm",
+          "scope": "Published full Interstate route mileage between highway termini; approximate city anchors, not door-to-door."
+        },
+        {
+          "world": "na",
+          "from_geonames_id": 5308655,
+          "to_geonames_id": 5294810,
+          "road_class": "motorway",
+          "published_distance": 145.95,
+          "published_unit": "mi",
+          "source_record_ref": "FHWA Interstate route log table 1, I-17, Arizona",
+          "evidence_url": "https://www.fhwa.dot.gov/planning/national_highway_system/interstate_highway_system/routefinder/table01.cfm",
+          "scope": "Published full Interstate route mileage between highway termini; approximate city anchors, not door-to-door."
+        },
+        {
+          "world": "na",
+          "from_geonames_id": 5318313,
+          "to_geonames_id": 5306611,
+          "road_class": "motorway",
+          "published_distance": 63.37,
+          "published_unit": "mi",
+          "source_record_ref": "FHWA Interstate route log table 1, I-19, Arizona",
+          "evidence_url": "https://www.fhwa.dot.gov/planning/national_highway_system/interstate_highway_system/routefinder/table01.cfm",
+          "scope": "Published full Interstate route mileage between highway termini; approximate city anchors, not door-to-door."
+        },
+        {
+          "world": "na",
+          "from_geonames_id": 4726206,
+          "to_geonames_id": 4683416,
+          "road_class": "motorway",
+          "published_distance": 143.15,
+          "published_unit": "mi",
+          "source_record_ref": "FHWA Interstate route log table 1, I-37, Texas",
+          "evidence_url": "https://www.fhwa.dot.gov/planning/national_highway_system/interstate_highway_system/routefinder/table01.cfm",
+          "scope": "Published full Interstate route mileage between highway termini; approximate city anchors, not door-to-door."
+        },
+        {
+          "world": "na",
+          "from_geonames_id": 4684888,
+          "to_geonames_id": 4692883,
+          "road_class": "motorway",
+          "published_distance": 285.03,
+          "published_unit": "mi",
+          "source_record_ref": "FHWA Interstate route log table 1, I-45, Texas",
+          "evidence_url": "https://www.fhwa.dot.gov/planning/national_highway_system/interstate_highway_system/routefinder/table01.cfm",
+          "scope": "Published full Interstate route mileage between highway termini; approximate city anchors, not door-to-door."
+        }
+      ]
+    }
+  ]
+}

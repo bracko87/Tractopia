@@ -19,7 +19,7 @@ function assert(ok,msg){if(!ok)throw Error(msg)}
 export function validateManifest(m){
  assert(m&&m.version===1&&safeId(m.source_batch_id),'Review manifest version and existing source batch required');
  assert(present(m.reviewed_by,120)&&typeof m.reviewed_at==='string'&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d{1,3})?Z$/.test(m.reviewed_at)&&Number.isFinite(Date.parse(m.reviewed_at))&&Date.parse(m.reviewed_at)<=Date.now(),'Reviewer and valid UTC review timestamp required');
- assert(['open-license','written-permission','own-data'].includes(m.reuse_basis)&&present(m.reuse_evidence,1000),'Document source reuse basis and evidence first');
+ assert(['open-license','public-domain','written-permission','own-data'].includes(m.reuse_basis)&&present(m.reuse_evidence,1000),'Document source reuse basis and evidence first');
  assert(Array.isArray(m.cities)&&m.cities.length>=2&&m.cities.length<=REVIEW_CAP*2&&Array.isArray(m.routes)&&m.routes.length>=1&&m.routes.length<=REVIEW_CAP,'Batch requires 1–500 reviewed routes and their city anchors');
  const cities=new Map(),routeKeys=new Set();
  for(const n of m.cities){
@@ -54,14 +54,18 @@ async function guard(client){
  pg_has_role(current_user,(SELECT relowner FROM pg_class WHERE oid='tractopia.route_links'::regclass),'USAGE') AS owner_role`);
  assert(r.db==='tractopia_dev'&&r.local&&r.owner_role,'Run only as the local tractopia_dev route-table owner');
 }
-export async function auditPilot(client){
+export async function auditCandidateCities(client,anchors){
  await client.query('BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY');
  try{
-  await guard(client);const cities=await matchCities(client,pilot.nodes);
+  await guard(client);const cities=await matchCities(client,anchors);
   const counts=Object.fromEntries(['matched','missing','geography-mismatch','not-eligible','coordinate-mismatch'].map(s=>[s,cities.filter(c=>c.status===s).length]));
   await client.query('COMMIT');
-  return {mode:'read-only-pilot-audit',cities,counts,candidate_links:pilot.edges.length,promotable_links:0,reason:'Pilot evidence is not an approved import manifest. Source permission and truck access require review.'};
+  return {cities,counts};
  }catch(e){await client.query('ROLLBACK');throw e}
+}
+export async function auditPilot(client){
+ const result=await auditCandidateCities(client,pilot.nodes);
+ return {mode:'read-only-pilot-audit',...result,candidate_links:pilot.edges.length,promotable_links:0,reason:'Pilot evidence is not an approved import manifest. Source permission and truck access require review.'};
 }
 export async function importReviewedBatch(client,manifest,{apply=false}={}){
  const m=validateManifest(manifest);

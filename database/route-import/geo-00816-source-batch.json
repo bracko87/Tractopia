@@ -1,0 +1,464 @@
+{
+  "status": "offline-source-batch-only",
+  "budget_bytes": 3145728000,
+  "max_source_bytes": 629145600,
+  "selected_bytes": 2920240626,
+  "target_cities": 776,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "greater-manchester",
+      "country": "GB",
+      "region": "Greater Manchester",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/greater-manchester/greater-manchester-latest.osm.pbf",
+      "source_bytes": 52583071,
+      "target_cities": 40,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -3.28706,
+        52.7261,
+        -1.3545500000000001,
+        54.26766
+      ],
+      "file_stem": "greater-manchester"
+    },
+    {
+      "world": "na",
+      "source_id": "us/district-of-columbia",
+      "country": "US",
+      "region": "District Of Columbia",
+      "url": "https://download.geofabrik.de/north-america/us/district-of-columbia/district-of-columbia-latest.osm.pbf",
+      "source_bytes": 21156437,
+      "target_cities": 12,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -77.703,
+        38.243500000000004,
+        -76.34586999999999,
+        39.58707
+      ],
+      "file_stem": "us-district-of-columbia"
+    },
+    {
+      "world": "eu",
+      "source_id": "sud",
+      "country": "IT",
+      "region": "Sud",
+      "url": "https://download.geofabrik.de/europe/italy/sud/sud-latest.osm.pbf",
+      "source_bytes": 428178325,
+      "target_cities": 152,
+      "other_country_targets_held": 0,
+      "bounds": [
+        12.74954,
+        37.46047,
+        18.82244,
+        43.40381
+      ],
+      "file_stem": "sud"
+    },
+    {
+      "world": "na",
+      "source_id": "us/michigan",
+      "country": "US",
+      "region": "Michigan",
+      "url": "https://download.geofabrik.de/north-america/us/michigan/michigan-latest.osm.pbf",
+      "source_bytes": 321168658,
+      "target_cities": 67,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -88.04542000000001,
+        41.247550000000004,
+        -81.77490999999999,
+        47.19354
+      ],
+      "file_stem": "us-michigan"
+    },
+    {
+      "world": "eu",
+      "source_id": "portugal",
+      "country": "PT",
+      "region": "Portugal",
+      "url": "https://download.geofabrik.de/europe/portugal/portugal-latest.osm.pbf",
+      "source_bytes": 432411220,
+      "target_cities": 125,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -17.62718,
+        31.994799999999998,
+        -6.10898,
+        42.49668
+      ],
+      "file_stem": "portugal"
+    },
+    {
+      "world": "na",
+      "source_id": "us/minnesota",
+      "country": "US",
+      "region": "Minnesota",
+      "url": "https://download.geofabrik.de/north-america/us/minnesota/minnesota-latest.osm.pbf",
+      "source_bytes": 296655193,
+      "target_cities": 58,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -97.41951,
+        43.01663,
+        -90.98931999999999,
+        47.52386
+      ],
+      "file_stem": "us-minnesota"
+    },
+    {
+      "world": "eu",
+      "source_id": "nord-ovest",
+      "country": "IT",
+      "region": "Nord Ovest",
+      "url": "https://download.geofabrik.de/europe/italy/nord-ovest/nord-ovest-latest.osm.pbf",
+      "source_bytes": 598923236,
+      "target_cities": 153,
+      "other_country_targets_held": 0,
+      "bounds": [
+        6.6672199999999995,
+        43.13956,
+        11.447840000000001,
+        46.587779999999995
+      ],
+      "file_stem": "nord-ovest"
+    },
+    {
+      "world": "na",
+      "source_id": "us/indiana",
+      "country": "US",
+      "region": "Indiana",
+      "url": "https://download.geofabrik.de/north-america/us/indiana/indiana-latest.osm.pbf",
+      "source_bytes": 205437615,
+      "target_cities": 43,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -88.20585000000001,
+        37.324760000000005,
+        -84.47886,
+        42.40338
+      ],
+      "file_stem": "us-indiana"
+    },
+    {
+      "world": "eu",
+      "source_id": "arnsberg-regbez",
+      "country": "DE",
+      "region": "Arnsberg Regbez",
+      "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/arnsberg-regbez/arnsberg-regbez-latest.osm.pbf",
+      "source_bytes": 195774457,
+      "target_cities": 59,
+      "other_country_targets_held": 0,
+      "bounds": [
+        6.492509999999999,
+        50.16667,
+        9.49949,
+        52.34689
+      ],
+      "file_stem": "arnsberg-regbez"
+    },
+    {
+      "world": "na",
+      "source_id": "us/washington",
+      "country": "US",
+      "region": "Washington",
+      "url": "https://download.geofabrik.de/north-america/us/washington/washington-latest.osm.pbf",
+      "source_bytes": 367952414,
+      "target_cities": 67,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -123.58817,
+        44.93706,
+        -116.52962,
+        49.409549999999996
+      ],
+      "file_stem": "us-washington"
+    }
+  ],
+  "held": [],
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "greater-manchester",
+      "parts": [
+        {
+          "name": "greater-manchester",
+          "bounds": [
+            -3.28706,
+            52.7261,
+            -1.3545500000000001,
+            54.26766
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/district-of-columbia",
+      "parts": [
+        {
+          "name": "us-district-of-columbia",
+          "bounds": [
+            -77.703,
+            38.243500000000004,
+            -76.34586999999999,
+            39.58707
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "sud",
+      "parts": [
+        {
+          "name": "sud",
+          "bounds": [
+            12.74954,
+            37.46047,
+            18.82244,
+            43.40381
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/michigan",
+      "parts": [
+        {
+          "name": "us-michigan",
+          "bounds": [
+            -88.04542000000001,
+            41.247550000000004,
+            -81.77490999999999,
+            47.19354
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "portugal",
+      "parts": [
+        {
+          "name": "portugal",
+          "bounds": [
+            -17.62718,
+            31.994799999999998,
+            -6.10898,
+            42.49668
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/minnesota",
+      "parts": [
+        {
+          "name": "us-minnesota",
+          "bounds": [
+            -97.41951,
+            43.01663,
+            -90.98931999999999,
+            47.52386
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "nord-ovest",
+      "parts": [
+        {
+          "name": "nord-ovest-west",
+          "bounds": [
+            6.6672199999999995,
+            43.13956,
+            9.355170000000001,
+            46.587779999999995
+          ],
+          "status": "processed",
+          "reason": null
+        },
+        {
+          "name": "nord-ovest-east",
+          "bounds": [
+            8.71517,
+            43.13956,
+            11.447840000000001,
+            46.587779999999995
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/indiana",
+      "parts": [
+        {
+          "name": "us-indiana",
+          "bounds": [
+            -88.20585000000001,
+            37.324760000000005,
+            -84.47886,
+            42.40338
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "arnsberg-regbez",
+      "parts": [
+        {
+          "name": "arnsberg-regbez",
+          "bounds": [
+            6.492509999999999,
+            50.16667,
+            9.49949,
+            52.34689
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/washington",
+      "parts": [
+        {
+          "name": "us-washington",
+          "bounds": [
+            -123.58817,
+            44.93706,
+            -116.52962,
+            49.409549999999996
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "nord-ovest-east",
+        "nord-ovest-west"
+      ],
+      "shared_junction_ids": 36117,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "maryland",
+        "us-district-of-columbia"
+      ],
+      "shared_junction_ids": 318,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-illinois",
+        "us-indiana"
+      ],
+      "shared_junction_ids": 286,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "arnsberg-regbez",
+        "duesseldorf"
+      ],
+      "shared_junction_ids": 285,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-indiana",
+        "us-ohio"
+      ],
+      "shared_junction_ids": 156,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "southcoast-admreg",
+        "us-washington"
+      ],
+      "shared_junction_ids": 123,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "arnsberg-regbez",
+        "koeln"
+      ],
+      "shared_junction_ids": 87,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-michigan",
+        "us-ohio"
+      ],
+      "shared_junction_ids": 69,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "south-dakota",
+        "us-minnesota"
+      ],
+      "shared_junction_ids": 67,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-indiana",
+        "us-michigan"
+      ],
+      "shared_junction_ids": 58,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "andalucia",
+        "portugal"
+      ],
+      "shared_junction_ids": 13,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_source_bytes": 2920240626
+}

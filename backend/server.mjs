@@ -32,8 +32,32 @@ const server=http.createServer(async(req,res)=>{
  return send(rows[0].purchase.replayed?200:201,{purchase:rows[0].purchase});
  }catch(e){const errors={INVALID_REQUEST:[400,'Invalid purchase details'],COMPANY_NOT_FOUND:[404,'Create a company in this world first'],OFFER_UNAVAILABLE:[409,'This vehicle is not available in the selected market'],PRICE_CHANGED:[409,'Price changed; refresh the market'],INSUFFICIENT_FUNDS:[409,'Insufficient company funds'],REQUEST_CONFLICT:[409,'Purchase request conflicts with an existing transaction']};const known=e.code==='P0001'?errors[e.message]:null;return known?send(known[0],{error:known[1]}):send(503,{error:'Purchase unavailable. Retry the same confirmation to check whether it completed.'})}
  }
+ if(req.method==='POST'&&pathname==='/operations/service'){
+ if(!allowed||req.headers['content-type']!=='application/json')return send(403,{error:'Local frontend only'});
+ try{
+ let body='';for await(const chunk of req){body+=chunk;if(body.length>4096)return send(413,{error:'Request too large'})}
+ let data;try{data=JSON.parse(body)}catch{return send(400,{error:'Invalid JSON'})}
+ const {world_id,fleet_id,expected_condition,expected_price,request_id}=data??{};
+ if(!['eu','na'].includes(world_id)||typeof fleet_id!=='string'||!/^(TR|TL)-[1-9][0-9]{0,17}$/.test(fleet_id)||typeof expected_condition!=='number'||!Number.isFinite(expected_condition)||expected_condition<0||expected_condition>100||!Number.isSafeInteger(expected_price)||expected_price<=0||typeof request_id!=='string'||!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(request_id))return send(400,{error:'Invalid service details'});
+ const {rows}=await pool.query('SELECT tractopia.service_vehicle($1,$2,$3,$4,$5) AS service',[world_id,fleet_id,expected_condition,expected_price,request_id]);
+ return send(rows[0].service.replayed?200:201,{service:rows[0].service});
+ }catch(e){const errors={INVALID_REQUEST:[400,'Invalid service details'],COMPANY_NOT_FOUND:[404,'Create a company in this world first'],VEHICLE_NOT_FOUND:[404,'Vehicle not found in this company'],ALREADY_SERVICED:[409,'This vehicle is already at 100% condition'],PRICE_CHANGED:[409,'Condition or price changed; request a fresh quote'],INSUFFICIENT_FUNDS:[409,'Insufficient company funds'],REQUEST_CONFLICT:[409,'Service request conflicts with an existing transaction']};const known=e.code==='P0001'?errors[e.message]:null;return known?send(known[0],{error:known[1]}):send(503,{error:'Service result unavailable. Retry the same confirmation safely.'})}
+ }
  if(req.method!=='GET')return send(405,{error:'Method not allowed'});
  try{
+ if(pathname.startsWith('/operations/')){
+ const world=url.searchParams.get('world');if(!['eu','na'].includes(world))return send(400,{error:'Invalid world'});
+ if(pathname==='/operations/fuel-estimate'){
+ const cls=url.searchParams.get('class'),kmRaw=url.searchParams.get('km'),loadRaw=url.searchParams.get('load_pct'),km=Number(kmRaw),load=Number(loadRaw);
+ if(!['light-rigid','medium-rigid','heavy-rigid','standard-tractor','long-distance-tractor','heavy-duty-tractor'].includes(cls)||kmRaw===null||!kmRaw.trim()||loadRaw===null||!loadRaw.trim()||!Number.isFinite(km)||km<0||km>100000||!Number.isFinite(load)||load<0||load>100)return send(400,{error:'Invalid fuel estimate details'});
+ const {rows}=await pool.query('SELECT tractopia.fuel_cost_estimate($1,$2,$3,$4) AS estimate',[world,cls,km,load]);return send(200,{estimate:rows[0].estimate});
+ }
+ if(pathname==='/operations/maintenance-quote'){
+ const fleet=url.searchParams.get('fleet_id');if(!fleet||!/^(TR|TL)-[1-9][0-9]{0,17}$/.test(fleet))return send(400,{error:'Invalid fleet ID'});
+ const {rows}=await pool.query('SELECT tractopia.vehicle_maintenance_quote($1,$2) AS quote',[world,fleet]);return rows[0].quote?send(200,{quote:rows[0].quote}):send(404,{error:'Vehicle not found in this company'});
+ }
+ return send(404,{error:'Not found'});
+ }
  if(pathname.startsWith('/acquisition/')){
  const world=url.searchParams.get('world');if(!['eu','na'].includes(world))return send(400,{error:'Invalid world'});
  if(pathname==='/acquisition/market'){

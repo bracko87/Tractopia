@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "unit": "mi",
+  "source": {
+    "reuse_basis": "public-domain",
+    "terms_url": "https://www.fhwa.dot.gov/publications/research/general/15058/024.cfm",
+    "attribution": "FHWA Interstate Route Log, Table 1, normalized route lengths (not city-to-city mileage); city anchors GeoNames CC BY.",
+    "evidence_url": "https://www.fhwa.dot.gov/planning/national_highway_system/interstate_highway_system/routefinder/table01.cfm",
+    "expected_sha256": "1607018d757705d61f2401f3895c6248bcd84a2f80368964d5a2982df484eba7"
+  },
+  "cities": [
+    {
+      "label": "Baton Rouge",
+      "geonames_id": 4315588,
+      "world": "na",
+      "country": "US",
+      "region": "US.LA",
+      "name": "Baton Rouge",
+      "lat": 30.44332,
+      "lon": -91.18747
+    },
+    {
+      "label": "Slidell",
+      "geonames_id": 4341727,
+      "world": "na",
+      "country": "US",
+      "region": "US.LA",
+      "name": "Slidell",
+      "lat": 30.27519,
+      "lon": -89.78117
+    },
+    {
+      "label": "Beloit",
+      "geonames_id": 5245387,
+      "world": "na",
+      "country": "US",
+      "region": "US.WI",
+      "name": "Beloit",
+      "lat": 42.50835,
+      "lon": -89.03178
+    },
+    {
+      "label": "Green Bay",
+      "geonames_id": 5254962,
+      "world": "na",
+      "country": "US",
+      "region": "US.WI",
+      "name": "Green Bay",
+      "lat": 44.51916,
+      "lon": -88.01983
+    },
+    {
+      "label": "Tampa",
+      "geonames_id": 4174757,
+      "world": "na",
+      "country": "US",
+      "region": "US.FL",
+      "name": "Tampa",
+      "lat": 27.94752,
+      "lon": -82.45843
+    },
+    {
+      "label": "Daytona Beach",
+      "geonames_id": 4152872,
+      "world": "na",
+      "country": "US",
+      "region": "US.FL",
+      "name": "Daytona Beach",
+      "lat": 29.21081,
+      "lon": -81.02283
+    },
+    {
+      "label": "Kingsport",
+      "geonames_id": 4634662,
+      "world": "na",
+      "country": "US",
+      "region": "US.TN",
+      "name": "Kingsport",
+      "lat": 36.54843,
+      "lon": -82.56182
+    },
+    {
+      "label": "Charleston",
+      "geonames_id": 4574324,
+      "world": "na",
+      "country": "US",
+      "region": "US.SC",
+      "name": "Charleston",
+      "lat": 32.77657,
+      "lon": -79.93092
+    }
+  ],
+  "links": [
+    {
+      "from": "Baton Rouge",
+      "to": "Slidell",
+      "road_class": "motorway",
+      "source_record_ref": "I-12 Louisiana published route length; terminus-to-city scope pending review"
+    },
+    {
+      "from": "Beloit",
+      "to": "Green Bay",
+      "road_class": "motorway",
+      "source_record_ref": "I-43 Wisconsin published route length; terminus-to-city scope pending review"
+    },
+    {
+      "from": "Tampa",
+      "to": "Daytona Beach",
+      "road_class": "motorway",
+      "source_record_ref": "I-4 Florida published route length; terminus-to-city scope pending review"
+    },
+    {
+      "from": "Kingsport",
+      "to": "Charleston",
+      "road_class": "motorway",
+      "source_record_ref": "I-26 Tennessee to South Carolina published route length; terminus-to-city scope pending review"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "unit": "km",
+  "source": {
+    "reuse_basis": "open-license",
+    "terms_url": "https://open.alberta.ca/licence",
+    "attribution": "Government of Alberta, Alberta Driving Distance Matrix, Open Government Licence \u2013 Alberta; city anchors GeoNames CC BY. Exact labels and raw source file pending.",
+    "evidence_url": "https://open.alberta.ca/dataset/6bac5dab-8c85-4c24-9216-9ae6b98956cc",
+    "expected_sha256": null
+  },
+  "cities": [
+    {
+      "label": "Calgary",
+      "geonames_id": 5913490,
+      "world": "na",
+      "country": "CA",
+      "region": "CA.01",
+      "name": "Calgary",
+      "lat": 51.05011,
+      "lon": -114.08529
+    },
+    {
+      "label": "Edmonton",
+      "geonames_id": 5946768,
+      "world": "na",
+      "country": "CA",
+      "region": "CA.01",
+      "name": "Edmonton",
+      "lat": 53.55014,
+      "lon": -113.46871
+    },
+    {
+      "label": "Red Deer",
+      "geonames_id": 6118158,
+      "world": "na",
+      "country": "CA",
+      "region": "CA.01",
+      "name": "Red Deer",
+      "lat": 52.26682,
+      "lon": -113.802
+    },
+    {
+      "label": "Lethbridge",
+      "geonames_id": 6053154,
+      "world": "na",
+      "country": "CA",
+      "region": "CA.01",
+      "name": "Lethbridge",
+      "lat": 49.69999,
+      "lon": -112.81856
+    },
+    {
+      "label": "Medicine Hat",
+      "geonames_id": 6071618,
+      "world": "na",
+      "country": "CA",
+      "region": "CA.01",
+      "name": "Medicine Hat",
+      "lat": 50.04057,
+      "lon": -110.67661
+    },
+    {
+      "label": "Grande Prairie",
+      "geonames_id": 5964347,
+      "world": "na",
+      "country": "CA",
+      "region": "CA.01",
+      "name": "Grande Prairie",
+      "lat": 55.16667,
+      "lon": -118.80271
+    },
+    {
+      "label": "Fort McMurray",
+      "geonames_id": 5955895,
+      "world": "na",
+      "country": "CA",
+      "region": "CA.01",
+      "name": "Fort McMurray",
+      "lat": 56.72676,
+      "lon": -111.38103
+    }
+  ],
+  "links": [
+    {
+      "from": "Calgary",
+      "to": "Red Deer",
+      "road_class": "main-road"
+    },
+    {
+      "from": "Red Deer",
+      "to": "Calgary",
+      "road_class": "main-road"
+    },
+    {
+      "from": "Red Deer",
+      "to": "Edmonton",
+      "road_class": "main-road"
+    },
+    {
+      "from": "Edmonton",
+      "to": "Red Deer",
+      "road_class": "main-road"
+    },
+    {
+      "from": "Calgary",
+      "to": "Lethbridge",
+      "road_class": "main-road"
+    },
+    {
+      "from": "Lethbridge",
+      "to": "Calgary",
+      "road_class": "main-road"
+    },
+    {
+      "from": "Lethbridge",
+      "to": "Medicine Hat",
+      "road_class": "main-road"
+    },
+    {
+      "from": "Medicine Hat",
+      "to": "Lethbridge",
+      "road_class": "main-road"
+    },
+    {
+      "from": "Edmonton",
+      "to": "Grande Prairie",
+      "road_class": "main-road"
+    },
+    {
+      "from": "Grande Prairie",
+      "to": "Edmonton",
+      "road_class": "main-road"
+    },
+    {
+      "from": "Edmonton",
+      "to": "Fort McMurray",
+      "road_class": "main-road"
+    },
+    {
+      "from": "Fort McMurray",
+      "to": "Edmonton",
+      "road_class": "main-road"
+    }
+  ]
+}

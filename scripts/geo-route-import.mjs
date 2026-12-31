@@ -18,6 +18,7 @@ function distanceKm(a,b){
 function assert(ok,msg){if(!ok)throw Error(msg)}
 export function validateManifest(m){
  assert(m&&m.version===1&&safeId(m.source_batch_id),'Review manifest version and existing source batch required');
+ assert(m.source_batch_sha256===undefined||typeof m.source_batch_sha256==='string'&&/^[a-f0-9]{64}$/.test(m.source_batch_sha256),'Invalid optional source snapshot checksum');
  assert(present(m.reviewed_by,120)&&typeof m.reviewed_at==='string'&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d{1,3})?Z$/.test(m.reviewed_at)&&Number.isFinite(Date.parse(m.reviewed_at))&&Date.parse(m.reviewed_at)<=Date.now(),'Reviewer and valid UTC review timestamp required');
  assert(['open-license','public-domain','written-permission','own-data'].includes(m.reuse_basis)&&present(m.reuse_evidence,1000),'Document source reuse basis and evidence first');
  assert(Array.isArray(m.cities)&&m.cities.length>=2&&m.cities.length<=REVIEW_CAP*2&&Array.isArray(m.routes)&&m.routes.length>=1&&m.routes.length<=REVIEW_CAP,'Batch requires 1–500 reviewed routes and their city anchors');
@@ -77,6 +78,7 @@ export async function importReviewedBatch(client,manifest,{apply=false}={}){
   const {rows:[source]}=await client.query(`SELECT b.retrieved_at,b.filename,b.sha256,s.name,s.url,s.license
    FROM tractopia.geo_import_batches b JOIN tractopia.geo_sources s ON s.id=b.source_id WHERE b.id=$1`,[m.source_batch_id]);
   assert(source&&present(source.filename)&&present(source.name)&&url(source.url)&&present(source.license)&&Date.parse(m.reviewed_at)>=new Date(source.retrieved_at).getTime(),'Valid existing source snapshot, license and review date required');
+  if(m.source_batch_sha256!==undefined)assert(m.source_batch_sha256===source.sha256,'Registered source snapshot checksum differs from manifest');
   assert(!/\b(pending|unknown|unreviewed|personal.use.only|non.commercial|all rights reserved)\b/i.test(source.license)||m.reuse_basis==='written-permission','Source license not cleared for game use');
   assert(!restricted.test(source.url+' '+source.name)||m.reuse_basis==='written-permission','Restricted source requires documented written permission');
   const host=u=>new URL(u).hostname.replace(/^www\./,'');

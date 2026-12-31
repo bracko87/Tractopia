@@ -45,6 +45,21 @@ const server=http.createServer(async(req,res)=>{
  }
  if(req.method!=='GET')return send(405,{error:'Method not allowed'});
  try{
+ if(pathname.startsWith('/readiness/')){
+ const q=url.searchParams,world=q.get('world');if(!['eu','na'].includes(world))return send(400,{error:'Invalid world'});
+ if(pathname==='/readiness/cargo'){
+ const term=q.get('q')?.trim();if(!term||term.length<2||term.length>80)return send(400,{error:'Enter 2–80 search characters'});
+ const {rows}=await pool.query('SELECT * FROM tractopia.readiness_cargo_search($1,$2)',[world,term]);return send(200,{cargo:rows});
+ }
+ if(pathname==='/readiness/check'){
+ const mode=q.get('mode'),truck=q.get('truck'),trailer=q.get('trailer'),cargo=q.get('cargo'),form=q.get('form'),mass=q.get('mass'),size=q.get('size'),unit=q.get('unit'),container=q.get('container');
+ const code=x=>typeof x==='string'&&/^[a-z][a-z0-9-]{0,159}$/.test(x);
+ const quantity=x=>x!==null&&x.trim()!==''&&Number.isFinite(Number(x))&&Number(x)>0&&Number(x)<=10000;
+ if(!['rigid','own-semi','customer-semi','own-drawbar'].includes(mode)||!/^TR-[1-9][0-9]{0,17}$/.test(truck??'')||!code(cargo)||!code(form)||!quantity(mass)||!quantity(size)||!['m3','m','slots','vehicles','animals'].includes(unit)||(container!==null&&!['20','40'].includes(container))||(mode==='rigid'?trailer!==null:mode==='customer-semi'?!code(trailer):!/^TL-[1-9][0-9]{0,17}$/.test(trailer??'')))return send(400,{error:'Invalid readiness details'});
+ const {rows}=await pool.query('SELECT tractopia.transport_readiness($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) AS result',[world,mode,truck,trailer,cargo,form,Number(mass),Number(size),unit,container===null?null:Number(container)]);return send(200,{result:rows[0].result});
+ }
+ return send(404,{error:'Not found'});
+ }
  if(pathname.startsWith('/operations/')){
  const world=url.searchParams.get('world');if(!['eu','na'].includes(world))return send(400,{error:'Invalid world'});
  if(pathname==='/operations/fuel-estimate'){

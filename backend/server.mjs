@@ -43,6 +43,17 @@ const server=http.createServer(async(req,res)=>{
  return send(rows[0].service.replayed?200:201,{service:rows[0].service});
  }catch(e){const errors={INVALID_REQUEST:[400,'Invalid service details'],COMPANY_NOT_FOUND:[404,'Create a company in this world first'],VEHICLE_NOT_FOUND:[404,'Vehicle not found in this company'],ALREADY_SERVICED:[409,'This vehicle is already at 100% condition'],PRICE_CHANGED:[409,'Condition or price changed; request a fresh quote'],INSUFFICIENT_FUNDS:[409,'Insufficient company funds'],REQUEST_CONFLICT:[409,'Service request conflicts with an existing transaction']};const known=e.code==='P0001'?errors[e.message]:null;return known?send(known[0],{error:known[1]}):send(503,{error:'Service result unavailable. Retry the same confirmation safely.'})}
  }
+ if(req.method==='POST'&&pathname==='/operations/sale'){
+ if(!allowed||req.headers['content-type']!=='application/json')return send(403,{error:'Local frontend only'});
+ try{
+ let body='';for await(const chunk of req){body+=chunk;if(body.length>4096)return send(413,{error:'Request too large'})}
+ let data;try{data=JSON.parse(body)}catch{return send(400,{error:'Invalid JSON'})}
+ const {world_id,fleet_id,expected_condition,expected_price,request_id}=data??{};
+ if(!['eu','na'].includes(world_id)||typeof fleet_id!=='string'||!/^(TR|TL)-[1-9][0-9]{0,17}$/.test(fleet_id)||typeof expected_condition!=='number'||!Number.isFinite(expected_condition)||expected_condition<0||expected_condition>100||!Number.isSafeInteger(expected_price)||expected_price<0||typeof request_id!=='string'||!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(request_id))return send(400,{error:'Invalid sale details'});
+ const {rows}=await pool.query('SELECT tractopia.sell_vehicle($1,$2,$3,$4,$5) AS sale',[world_id,fleet_id,expected_condition,expected_price,request_id]);
+ return send(rows[0].sale.replayed?200:201,{sale:rows[0].sale});
+ }catch(e){const errors={INVALID_REQUEST:[400,'Invalid sale details'],COMPANY_NOT_FOUND:[404,'Create a company in this world first'],VEHICLE_NOT_FOUND:[404,'Vehicle not found in this company'],ALREADY_SOLD:[409,'This vehicle has already been sold'],PURCHASE_NOT_FOUND:[409,'Original purchase record is unavailable'],PRICE_CHANGED:[409,'Condition or price changed; request a fresh quote'],REQUEST_CONFLICT:[409,'Sale request conflicts with an existing transaction']};const known=e.code==='P0001'?errors[e.message]:null;return known?send(known[0],{error:known[1]}):send(503,{error:'Sale result unavailable. Retry the same confirmation safely.'})}
+ }
  if(req.method!=='GET')return send(405,{error:'Method not allowed'});
  try{
  if(pathname.startsWith('/readiness/')){
@@ -70,6 +81,10 @@ const server=http.createServer(async(req,res)=>{
  if(pathname==='/operations/maintenance-quote'){
  const fleet=url.searchParams.get('fleet_id');if(!fleet||!/^(TR|TL)-[1-9][0-9]{0,17}$/.test(fleet))return send(400,{error:'Invalid fleet ID'});
  const {rows}=await pool.query('SELECT tractopia.vehicle_maintenance_quote($1,$2) AS quote',[world,fleet]);return rows[0].quote?send(200,{quote:rows[0].quote}):send(404,{error:'Vehicle not found in this company'});
+ }
+ if(pathname==='/operations/sale-quote'){
+ const fleet=url.searchParams.get('fleet_id');if(!fleet||!/^(TR|TL)-[1-9][0-9]{0,17}$/.test(fleet))return send(400,{error:'Invalid fleet ID'});
+ const {rows}=await pool.query('SELECT tractopia.vehicle_sale_quote($1,$2) AS quote',[world,fleet]);return rows[0].quote?send(200,{quote:rows[0].quote}):send(404,{error:'Sale quote unavailable for this vehicle'});
  }
  return send(404,{error:'Not found'});
  }

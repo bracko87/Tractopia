@@ -14,6 +14,8 @@ class PlannedBatchTest(unittest.TestCase):
         self.assertEqual(d["selected"][1]["region"],"Ohio")
         d=select_batches(cat,plan,sizes,50*MiB,2)
         self.assertEqual(len(d["selected"]),1)
+        self.assertEqual(select_batches(cat,plan,sizes,100*MiB,2,max_source_bytes=40*MiB)["selected"],[])
+        with self.assertRaises(ValueError):select_batches(cat,plan,sizes,max_source_bytes=769*MiB)
         sizes[0][3]=str(900*MiB)
         d=select_batches(cat,plan,sizes,1000*MiB,2)
         self.assertEqual([x["world"] for x in d["selected"]],["na"])

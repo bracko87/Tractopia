@@ -1,0 +1,405 @@
+{
+  "status": "offline-source-batch-only",
+  "budget_bytes": 1803550720,
+  "max_source_bytes": 419430400,
+  "selected_bytes": 1782511937,
+  "target_cities": 528,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "hungary",
+      "country": "HU",
+      "region": "Hungary",
+      "url": "https://download.geofabrik.de/europe/hungary/hungary-latest.osm.pbf",
+      "source_bytes": 334443598,
+      "target_cities": 112,
+      "other_country_targets_held": 0,
+      "bounds": [
+        15.940489999999999,
+        45.42617,
+        22.366709999999998,
+        48.9
+      ],
+      "file_stem": "hungary"
+    },
+    {
+      "world": "na",
+      "source_id": "us/massachusetts",
+      "country": "US",
+      "region": "Massachusetts",
+      "url": "https://download.geofabrik.de/north-america/us/massachusetts/massachusetts-latest.osm.pbf",
+      "source_bytes": 313359963,
+      "target_cities": 98,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -73.89538,
+        40.985260000000004,
+        -69.57862999999999,
+        43.3762
+      ],
+      "file_stem": "us-massachusetts"
+    },
+    {
+      "world": "eu",
+      "source_id": "romania",
+      "country": "RO",
+      "region": "Romania",
+      "url": "https://download.geofabrik.de/europe/romania/romania-latest.osm.pbf",
+      "source_bytes": 336961091,
+      "target_cities": 105,
+      "other_country_targets_held": 0,
+      "bounds": [
+        20.57571,
+        43.0969,
+        29.455009999999998,
+        48.6
+      ],
+      "file_stem": "romania"
+    },
+    {
+      "world": "na",
+      "source_id": "us/ohio",
+      "country": "US",
+      "region": "Ohio",
+      "url": "https://download.geofabrik.de/north-america/us/ohio/ohio-latest.osm.pbf",
+      "source_bytes": 334250331,
+      "target_cities": 90,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -85.39523000000001,
+        38.08174,
+        -79.99951999999999,
+        42.316159999999996
+      ],
+      "file_stem": "us-ohio"
+    },
+    {
+      "world": "eu",
+      "source_id": "greece",
+      "country": "GR",
+      "region": "Greece",
+      "url": "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf",
+      "source_bytes": 344433952,
+      "target_cities": 100,
+      "other_country_targets_held": 0,
+      "bounds": [
+        19.27016,
+        34.67787,
+        28.87199,
+        41.80283
+      ],
+      "file_stem": "greece"
+    },
+    {
+      "world": "na",
+      "source_id": "us/kansas",
+      "country": "US",
+      "region": "Kansas",
+      "url": "https://download.geofabrik.de/north-america/us/kansas/kansas-latest.osm.pbf",
+      "source_bytes": 119063002,
+      "target_cities": 23,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -101.57100000000001,
+        36.393080000000005,
+        -93.9669,
+        39.96111
+      ],
+      "file_stem": "us-kansas"
+    }
+  ],
+  "held": [
+    {
+      "world": "na",
+      "source_id": "us/michigan",
+      "reason": "batch-byte-budget",
+      "pending_cities": 67
+    },
+    {
+      "world": "na",
+      "source_id": "us/indiana",
+      "reason": "batch-byte-budget",
+      "pending_cities": 44
+    },
+    {
+      "world": "na",
+      "source_id": "us/minnesota",
+      "reason": "batch-byte-budget",
+      "pending_cities": 58
+    },
+    {
+      "world": "na",
+      "source_id": "us/washington",
+      "reason": "batch-byte-budget",
+      "pending_cities": 67
+    },
+    {
+      "world": "na",
+      "source_id": "us/alabama",
+      "reason": "batch-byte-budget",
+      "pending_cities": 32
+    },
+    {
+      "world": "na",
+      "source_id": "us/pennsylvania",
+      "reason": "batch-byte-budget",
+      "pending_cities": 62
+    },
+    {
+      "world": "na",
+      "source_id": "us/tennessee",
+      "reason": "batch-byte-budget",
+      "pending_cities": 37
+    },
+    {
+      "world": "na",
+      "source_id": "us/missouri",
+      "reason": "batch-byte-budget",
+      "pending_cities": 37
+    }
+  ],
+  "reused_source_refinement": {
+    "source_id": "socal",
+    "source_url": "https://download.geofabrik.de/north-america/us/california/socal/socal-latest.osm.pbf",
+    "world": "na",
+    "previous_source_reused": true,
+    "prior_coverage_pending_cities": 66,
+    "tiles": [
+      {
+        "name": "socal-east-south",
+        "bounds": [
+          -118.32298499999999,
+          31.93394,
+          -114.84888,
+          33.83
+        ]
+      },
+      {
+        "name": "socal-east-north",
+        "bounds": [
+          -118.32298499999999,
+          33.47,
+          -114.84888,
+          36.418839999999996
+        ]
+      }
+    ],
+    "preparation_status": [
+      {
+        "name": "socal-east-south",
+        "bounds": [
+          -118.32298499999999,
+          31.93394,
+          -114.84888,
+          33.83
+        ],
+        "status": "processed",
+        "reason": null
+      },
+      {
+        "name": "socal-east-north",
+        "bounds": [
+          -118.32298499999999,
+          33.47,
+          -114.84888,
+          36.418839999999996
+        ],
+        "status": "processed",
+        "reason": null
+      }
+    ]
+  },
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "hungary",
+      "parts": [
+        {
+          "name": "hungary",
+          "bounds": [
+            15.940489999999999,
+            45.42617,
+            22.366709999999998,
+            48.9
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/massachusetts",
+      "parts": [
+        {
+          "name": "us-massachusetts",
+          "bounds": [
+            -73.89538,
+            40.985260000000004,
+            -69.57862999999999,
+            43.3762
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "romania",
+      "parts": [
+        {
+          "name": "romania",
+          "bounds": [
+            20.57571,
+            43.0969,
+            29.455009999999998,
+            48.6
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/ohio",
+      "parts": [
+        {
+          "name": "us-ohio",
+          "bounds": [
+            -85.39523000000001,
+            38.08174,
+            -79.99951999999999,
+            42.316159999999996
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "greece",
+      "parts": [
+        {
+          "name": "greece",
+          "bounds": [
+            19.27016,
+            34.67787,
+            28.87199,
+            41.80283
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/kansas",
+      "parts": [
+        {
+          "name": "us-kansas",
+          "bounds": [
+            -101.57100000000001,
+            36.393080000000005,
+            -93.9669,
+            39.96111
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "socal-east-north",
+        "socal-west"
+      ],
+      "shared_junction_ids": 92277,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "socal-east-north",
+        "socal-east-south"
+      ],
+      "shared_junction_ids": 43283,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "socal-east-south",
+        "socal-west"
+      ],
+      "shared_junction_ids": 32970,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "romania",
+        "serbia"
+      ],
+      "shared_junction_ids": 1035,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "hungary",
+        "romania"
+      ],
+      "shared_junction_ids": 443,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "rhode-island",
+        "us-massachusetts"
+      ],
+      "shared_junction_ids": 197,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "new-hampshire",
+        "us-massachusetts"
+      ],
+      "shared_junction_ids": 176,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "albania",
+        "greece"
+      ],
+      "shared_junction_ids": 122,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "hungary",
+        "serbia"
+      ],
+      "shared_junction_ids": 115,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "greece",
+        "north-macedonia"
+      ],
+      "shared_junction_ids": 79,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_source_bytes": 1782511937
+}

@@ -12,8 +12,8 @@ def label_for(country,source,url):
         part=url.split("/canada/",1)[-1].split("/")[0].replace("-latest.osm.pbf","")
         return part.replace("-"," ").title()
     return source.replace("-"," ").title()
-def select_batches(catalogue,plan,sizes,budget=4300*MiB,maximum=12):
-    demand(0<budget<=8*1024*MiB and 1<=maximum<=40,"Invalid offline batch budget")
+def select_batches(catalogue,plan,sizes,budget=4300*MiB,maximum=12,max_source_bytes=768*MiB):
+    demand(0<budget<=8*1024*MiB and 1<=maximum<=40 and 0<max_source_bytes<=768*MiB,"Invalid offline batch budget")
     cities={(w["world"],c["id"]):c for w in catalogue["worlds"] for c in w["cities"]}
     known={(r[0],r[1]):r for r in sizes}
     choices={"eu":[],"na":[]};held=[]
@@ -23,7 +23,7 @@ def select_batches(catalogue,plan,sizes,budget=4300*MiB,maximum=12):
         row=known.get((w,sid))
         if not row:continue
         demand(row[4]==url and int(row[2])==len(ids),"Source size/plan identity mismatch")
-        if not row[3].isdigit() or not 0<int(row[3])<=768*MiB:
+        if not row[3].isdigit() or not 0<int(row[3])<=max_source_bytes:
             held.append({"world":w,"source_id":sid,"reason":"unknown-or-oversized-source","pending_cities":len(ids)});continue
         bycountry=collections.defaultdict(list)
         for cid in ids:bycountry[cities[(w,cid)]["country"]].append(cities[(w,cid)])
@@ -49,11 +49,11 @@ def select_batches(catalogue,plan,sizes,budget=4300*MiB,maximum=12):
                     held.append({"world":w,"source_id":c["source_id"],"reason":"batch-byte-budget","pending_cities":c["target_cities"]});continue
                 selected.append(c);left-=c["source_bytes"];changed=True;break
         if not changed:break
-    return {"status":"offline-source-batch-only","budget_bytes":budget,"selected_bytes":budget-left,"target_cities":sum(x["target_cities"] for x in selected),"selected":selected,"held":held}
+    return {"status":"offline-source-batch-only","budget_bytes":budget,"max_source_bytes":max_source_bytes,"selected_bytes":budget-left,"target_cities":sum(x["target_cities"] for x in selected),"selected":selected,"held":held}
 def main():
-    q=argparse.ArgumentParser(description=__doc__);q.add_argument("export",type=pathlib.Path);q.add_argument("source_plan",type=pathlib.Path);q.add_argument("sizes_tsv",type=pathlib.Path);q.add_argument("--out",required=True,type=pathlib.Path);q.add_argument("--budget-mib",type=int,default=4300);q.add_argument("--max-sources",type=int,default=12);a=q.parse_args()
+    q=argparse.ArgumentParser(description=__doc__);q.add_argument("export",type=pathlib.Path);q.add_argument("source_plan",type=pathlib.Path);q.add_argument("sizes_tsv",type=pathlib.Path);q.add_argument("--out",required=True,type=pathlib.Path);q.add_argument("--budget-mib",type=int,default=4300);q.add_argument("--max-sources",type=int,default=12);q.add_argument("--max-source-mib",type=int,default=768);a=q.parse_args()
     rd=lambda p:json.loads(p.read_text(encoding="utf-8-sig"))
-    cat,_=normalize(rd(a.export));d=select_batches(cat,rd(a.source_plan),list(csv.reader(a.sizes_tsv.open(),delimiter="\t")),a.budget_mib*MiB,a.max_sources)
+    cat,_=normalize(rd(a.export));d=select_batches(cat,rd(a.source_plan),list(csv.reader(a.sizes_tsv.open(),delimiter="\t")),a.budget_mib*MiB,a.max_sources,a.max_source_mib*MiB)
     with a.out.open("x",encoding="utf-8") as f:json.dump(d,f,indent=2)
     print(json.dumps({k:v for k,v in d.items() if k!="held"},indent=2))
 if __name__=="__main__":main()

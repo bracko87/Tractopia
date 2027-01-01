@@ -1,0 +1,740 @@
+{
+  "status": "private-offline-candidate-only",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 4914,
+      "cities_with_both_directions": 3694,
+      "directed_candidate_corridors": 7927,
+      "largest_component": 397,
+      "activated": 0,
+      "new_city_candidates": 112
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2889,
+      "cities_with_both_directions": 2216,
+      "directed_candidate_corridors": 5207,
+      "largest_component": 1143,
+      "activated": 0,
+      "new_city_candidates": 0
+    }
+  },
+  "baseline_pack_count": 641,
+  "total_pack_count": 663,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 168,
+  "total_directed_corridors": 13134,
+  "newly_replayed_directions_including_duplicate": 168,
+  "duplicate_alternatives_held": 0,
+  "validated_review": {
+    "fresh_sources_prepared": 12,
+    "fresh_sources_held": 0,
+    "target_cities_checked": 170,
+    "new_city_candidates_before_dedup": 112,
+    "verified_source_bytes": 3177977190,
+    "packs_verified": 22,
+    "passed": true
+  },
+  "selected_target_cities": 170,
+  "fresh_review": [
+    {
+      "source_id": "haute-normandie",
+      "world": "eu",
+      "region": "haute-normandie",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2040",
+        "2073",
+        "2112",
+        "2124",
+        "2187",
+        "2248",
+        "2254",
+        "2255",
+        "2318",
+        "2321",
+        "2340"
+      ],
+      "source_sha256": "c2b4b8081c1731ea6839968de9f69f285f82c32d0ba7fce1f824fff49f7275cf",
+      "graph_sha256": "e493d724854b9cdf40193363a296506cf98a6cd68f9184f6d2881402b008f557",
+      "bounds": [
+        -0.54215,
+        48.374140000000004,
+        2.11332,
+        50.5716
+      ],
+      "packs": [
+        {
+          "pack": "haute-normandie-candidates-actual-corridors.json",
+          "stem": "haute-normandie-candidates",
+          "sha256": "2cbcf964bd50aef4ac4660f820762903fcb391d6320bdad5c452266474977fbe",
+          "directions": 6
+        }
+      ],
+      "linked_ids": [
+        "2040",
+        "2073",
+        "2124",
+        "2187",
+        "2248",
+        "2254",
+        "2255",
+        "2318",
+        "2321"
+      ],
+      "directions": 6,
+      "target_cities_new": 9
+    },
+    {
+      "source_id": "schwaben",
+      "world": "eu",
+      "region": "schwaben",
+      "status": "prepared",
+      "country": "DE",
+      "target_ids": [
+        "612",
+        "627",
+        "770",
+        "776",
+        "816",
+        "862",
+        "909",
+        "919",
+        "923",
+        "1041",
+        "1069",
+        "1247",
+        "1266"
+      ],
+      "source_sha256": "9f2604e0bb374c00dc031e9988aca6e4eaa1ded3dc0d7b53cf966d817ebcd6cc",
+      "graph_sha256": "29aa6a36becbe80f1b5d8164b46c940fdd3bab3056fa881029d7e85d15d208c4",
+      "bounds": [
+        9.03431,
+        46.868210000000005,
+        11.784130000000001,
+        49.107549999999996
+      ],
+      "packs": [
+        {
+          "pack": "schwaben-candidates-actual-corridors.json",
+          "stem": "schwaben-candidates",
+          "sha256": "0f828350c0a686b7a3740a98cb77b328ab0785e507b3f3d28f3b0e783b4f2369",
+          "directions": 2
+        },
+        {
+          "pack": "geo47-rebuild-schwaben-1-candidates-actual-corridors.json",
+          "stem": "geo47-rebuild-schwaben-1-candidates",
+          "sha256": "cf3bf9d3e38379d20071fd29fe507f86508205416bd4adba332bfe2bfd603f7e",
+          "directions": 10
+        }
+      ],
+      "linked_ids": [
+        "1041",
+        "1247",
+        "1266",
+        "627",
+        "770",
+        "816",
+        "909",
+        "923"
+      ],
+      "directions": 12,
+      "target_cities_new": 8
+    },
+    {
+      "source_id": "lubelskie",
+      "world": "eu",
+      "region": "lubelskie",
+      "status": "prepared",
+      "country": "PL",
+      "target_ids": [
+        "4274",
+        "4286",
+        "4291",
+        "4305",
+        "4327",
+        "4328",
+        "4329",
+        "4332",
+        "4334",
+        "4351",
+        "4353",
+        "4359"
+      ],
+      "source_sha256": "54a5a825cfa40f8c6a255b2007fb763eb7995834958f84295f299e34460c3e37",
+      "graph_sha256": "7679e91d67e2134c0986d2309b1e94f2bf934d7d84f48e0e6cf55623b11d16d3",
+      "bounds": [
+        21.319390000000002,
+        49.797670000000004,
+        24.121599999999997,
+        52.68238
+      ],
+      "packs": [
+        {
+          "pack": "lubelskie-candidates-actual-corridors.json",
+          "stem": "lubelskie-candidates",
+          "sha256": "f63ff49a31b66e609ecf222e39c0a43036e44fc29dad6a412b763e04a093b374",
+          "directions": 0
+        },
+        {
+          "pack": "geo47-rebuild-lubelskie-1-candidates-actual-corridors.json",
+          "stem": "geo47-rebuild-lubelskie-1-candidates",
+          "sha256": "4dee9039a2926e9379a9eb3ac326d966df4f9628a34d081494288ff96f1c8959",
+          "directions": 1
+        }
+      ],
+      "linked_ids": [
+        "4291",
+        "4332"
+      ],
+      "directions": 1,
+      "target_cities_new": 2
+    },
+    {
+      "source_id": "malopolskie",
+      "world": "eu",
+      "region": "malopolskie",
+      "status": "prepared",
+      "country": "PL",
+      "target_ids": [
+        "4287",
+        "4318",
+        "4319",
+        "4344",
+        "4352",
+        "4354",
+        "4371",
+        "4406",
+        "4428",
+        "4432",
+        "4455",
+        "4476",
+        "4496",
+        "4510"
+      ],
+      "source_sha256": "1bc1f08a4777df36bfa3104111a4efce42f7fea0181c3eb170eee4f6a962039f",
+      "graph_sha256": "8ef878f424a4f4a0522b4d15554d6053a44d26e78adf3e6d8b20c74e8da87636",
+      "bounds": [
+        18.560370000000002,
+        48.648990000000005,
+        21.81035,
+        50.9313
+      ],
+      "packs": [
+        {
+          "pack": "malopolskie-candidates-actual-corridors.json",
+          "stem": "malopolskie-candidates",
+          "sha256": "2a547a3e48ebcdc3c3dde3649204557221d31fe2c5f72eaf34d58d1931d464b0",
+          "directions": 0
+        },
+        {
+          "pack": "geo47-rebuild-malopolskie-1-candidates-actual-corridors.json",
+          "stem": "geo47-rebuild-malopolskie-1-candidates",
+          "sha256": "99ed65b5d21949f23c6c6262b9f315645f0a06c3452412d38b8845362a3ffc12",
+          "directions": 2
+        }
+      ],
+      "linked_ids": [
+        "4287",
+        "4352"
+      ],
+      "directions": 2,
+      "target_cities_new": 2
+    },
+    {
+      "source_id": "centre",
+      "world": "eu",
+      "region": "centre",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2035",
+        "2056",
+        "2166",
+        "2169",
+        "2279",
+        "2317",
+        "2333",
+        "2376",
+        "2377",
+        "2409",
+        "2417"
+      ],
+      "source_sha256": "76b7c0dff1d081a353c67dc3c68fa7ad10e5e6fa20a33276fff7eaeb1cac1f4c",
+      "graph_sha256": "b8e967efae5babec0e5b18fc7c935682a07f7f5d70372c68b9d87c14b7cd7930",
+      "bounds": [
+        0.015129999999999977,
+        46.16248,
+        3.05,
+        49.38649
+      ],
+      "packs": [
+        {
+          "pack": "centre-candidates-actual-corridors.json",
+          "stem": "centre-candidates",
+          "sha256": "58c2877e5299f56fec87645147772c1bd4243a6925cf7eb27b70915116bc0b35",
+          "directions": 16
+        }
+      ],
+      "linked_ids": [
+        "2035",
+        "2056",
+        "2166",
+        "2169",
+        "2279",
+        "2317",
+        "2333",
+        "2376",
+        "2377",
+        "2409",
+        "2417"
+      ],
+      "directions": 16,
+      "target_cities_new": 11
+    },
+    {
+      "source_id": "oberbayern",
+      "world": "eu",
+      "region": "oberbayern",
+      "status": "prepared",
+      "country": "DE",
+      "target_ids": [
+        "534",
+        "551",
+        "570",
+        "573",
+        "574",
+        "584",
+        "603",
+        "675",
+        "722",
+        "726",
+        "739",
+        "784",
+        "795",
+        "889",
+        "939",
+        "1043",
+        "1044",
+        "1053",
+        "1059",
+        "1072",
+        "1101",
+        "1151",
+        "1193"
+      ],
+      "source_sha256": "80a2f2d00c8a1c8304c959a6b0e960bb0d48f5314841cfba10d7d5833af4dc37",
+      "graph_sha256": "5d5e7c51543eb1cd57056adef7b09c988b414267259de33b45efa3109fdb7e70",
+      "bounds": [
+        10.23282,
+        46.84209,
+        13.24231,
+        49.415079999999996
+      ],
+      "packs": [
+        {
+          "pack": "oberbayern-candidates-actual-corridors.json",
+          "stem": "oberbayern-candidates",
+          "sha256": "7052cd9a2adf01752b133f7f7e3a2c37ae98e5d9db6bca61289c6426722f71f7",
+          "directions": 3
+        },
+        {
+          "pack": "geo47-rebuild-oberbayern-1-candidates-actual-corridors.json",
+          "stem": "geo47-rebuild-oberbayern-1-candidates",
+          "sha256": "fcb0ee30ac4e390650dedb8d0fb29a6ced47d3f5cf73e65e7cecd98054e2896c",
+          "directions": 11
+        }
+      ],
+      "linked_ids": [
+        "1043",
+        "1059",
+        "1193",
+        "551",
+        "584",
+        "603",
+        "675",
+        "722",
+        "739",
+        "784",
+        "795"
+      ],
+      "directions": 14,
+      "target_cities_new": 11
+    },
+    {
+      "source_id": "languedoc-roussillon",
+      "world": "eu",
+      "region": "languedoc-roussillon",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2078",
+        "2152",
+        "2175",
+        "2180",
+        "2190",
+        "2229",
+        "2308",
+        "2391",
+        "2421",
+        "2458",
+        "2465"
+      ],
+      "source_sha256": "a2b48eea0d298528dfb10e7cf731fc1e5d5fdf2948f0891b3fd0a2b6ca21a8d4",
+      "graph_sha256": "78037cc64a6d2898511cecc5fcc7401361461f1767b95db17b85cc9197ada612",
+      "bounds": [
+        1.69863,
+        42.04764,
+        5.00788,
+        44.77489
+      ],
+      "packs": [
+        {
+          "pack": "languedoc-roussillon-candidates-actual-corridors.json",
+          "stem": "languedoc-roussillon-candidates",
+          "sha256": "c350ed671603e2939a823138b1c5e8fb8da8c1519cbbb8637c8c838a11a27a7e",
+          "directions": 3
+        },
+        {
+          "pack": "geo47-rebuild-languedoc-roussillon-1-candidates-actual-corridors.json",
+          "stem": "geo47-rebuild-languedoc-roussillon-1-candidates",
+          "sha256": "298be366de7d73a3a6fc4de22a1672fd5cdfb29914033902990288c0af4b939e",
+          "directions": 6
+        }
+      ],
+      "linked_ids": [
+        "2078",
+        "2175",
+        "2190",
+        "2229",
+        "2308",
+        "2458",
+        "2465"
+      ],
+      "directions": 9,
+      "target_cities_new": 7
+    },
+    {
+      "source_id": "rheinland-pfalz",
+      "world": "eu",
+      "region": "rheinland-pfalz",
+      "status": "prepared",
+      "country": "DE",
+      "target_ids": [
+        "491",
+        "583",
+        "611",
+        "718",
+        "766",
+        "769",
+        "772",
+        "834",
+        "890",
+        "911",
+        "931",
+        "940",
+        "943",
+        "986",
+        "1030",
+        "1042",
+        "1078",
+        "1201",
+        "1233",
+        "1236",
+        "1258"
+      ],
+      "source_sha256": "e29f415f202482973d0f20fc941238ba25b26702c70aeb9086541a87e8d927ed",
+      "graph_sha256": "4f47bb17f4de06f29b002a713b2257f77d6d1800bf469a68eeb0a730fd29da0d",
+      "bounds": [
+        5.98935,
+        48.54844,
+        9.08111,
+        51.19322
+      ],
+      "packs": [
+        {
+          "pack": "rheinland-pfalz-candidates-actual-corridors.json",
+          "stem": "rheinland-pfalz-candidates",
+          "sha256": "d29da079b882e77fc85091139425d1999638002b79f19d3830dcbdf7e606db3b",
+          "directions": 10
+        },
+        {
+          "pack": "geo47-rebuild-rheinland-pfalz-1-candidates-actual-corridors.json",
+          "stem": "geo47-rebuild-rheinland-pfalz-1-candidates",
+          "sha256": "fc128958f811069a1ccb1464546b10f7a6d1a4e90b08c102d96c54abd3297289",
+          "directions": 8
+        }
+      ],
+      "linked_ids": [
+        "1042",
+        "1078",
+        "1201",
+        "1236",
+        "491",
+        "718",
+        "766",
+        "772",
+        "890",
+        "931",
+        "940",
+        "943",
+        "986"
+      ],
+      "directions": 18,
+      "target_cities_new": 13
+    },
+    {
+      "source_id": "bretagne",
+      "world": "eu",
+      "region": "bretagne",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2048",
+        "2104",
+        "2122",
+        "2138",
+        "2141",
+        "2148",
+        "2231",
+        "2268",
+        "2269",
+        "2312",
+        "2354",
+        "2407"
+      ],
+      "source_sha256": "7d07162f96079e199248d56813789d80b39c4bd3fcc672f2ca1ee810ad958fd2",
+      "graph_sha256": "a8b8a72d9f128da4c6d2642f86507bb13ce0df6d9bc4c5bce40dca2001a52174",
+      "bounds": [
+        -5.13628,
+        47.00688,
+        -0.54961,
+        49.38264
+      ],
+      "packs": [
+        {
+          "pack": "bretagne-candidates-actual-corridors.json",
+          "stem": "bretagne-candidates",
+          "sha256": "8014f66d6a8918e6d8330f79f57d90041834485c0a82dcbd2bfb2148f7650557",
+          "directions": 15
+        },
+        {
+          "pack": "geo47-rebuild-bretagne-1-candidates-actual-corridors.json",
+          "stem": "geo47-rebuild-bretagne-1-candidates",
+          "sha256": "890c60b2480a76c276675982a71daa607bea37bee5c7dca47507e2eddbcf2537",
+          "directions": 12
+        }
+      ],
+      "linked_ids": [
+        "2048",
+        "2104",
+        "2122",
+        "2141",
+        "2148",
+        "2231",
+        "2268",
+        "2269",
+        "2312",
+        "2354",
+        "2407"
+      ],
+      "directions": 27,
+      "target_cities_new": 11
+    },
+    {
+      "source_id": "midi-pyrenees",
+      "world": "eu",
+      "region": "midi-pyrenees",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2057",
+        "2059",
+        "2067",
+        "2130",
+        "2184",
+        "2201",
+        "2204",
+        "2358",
+        "2389",
+        "2396",
+        "2418",
+        "2438",
+        "2460"
+      ],
+      "source_sha256": "77fb55c536736ac4466e354bb2f2f67164da80f4ef98b88f727d664316f87da8",
+      "graph_sha256": "c75d0bd18d65d719b781e1f37a839cd2eb36b627096ea5c7f7255dbcb79a7de7",
+      "bounds": [
+        -0.5786100000000001,
+        42.584070000000004,
+        3.72848,
+        45.0991
+      ],
+      "packs": [
+        {
+          "pack": "midi-pyrenees-candidates-actual-corridors.json",
+          "stem": "midi-pyrenees-candidates",
+          "sha256": "292fe6bc8ac6a29312df710f7dfe6ddd60c4d7b708e6345707cab5de7ab91def",
+          "directions": 17
+        },
+        {
+          "pack": "geo47-rebuild-midi-pyrenees-1-candidates-actual-corridors.json",
+          "stem": "geo47-rebuild-midi-pyrenees-1-candidates",
+          "sha256": "2826253f73bbf610a8b27d21b0ed18d03e6e8be7c7bb8d28285d09411fab87f4",
+          "directions": 2
+        }
+      ],
+      "linked_ids": [
+        "2057",
+        "2067",
+        "2130",
+        "2184",
+        "2201",
+        "2204",
+        "2358",
+        "2389",
+        "2396",
+        "2418",
+        "2438",
+        "2460"
+      ],
+      "directions": 19,
+      "target_cities_new": 12
+    },
+    {
+      "source_id": "pays-de-la-loire",
+      "world": "eu",
+      "region": "pays-de-la-loire",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2038",
+        "2085",
+        "2091",
+        "2098",
+        "2109",
+        "2136",
+        "2164",
+        "2181",
+        "2252",
+        "2262",
+        "2265",
+        "2366",
+        "2454"
+      ],
+      "source_sha256": "3e22edcc2e08537eaac27ea13d01d22079babb3ebeda1ea6194b3ba75ef88a0a",
+      "graph_sha256": "1c143f7b1826ed0e95cea91613bb7433b8a8b8c1d661745187371f400514e6c4",
+      "bounds": [
+        -2.8679,
+        46.01974,
+        0.85251,
+        48.72247
+      ],
+      "packs": [
+        {
+          "pack": "pays-de-la-loire-candidates-actual-corridors.json",
+          "stem": "pays-de-la-loire-candidates",
+          "sha256": "b20f9096f81a86602760a2e500c4e46e8ec524cbb8bcff7f45c002ec08a194e6",
+          "directions": 8
+        },
+        {
+          "pack": "geo47-rebuild-pays-de-la-loire-1-candidates-actual-corridors.json",
+          "stem": "geo47-rebuild-pays-de-la-loire-1-candidates",
+          "sha256": "b82f86eb3bf14ea3b64981a3f3259cd32b5dc2f5d2e62efc382a7a4bbccf66b5",
+          "directions": 11
+        }
+      ],
+      "linked_ids": [
+        "2038",
+        "2085",
+        "2091",
+        "2098",
+        "2136",
+        "2164",
+        "2181",
+        "2262",
+        "2265",
+        "2366",
+        "2454"
+      ],
+      "directions": 19,
+      "target_cities_new": 11
+    },
+    {
+      "source_id": "ostlandet",
+      "world": "eu",
+      "region": "ostlandet",
+      "status": "prepared",
+      "country": "NO",
+      "target_ids": [
+        "4239",
+        "4242",
+        "4243",
+        "4245",
+        "4246",
+        "4247",
+        "4249",
+        "4251",
+        "4252",
+        "4254",
+        "4257",
+        "4260",
+        "4261",
+        "4263",
+        "4264",
+        "4267"
+      ],
+      "source_sha256": "c5a69d0eb6d98aeff49d7d05b7ecd3ae6540a1802d359ea89a9cf54c07dc6907",
+      "graph_sha256": "a3061c5950004f768f9333c8ffac4aef2955afd246f32b3b9ddb2469af2a3871",
+      "bounds": [
+        8.958969999999999,
+        58.40328,
+        12.03754,
+        61.765139999999995
+      ],
+      "packs": [
+        {
+          "pack": "ostlandet-candidates-actual-corridors.json",
+          "stem": "ostlandet-candidates",
+          "sha256": "0899a5e1f378e8a7225b65ee6a54fe7f7ab57bd76d9f2b8ec2ef840e6ffceffd",
+          "directions": 21
+        },
+        {
+          "pack": "geo47-rebuild-ostlandet-1-candidates-actual-corridors.json",
+          "stem": "geo47-rebuild-ostlandet-1-candidates",
+          "sha256": "20e63e06c7ccc07600b75d2e21884cbb98140b369d6caa33ebc59e1e4185865a",
+          "directions": 4
+        }
+      ],
+      "linked_ids": [
+        "4239",
+        "4242",
+        "4243",
+        "4245",
+        "4246",
+        "4249",
+        "4251",
+        "4252",
+        "4254",
+        "4257",
+        "4260",
+        "4261",
+        "4263",
+        "4264",
+        "4267"
+      ],
+      "directions": 25,
+      "target_cities_new": 15
+    }
+  ],
+  "selected_rest_fuel_records": 6050,
+  "offline_tests_passed": 69,
+  "remaining_city_gaps": 1601,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "24cb0d21b76afb9749a1cf21aaf7cc8c780f9f0a47ec8e7d1fd749707a759dfc",
+  "profile_candidates_changed": false,
+  "activation": 0
+}

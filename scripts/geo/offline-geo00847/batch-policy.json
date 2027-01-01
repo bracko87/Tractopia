@@ -1,0 +1,12 @@
+{
+  "status": "adopted-for-this-batch",
+  "user_direction": "Use the same real-source verification as prior cities; process larger groups, no estimated routes.",
+  "source_priority": "Fresh regional extracts first; avoid repeated low-yield connector scans until broad coverage is completed.",
+  "batch_target_cities": 170,
+  "regional_extracts": 12,
+  "download_workers": 4,
+  "graph_workers": 2,
+  "road_verification_unchanged": true,
+  "runtime_database_writes": false,
+  "deployment": false
+}

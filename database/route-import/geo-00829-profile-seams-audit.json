@@ -1,0 +1,736 @@
+{
+  "baseline_pack_count": 359,
+  "profiles": [
+    {
+      "profile_t": "8",
+      "regional_seam": {
+        "shared_junctions": 165,
+        "reason": "merged-profile-only",
+        "attempted_pairs": 2,
+        "possible_pairs": 228,
+        "directions": 4,
+        "accepted_pairs": 2,
+        "left_anchor_count": 12,
+        "right_anchor_count": 19
+      },
+      "neighbor_reviews": [
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "gelderland-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "gelderland-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "noord-brabant-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "noord-brabant-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "nord-pas-de-calais-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "nord-pas-de-calais-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "wielkopolskie-candidates.json",
+          "shared_junctions": 41,
+          "directions": 0,
+          "reason": "no-exact-existing-anchor"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "wielkopolskie-candidates.json",
+          "shared_junctions": 7049,
+          "directions": 0,
+          "reason": "no-exact-existing-anchor"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "castilla-la-mancha-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "castilla-la-mancha-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "derbyshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "derbyshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "durham-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "durham-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "essex-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "essex-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "estonia-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "estonia-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "hampshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "hampshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "hertfordshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "hertfordshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "limburg-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "limburg-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "lithuania-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "lithuania-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "lodzkie-candidates.json",
+          "shared_junctions": 6674,
+          "directions": 0,
+          "reason": "no-exact-existing-anchor"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "lodzkie-candidates.json",
+          "shared_junctions": 41,
+          "directions": 0,
+          "reason": "no-exact-existing-anchor"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "moravskoslezky-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "moravskoslezky-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "overijssel-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "overijssel-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "sachsen-anhalt-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "sachsen-anhalt-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "surrey-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "surrey-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "thueringen-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "thueringen-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "utrecht-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "utrecht-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "west-sussex-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "west-sussex-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "west-yorkshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "west-yorkshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        }
+      ],
+      "baseline_attachment": {
+        "attempted_pairs": 0,
+        "possible_pairs": 0,
+        "directions": 0,
+        "accepted_pairs": 0,
+        "left_anchor_count": 31,
+        "right_anchor_count": 0
+      },
+      "before_city_topology": {
+        "regional_cities": 31,
+        "cities_with_any_candidate": 31,
+        "cities_with_both_directions": 28,
+        "weak_components": 2,
+        "largest_component": 19,
+        "roundtrip_at_largest_anchor": 16
+      },
+      "after_city_topology": {
+        "regional_cities": 31,
+        "cities_with_any_candidate": 31,
+        "cities_with_both_directions": 28,
+        "weak_components": 1,
+        "largest_component": 31,
+        "roundtrip_at_largest_anchor": 28
+      },
+      "cross_anchor_pairs_in_same_weak_road_component": 228,
+      "routes": [
+        {
+          "from": "Sieradz",
+          "to": "Kalisz",
+          "distance_m": 49661,
+          "minimum_axle_limit_t": "8"
+        },
+        {
+          "from": "Kalisz",
+          "to": "Sieradz",
+          "distance_m": 49990,
+          "minimum_axle_limit_t": "8"
+        },
+        {
+          "from": "Sieradz",
+          "to": "Turek",
+          "distance_m": 54967,
+          "minimum_axle_limit_t": "8"
+        },
+        {
+          "from": "Turek",
+          "to": "Sieradz",
+          "distance_m": 54682,
+          "minimum_axle_limit_t": "8"
+        }
+      ]
+    },
+    {
+      "profile_t": "11.5",
+      "regional_seam": {
+        "shared_junctions": 102,
+        "reason": "merged-profile-only",
+        "attempted_pairs": 1,
+        "possible_pairs": 16,
+        "directions": 0,
+        "accepted_pairs": 0,
+        "left_anchor_count": 8,
+        "right_anchor_count": 2
+      },
+      "neighbor_reviews": [
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "gelderland-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "gelderland-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "noord-brabant-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "noord-brabant-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "nord-pas-de-calais-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "nord-pas-de-calais-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "wielkopolskie-candidates.json",
+          "shared_junctions": 41,
+          "directions": 0,
+          "reason": "no-exact-existing-anchor"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "wielkopolskie-candidates.json",
+          "shared_junctions": 7078,
+          "directions": 0,
+          "reason": "no-exact-existing-anchor"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "castilla-la-mancha-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "castilla-la-mancha-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "derbyshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "derbyshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "durham-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "durham-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "essex-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "essex-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "estonia-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "estonia-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "hampshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "hampshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "hertfordshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "hertfordshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "limburg-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "limburg-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "lithuania-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "lithuania-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "lodzkie-candidates.json",
+          "shared_junctions": 6689,
+          "directions": 0,
+          "reason": "no-exact-existing-anchor"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "lodzkie-candidates.json",
+          "shared_junctions": 41,
+          "directions": 0,
+          "reason": "no-exact-existing-anchor"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "moravskoslezky-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "moravskoslezky-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "overijssel-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "overijssel-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "sachsen-anhalt-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "sachsen-anhalt-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "surrey-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "surrey-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "thueringen-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "thueringen-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "utrecht-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "utrecht-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "west-sussex-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "west-sussex-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "lodzkie",
+          "generic_graph": "west-yorkshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        },
+        {
+          "pilot_region": "wielkopolskie",
+          "generic_graph": "west-yorkshire-candidates.json",
+          "shared_junctions": 0,
+          "directions": 0,
+          "reason": "no-shared-junction"
+        }
+      ],
+      "baseline_attachment": {
+        "attempted_pairs": 0,
+        "possible_pairs": 0,
+        "directions": 0,
+        "accepted_pairs": 0,
+        "left_anchor_count": 10,
+        "right_anchor_count": 0
+      },
+      "before_city_topology": {
+        "regional_cities": 10,
+        "cities_with_any_candidate": 10,
+        "cities_with_both_directions": 8,
+        "weak_components": 4,
+        "largest_component": 3,
+        "roundtrip_at_largest_anchor": 3
+      },
+      "after_city_topology": {
+        "regional_cities": 10,
+        "cities_with_any_candidate": 10,
+        "cities_with_both_directions": 8,
+        "weak_components": 4,
+        "largest_component": 3,
+        "roundtrip_at_largest_anchor": 3
+      },
+      "cross_anchor_pairs_in_same_weak_road_component": 0,
+      "routes": []
+    }
+  ],
+  "status": "private-profile-candidate-only",
+  "general_network_unchanged": true,
+  "previous_general_cities": 5251,
+  "previous_general_total": 9404,
+  "previous_general_directions": 8984,
+  "offline_tests_passed": 56,
+  "windows_database_test": "not-run",
+  "activated": 0
+}

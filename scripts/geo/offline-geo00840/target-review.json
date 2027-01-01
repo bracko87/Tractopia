@@ -1,0 +1,171 @@
+[
+  {
+    "region": "sweden",
+    "world": "eu",
+    "target_cities": 82,
+    "status": "held",
+    "reason": "Graph preparation held (exit -9)"
+  },
+  {
+    "region": "rhone-alpes",
+    "world": "eu",
+    "target_cities": 44,
+    "status": "prepared",
+    "standalone_candidate_cities": 26,
+    "standalone_corridors": 27,
+    "targeted_attempted": 18,
+    "targeted_recovered": 7,
+    "targeted_corridors": 7,
+    "access_review": {
+      "targets": 11,
+      "linked": 1,
+      "directions": 1,
+      "status": "reviewed",
+      "selected_ways": 5
+    },
+    "remaining_target_cities": 10,
+    "source_audit": {
+      "region": "rhone-alpes",
+      "pass": true,
+      "graph_prepared": true,
+      "bytes": 536866553,
+      "source_sha256": "209dce06a422725d88bad370ebcd29abba037307ac6090de8b4c0f19306d791a",
+      "verified_ranges": 16,
+      "graph_sha256": "c44b764d475915ef02162966fd5cbcb7fdf767020188a693edd96d1eed2becf5",
+      "receipt_sha256": "9b74f704e0f7667d3b15c6137db8751cd736d8bf6d40bd4f4753811e92589a05",
+      "checkpoint_sha256": "d558c89f4413cb2a1ed7c5f614d20b1a2f09f07e27e35302d1a2db6baa2f5717",
+      "checkpoint_files": {
+        "rhone-alpes-candidates.json": "c44b764d475915ef02162966fd5cbcb7fdf767020188a693edd96d1eed2becf5",
+        "rhone-alpes-receipt.json": "9b74f704e0f7667d3b15c6137db8751cd736d8bf6d40bd4f4753811e92589a05",
+        "rhone-alpes-candidates-actual-corridors.json": "f189eed3b4f1f886250cfbef26cc482ee4b4086f6e6fcb7e1b3c706adc19a7b8",
+        "geo40-recover-rhone-alpes-1-candidates-actual-corridors.json": "c77f8db434fd0dd31f43b8a17a63e480f8e3d93b5f232b25c21a8f45b390ca1f",
+        "rhone-alpes-access-selection.json": "6a9b2f35f1d53d05b66e734092bcfa2ac152cffbce60dc8724de839b25c6a314",
+        "geo40-access-rhone-alpes-candidates.json": "3570756037f62a6217b11d9f409b7045197d1261dd0eda2f7fc4eb19ff843b0f",
+        "geo40-access-rhone-alpes-candidates-actual-corridors.json": "02f124d6377926bd38771ebfed063c324ff1d7ddd7b270dac676305c7300f8ed"
+      }
+    }
+  },
+  {
+    "region": "brandenburg",
+    "world": "eu",
+    "target_cities": 24,
+    "status": "prepared",
+    "standalone_candidate_cities": 45,
+    "standalone_corridors": 49,
+    "targeted_attempted": 15,
+    "targeted_recovered": 5,
+    "targeted_corridors": 9,
+    "access_review": {
+      "targets": 10,
+      "linked": 0,
+      "directions": 0,
+      "status": "reviewed",
+      "selected_ways": 1
+    },
+    "remaining_target_cities": 10,
+    "source_audit": {
+      "region": "brandenburg",
+      "pass": true,
+      "graph_prepared": true,
+      "bytes": 299204062,
+      "source_sha256": "316ad705c7805f20f434862fe92ad37e29b23143ac74eea096f250717e1e8228",
+      "verified_ranges": 9,
+      "graph_sha256": "ea425c080ee8109e1cc7def52cdc4468fa90be0dcca113256a8079f52244dc07",
+      "receipt_sha256": "944c331003d707f0caf29278fb46c04b11f25271c87aad3a1fca7987af4a14f7",
+      "checkpoint_sha256": "333fbbc851a6416a1ed86a7d8896b092a6af9b9dc978825275471c1d4a2b9051",
+      "checkpoint_files": {
+        "brandenburg-candidates.json": "ea425c080ee8109e1cc7def52cdc4468fa90be0dcca113256a8079f52244dc07",
+        "brandenburg-receipt.json": "944c331003d707f0caf29278fb46c04b11f25271c87aad3a1fca7987af4a14f7",
+        "brandenburg-official-md5.txt": "f7ba7d43b5ea262ebd2ee28462f5dbb066f7c2fc4a73dcb888213020be44ddc8",
+        "brandenburg-candidates-actual-corridors.json": "b3a79064cdd292a7c69508d5e78aeba82c3d2d0964a0509b47999701533b8f4a",
+        "geo40-recover-brandenburg-1-candidates-actual-corridors.json": "6f6c5f0c5c4248a7ca6aed88a0b80b096327737581e56a8cf604dba5e23a9abc",
+        "brandenburg-access-selection.json": "7b0065a3261c9651bf48e8523f0963d09ae250b699edc1d2e1cb2dbb3f8d639a"
+      }
+    }
+  },
+  {
+    "region": "bosnia-herzegovina",
+    "world": "eu",
+    "target_cities": 16,
+    "status": "prepared",
+    "standalone_candidate_cities": 16,
+    "standalone_corridors": 29,
+    "targeted_attempted": 0,
+    "targeted_recovered": 0,
+    "targeted_corridors": 0,
+    "access_review": {
+      "targets": 0,
+      "linked": 0,
+      "directions": 0,
+      "status": "not-needed"
+    },
+    "remaining_target_cities": 0,
+    "source_audit": {
+      "region": "bosnia-herzegovina",
+      "pass": true,
+      "graph_prepared": true,
+      "bytes": 163850677,
+      "source_sha256": "3afb7062d22567d57d54c1d52406d9198a3f9724a83739ed9e6bb8c9cc85d550",
+      "verified_ranges": 5,
+      "graph_sha256": "1ec97353a0497dc1c05154b36736fe9082fe5e1f94f5819f502eaf49c509ca29",
+      "receipt_sha256": "17c30330845033c530072acbed3b8b00da43eae41147213506e1a41e4c743a96",
+      "checkpoint_sha256": "14b7f225cdd2fa5441c64d18745988ff5383a939b9864c1d4d959e163fc70381",
+      "checkpoint_files": {
+        "bosnia-herzegovina-candidates.json": "1ec97353a0497dc1c05154b36736fe9082fe5e1f94f5819f502eaf49c509ca29",
+        "bosnia-herzegovina-receipt.json": "17c30330845033c530072acbed3b8b00da43eae41147213506e1a41e4c743a96",
+        "bosnia-herzegovina-candidates-actual-corridors.json": "bebd3fd6e6b7c4a3d5570efa45fe02be84a28bc805caec6f695527aceb5e0aea"
+      }
+    }
+  },
+  {
+    "region": "castilla-y-leon",
+    "world": "eu",
+    "target_cities": 16,
+    "status": "prepared",
+    "standalone_candidate_cities": 12,
+    "standalone_corridors": 16,
+    "targeted_attempted": 4,
+    "targeted_recovered": 0,
+    "targeted_corridors": 0,
+    "access_review": {
+      "targets": 4,
+      "linked": 0,
+      "directions": 0,
+      "status": "reviewed",
+      "selected_ways": 1
+    },
+    "remaining_target_cities": 4,
+    "source_audit": {
+      "region": "castilla-y-leon",
+      "pass": true,
+      "graph_prepared": true,
+      "bytes": 180296848,
+      "source_sha256": "c17e7f647b092ab8c86d23f2bcc7b62c8551dd4d771d753d08edcc74e983724f",
+      "verified_ranges": 6,
+      "graph_sha256": "3fc15e1f45f7279b1bbb47ac778f0625f2004de69a4f15783338f56c78f5ff33",
+      "receipt_sha256": "554be251488355fbfd4e60fcba070e6d2142784361df6c8425471edee0be88b8",
+      "checkpoint_sha256": "26c2da2c44d19b2861d95c01897fbe4c493b970397cf08fae9b628009113c99e",
+      "checkpoint_files": {
+        "castilla-y-leon-candidates.json": "3fc15e1f45f7279b1bbb47ac778f0625f2004de69a4f15783338f56c78f5ff33",
+        "castilla-y-leon-receipt.json": "554be251488355fbfd4e60fcba070e6d2142784361df6c8425471edee0be88b8",
+        "castilla-y-leon-official-md5.txt": "e23a195e120e0bef4f11420727d40f50f5053e3cfc8cd13e4260f1047130d9d7",
+        "castilla-y-leon-candidates-actual-corridors.json": "291cf624ba13042bfa80b17382a4a0265d82ef5322eb24410ce4d95ac61734cf",
+        "castilla-y-leon-access-selection.json": "4170d7823d71f4821bbf7dbe5262334a0660e157f58d300d609fd7051b742641"
+      }
+    }
+  },
+  {
+    "region": "northwest-territories",
+    "world": "na",
+    "target_cities": 1,
+    "status": "held",
+    "reason": "Incomplete/mismatched exact range 134217728-167772159"
+  },
+  {
+    "region": "austria",
+    "world": "eu",
+    "target_cities": 46,
+    "status": "held",
+    "reason": "free disk guard"
+  }
+]

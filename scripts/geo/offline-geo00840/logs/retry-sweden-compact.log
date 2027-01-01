@@ -1,0 +1,3 @@
+sweden START
+sweden Verified cached source
+sweden RESULT {'region': 'sweden', 'world': 'eu', 'target_cities': 82, 'status': 'held', 'reason': 'Graph preparation held (exit -9)'}

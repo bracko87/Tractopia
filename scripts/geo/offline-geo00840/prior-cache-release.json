@@ -1,0 +1,65 @@
+[
+  {
+    "region": "tuebingen-regbez",
+    "raw_bytes": 130441027,
+    "raw_sha256": "286473aa0eda1755871cd5eedb5211e74e938dad7ac009e31fb207f72c9aded3",
+    "graph_sha256": "2fac11ec4631663f7c56133899501a73d7141ce2565728a1a097f5832f578167",
+    "receipt_sha256": "64a0a5f63a5b15fd56633746ccae30c17c4b15091d314d8255196d2f1f677bd7",
+    "source_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/tuebingen-regbez/tuebingen-regbez-latest.osm.pbf",
+    "reason": "exact saved GEO-008.39 graph and receipt; reproducible raw download"
+  },
+  {
+    "region": "kootenay-admreg",
+    "raw_bytes": 63837360,
+    "raw_sha256": "51e6fbd307a0fe463b5c79c585ce8dd1a802bff4c003e315b43b1b8d3a7a644a",
+    "graph_sha256": "18015c0b7f19a85f2b1e73460b95bdcc864c1daf95623a66b4c21264cb84a6b4",
+    "receipt_sha256": "a4e9ea384d421fa99ab283d583f82180edf10aa15c36a4dd4548c608ef13faae",
+    "source_url": "https://download.geofabrik.de/north-america/canada/british-columbia/kootenay-admreg/kootenay-admreg-latest.osm.pbf",
+    "reason": "exact saved GEO-008.39 graph and receipt; reproducible raw download"
+  },
+  {
+    "region": "schleswig-holstein",
+    "raw_bytes": 160402877,
+    "raw_sha256": "96f432705b9d7db5f1ba69639e51618ff33d4b68ce502d40a4ab1051c52de7c5",
+    "graph_sha256": "b7651e432720bfa0b3c855e0e3b7bacef4c438292dbedd1fd4971398e9cd99ff",
+    "receipt_sha256": "39bd1bff0e1a5a908aea0c6dec611e63106f640ee1aa85955fa7e1fe47b92a92",
+    "source_url": "https://download.geofabrik.de/europe/germany/schleswig-holstein/schleswig-holstein-latest.osm.pbf",
+    "reason": "exact saved GEO-008.39 graph and receipt; reproducible raw download"
+  },
+  {
+    "region": "interior-admreg",
+    "raw_bytes": 162781241,
+    "raw_sha256": "6e2a569130ce0e76b9562e364b30105df566a9e5765a92a0fc0a1d8cb0be7f15",
+    "graph_sha256": "d8b593e3037b9db9b7a54c461d07f99c3aa2b92d7bf5f4b4ed64db05e49b3e38",
+    "receipt_sha256": "5aa6c0b5d343242ca03c8ab7aad5d6adfa5b5926aea6a0f0074714e643cc82d9",
+    "source_url": "https://download.geofabrik.de/north-america/canada/british-columbia/interior-admreg/interior-admreg-latest.osm.pbf",
+    "reason": "exact saved GEO-008.39 graph and receipt; reproducible raw download"
+  },
+  {
+    "region": "zachodniopomorskie",
+    "raw_bytes": 98694199,
+    "raw_sha256": "286be93e89a505922725da23c67f9f1e68ccccd6a261c6779b338be550d24602",
+    "graph_sha256": "5882c3413be2dd37e470b3121b1b559527d9c4e84f792717b3be1d0a7c29d0d0",
+    "receipt_sha256": "158a85675c37971a5c80d346f3166ac8b8bd5c89e9fb62ed6816eb9b1befcff1",
+    "source_url": "https://download.geofabrik.de/europe/poland/zachodniopomorskie/zachodniopomorskie-latest.osm.pbf",
+    "reason": "exact saved GEO-008.39 graph and receipt; reproducible raw download"
+  },
+  {
+    "region": "croatia",
+    "raw_bytes": 203393211,
+    "raw_sha256": "c2edbb3fcb3e75805ab418ac92390249078ddfab5136c10ae356f52c4e80b14a",
+    "graph_sha256": "90ae7d1cace8bea3e50b109c6f5b608365a0ba1c9a9a99b90cde309084a960f8",
+    "receipt_sha256": "102b2fb0edcdf62d0d74b3637bcd651da3b32e9627ebf9807fe3f52d587ced34",
+    "source_url": "https://download.geofabrik.de/europe/croatia/croatia-latest.osm.pbf",
+    "reason": "exact saved GEO-008.39 graph and receipt; reproducible raw download"
+  },
+  {
+    "region": "northwestern-fed-district",
+    "raw_bytes": 666829903,
+    "raw_sha256": "fa184d3d161cc3141f252c226b8b723d17cc4cdbf773b4dea42829f1e44058f8",
+    "graph_sha256": "864cbbe5c410e942ea9eed23a2a9a6dd65b3b22338dd1f77c2e2a81937a4667d",
+    "receipt_sha256": "0b2b3d9edfafb7f47b5971205d86913943009aed56a5351017bb29c7c2c5b6ad",
+    "source_url": "https://download.geofabrik.de/russia/northwestern-fed-district/northwestern-fed-district-latest.osm.pbf",
+    "reason": "exact saved GEO-008.39 graph and receipt; reproducible raw download"
+  }
+]

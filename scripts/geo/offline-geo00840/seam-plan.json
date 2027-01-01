@@ -1,0 +1,34 @@
+[
+  {
+    "pair": [
+      "rhone-alpes",
+      "switzerland"
+    ],
+    "shared_junction_ids": 914,
+    "status": "seam-review-only"
+  },
+  {
+    "pair": [
+      "brandenburg",
+      "sachsen-anhalt"
+    ],
+    "shared_junction_ids": 719,
+    "status": "seam-review-only"
+  },
+  {
+    "pair": [
+      "bosnia-herzegovina",
+      "croatia"
+    ],
+    "shared_junction_ids": 606,
+    "status": "seam-review-only"
+  },
+  {
+    "pair": [
+      "asturias",
+      "castilla-y-leon"
+    ],
+    "shared_junction_ids": 119,
+    "status": "seam-review-only"
+  }
+]

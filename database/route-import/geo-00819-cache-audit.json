@@ -1,0 +1,181 @@
+{
+  "status": "verified-cache-reclamation",
+  "library_baseline": "libfile_e8d6600544508191beef07386625219c",
+  "baseline_pack_count": 165,
+  "baseline_sha256": "5b40a4de0834c21de2953e23244888d15de79388603dc5b617a98bab21f7123a",
+  "items": [
+    {
+      "path": "geo00817/sources/isole.osm.pbf",
+      "source": "isole",
+      "sha256": "87fed188a5ee1740d8724041fd65e8c9fa75ad196b0473229117e964c635f0e2",
+      "bytes": 217245415,
+      "pending": 13,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00817/graphs/isole-candidates.json",
+          "sha256": "c8f7feefee012464df67b3a9c366f1497d2d8cb7fcc9fa780189caf13ccfabf3"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; exact original raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00817/sources/south-fed-district.osm.pbf",
+      "source": "south-fed-district",
+      "sha256": "284feeea8a4b948b5c49a4aacac2918f296c9ecec6601709350beb20ec0667d5",
+      "bytes": 319189060,
+      "pending": 7,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00817/graphs/south-fed-district-candidates.json",
+          "sha256": "73bea0511fd9877dbd9090484647c6aa9834e84c46a5be1d4883fbb766846ee5"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; exact original raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00817/sources/belgium.osm.pbf",
+      "source": "belgium",
+      "sha256": "30f632211527af5496f96a8614921c1e31c63f7aea900e62dd08f5ebb02e6d9a",
+      "bytes": 702593426,
+      "pending": 17,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00817/graphs/belgium-west-candidates.json",
+          "sha256": "9af0d8a5cb7dfd01dc73a1e8f9b83be80c5fbd6977d83c8a8c08a8e911893471"
+        },
+        {
+          "path": "geo00817/graphs/belgium-east-candidates.json",
+          "sha256": "d78d98900ccbc54009278554e1bdb16ccd6bdbde393b896e530b70294ddca542"
+        }
+      ],
+      "retained_pack_count": 2,
+      "snapshot_retention": "parsed graph and candidate evidence only; exact original raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00817/sources/us-alabama.osm.pbf",
+      "source": "us/alabama",
+      "sha256": "8789f9b4d74647c6e3079bfc86958359b49f1ee3112df359978718c4e4b74071",
+      "bytes": 153900873,
+      "pending": 1,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00817/graphs/us-alabama-candidates.json",
+          "sha256": "1e2d7a1388d02e5ab65d54ef7e8521a657b5682d86f73b326113bcca30159bf1"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; exact original raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00817/sources/us-tennessee.osm.pbf",
+      "source": "us/tennessee",
+      "sha256": "fd681c3bbf3c444f09c8387016ae9852c536b416371abbac6608ac42907e3b04",
+      "bytes": 192888002,
+      "pending": 2,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00817/graphs/us-tennessee-candidates.json",
+          "sha256": "b699ad3d6f178a6256fd0942e85f4d8ebb3794c3604a4bb05c9fab676a6be5af"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; exact original raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00817/sources/okanagan-admreg.osm.pbf",
+      "source": "okanagan-admreg",
+      "sha256": "e486de76bf57b5d5ca25d91ae00e81620c6c9f9ddff3db8d60268e66196d0f01",
+      "bytes": 45000492,
+      "pending": 2,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00817/graphs/okanagan-admreg-candidates.json",
+          "sha256": "6313f5f9964e70830a63f05d873fe29f5b31179844299ac3b7f048fe1ce1eeab"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; exact original raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00818/sources/bulgaria.osm.pbf",
+      "source": "bulgaria",
+      "sha256": "4209fafda158258722844dcc20723589ea0f910919f3efc162d6ff35150b3290",
+      "bytes": 181357241,
+      "pending": 26,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00818/graphs/bulgaria-candidates.json",
+          "sha256": "69c4c538d35e6bb1fd1aa29d8b9cdb6b40fdce9165a8a3e244c9d3c0ea94e683"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; exact original raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00818/sources/us-arkansas.osm.pbf",
+      "source": "us/arkansas",
+      "sha256": "bb31f35635815386fa9d74dae322e5f4847ef36dfff4632564dd36cdfab3777a",
+      "bytes": 101570873,
+      "pending": 1,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00818/graphs/us-arkansas-candidates.json",
+          "sha256": "20f9af2bc7b83b80be3a4cf887a96794a3288e3ec5b04d919371298206cd5102"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; exact original raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00818/sources/muenster-regbez.osm.pbf",
+      "source": "muenster-regbez",
+      "sha256": "34a794ff8efa2b206940ab5c04da3bd587b3112d6b0c311ed9ca5acd0a30cec9",
+      "bytes": 141441820,
+      "pending": 18,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00818/graphs/muenster-regbez-candidates.json",
+          "sha256": "cf4bee90eeaec112689ce6484bf1cde1c85f89711904695bbeb21c40806190a5"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; exact original raw snapshot may not be recoverable"
+    }
+  ],
+  "held": [
+    {
+      "source": "norcal",
+      "pending": 49,
+      "unexamined": 0,
+      "reason": "retain for follow-up or ambiguous/incomplete evidence"
+    },
+    {
+      "source": "us-texas",
+      "pending": 24,
+      "unexamined": 0,
+      "reason": "retain for follow-up or ambiguous/incomplete evidence"
+    },
+    {
+      "source": "centro",
+      "pending": 20,
+      "unexamined": 1,
+      "reason": "retain for follow-up or ambiguous/incomplete evidence"
+    }
+  ],
+  "reclaimed_bytes": 2055187202,
+  "available_bytes_before": 1081155584,
+  "texas_retained": true,
+  "available_bytes_after": 3136385024,
+  "available_workspace_bytes_at_packaging": 1495302144
+}

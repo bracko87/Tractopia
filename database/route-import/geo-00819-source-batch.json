@@ -1,0 +1,607 @@
+{
+  "status": "offline-europe-priority-batch",
+  "prior_pack_count": 165,
+  "new_download_budget_bytes": 1677721600,
+  "planned_new_download_bytes": 1388060522,
+  "max_source_bytes": 230686720,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "stuttgart-regbez",
+      "country": "DE",
+      "region": "Stuttgart Regbez",
+      "url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/stuttgart-regbez/stuttgart-regbez-latest.osm.pbf",
+      "source_bytes": 213675442,
+      "target_cities": 43,
+      "other_country_targets_held": 0,
+      "bounds": [
+        8.216479999999999,
+        47.94523,
+        10.89312,
+        50.409
+      ],
+      "file_stem": "stuttgart-regbez",
+      "tiles": [
+        {
+          "name": "stuttgart-regbez",
+          "bounds": [
+            8.216479999999999,
+            47.94523,
+            10.89312,
+            50.409
+          ]
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "detmold-regbez",
+      "country": "DE",
+      "region": "Detmold Regbez",
+      "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/detmold-regbez/detmold-regbez-latest.osm.pbf",
+      "source_bytes": 137842978,
+      "target_cities": 29,
+      "other_country_targets_held": 0,
+      "bounds": [
+        7.50272,
+        50.84011,
+        10.031550000000001,
+        53.03141
+      ],
+      "file_stem": "detmold-regbez",
+      "tiles": [
+        {
+          "name": "detmold-regbez",
+          "bounds": [
+            7.50272,
+            50.84011,
+            10.031550000000001,
+            53.03141
+          ]
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "wales",
+      "country": "GB",
+      "region": "Wales",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/wales/wales-latest.osm.pbf",
+      "source_bytes": 151709373,
+      "target_cities": 31,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -4.81191,
+        50.749790000000004,
+        -2.34132,
+        53.96929
+      ],
+      "file_stem": "wales",
+      "tiles": [
+        {
+          "name": "wales",
+          "bounds": [
+            -4.81191,
+            50.749790000000004,
+            -2.34132,
+            53.96929
+          ]
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "slaskie",
+      "country": "PL",
+      "region": "Slaskie",
+      "url": "https://download.geofabrik.de/europe/poland/slaskie/slaskie-latest.osm.pbf",
+      "source_bytes": 188215315,
+      "target_cities": 36,
+      "other_country_targets_held": 0,
+      "bounds": [
+        17.569280000000003,
+        49.03529,
+        20.066789999999997,
+        51.44646
+      ],
+      "file_stem": "slaskie",
+      "tiles": [
+        {
+          "name": "slaskie",
+          "bounds": [
+            17.569280000000003,
+            49.03529,
+            20.066789999999997,
+            51.44646
+          ]
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "zuid-holland",
+      "country": "NL",
+      "region": "Zuid Holland",
+      "url": "https://download.geofabrik.de/europe/netherlands/zuid-holland/zuid-holland-latest.osm.pbf",
+      "source_bytes": 213930208,
+      "target_cities": 39,
+      "other_country_targets_held": 0,
+      "bounds": [
+        3.48333,
+        51.160000000000004,
+        5.6224300000000005,
+        52.91
+      ],
+      "file_stem": "zuid-holland",
+      "tiles": [
+        {
+          "name": "zuid-holland",
+          "bounds": [
+            3.48333,
+            51.160000000000004,
+            5.6224300000000005,
+            52.91
+          ]
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "dolnoslaskie",
+      "country": "PL",
+      "region": "Dolnoslaskie",
+      "url": "https://download.geofabrik.de/europe/poland/dolnoslaskie/dolnoslaskie-latest.osm.pbf",
+      "source_bytes": 184070114,
+      "target_cities": 34,
+      "other_country_targets_held": 0,
+      "bounds": [
+        14.63768,
+        49.78488,
+        18.039859999999997,
+        52.31361
+      ],
+      "file_stem": "dolnoslaskie",
+      "tiles": [
+        {
+          "name": "dolnoslaskie",
+          "bounds": [
+            14.63768,
+            49.78488,
+            18.039859999999997,
+            52.31361
+          ]
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/missouri",
+      "country": "US",
+      "region": "Missouri",
+      "url": "https://download.geofabrik.de/north-america/us/missouri/missouri-latest.osm.pbf",
+      "source_bytes": 202998354,
+      "target_cities": 35,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -95.20468000000001,
+        36.393390000000004,
+        -89.65455999999999,
+        39.89611
+      ],
+      "file_stem": "us-missouri",
+      "tiles": [
+        {
+          "name": "us-missouri",
+          "bounds": [
+            -95.20468000000001,
+            36.393390000000004,
+            -89.65455999999999,
+            39.89611
+          ]
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/mississippi",
+      "country": "US",
+      "region": "Mississippi",
+      "url": "https://download.geofabrik.de/north-america/us/mississippi/mississippi-latest.osm.pbf",
+      "source_bytes": 95618738,
+      "target_cities": 19,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -91.70978000000001,
+        29.715760000000003,
+        -87.77726,
+        35.60537
+      ],
+      "file_stem": "us-mississippi",
+      "tiles": [
+        {
+          "name": "us-mississippi",
+          "bounds": [
+            -91.70978000000001,
+            29.715760000000003,
+            -87.77726,
+            35.60537
+          ]
+        }
+      ]
+    }
+  ],
+  "remaining_sources_held": [],
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "stuttgart-regbez",
+      "parts": [
+        {
+          "name": "stuttgart-regbez",
+          "bounds": [
+            8.216479999999999,
+            47.94523,
+            10.89312,
+            50.409
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/stuttgart-regbez/stuttgart-regbez-latest.osm.pbf",
+            "sha256": "816b95108c6683c587c2b7f61c4377e0186c4e90833fd522fd2b3a4ae1840228",
+            "bytes": 213675442,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:36:52.159751+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/stuttgart-regbez/stuttgart-regbez-latest.osm.pbf",
+        "planned_bytes": 213675442,
+        "received_bytes": 213675442,
+        "get_content_length": 213675442,
+        "etag": "\"cbc6db2-663e3731e919e\"",
+        "last_modified": "Thu, 31 Dec 2026 00:53:20 GMT",
+        "snapshot": "2026-12-30T21:21:26Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/stuttgart-regbez/updates",
+        "sha256": "816b95108c6683c587c2b7f61c4377e0186c4e90833fd522fd2b3a4ae1840228",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "detmold-regbez",
+      "parts": [
+        {
+          "name": "detmold-regbez",
+          "bounds": [
+            7.50272,
+            50.84011,
+            10.031550000000001,
+            53.03141
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/detmold-regbez/detmold-regbez-latest.osm.pbf",
+            "sha256": "3ef2b730adf4cc66c7bc701a41b0f4632edb42d6e5ce2da50b4161ccf9fe75b7",
+            "bytes": 137842978,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:36:01.588841+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/detmold-regbez/detmold-regbez-latest.osm.pbf",
+        "planned_bytes": 137842978,
+        "received_bytes": 137842978,
+        "get_content_length": 137842978,
+        "etag": "\"8375122-663e374259e0d\"",
+        "last_modified": "Thu, 31 Dec 2026 00:53:37 GMT",
+        "snapshot": "2026-12-30T21:21:26Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/detmold-regbez/updates",
+        "sha256": "3ef2b730adf4cc66c7bc701a41b0f4632edb42d6e5ce2da50b4161ccf9fe75b7",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "wales",
+      "parts": [
+        {
+          "name": "wales",
+          "bounds": [
+            -4.81191,
+            50.749790000000004,
+            -2.34132,
+            53.96929
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/wales/wales-latest.osm.pbf",
+            "sha256": "9873e8bf95c0488368c3702324d6814a0d51bb9b391fa018410172ccca6c1677",
+            "bytes": 151709373,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:35:57.091666+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/wales/wales-latest.osm.pbf",
+        "planned_bytes": 151709373,
+        "received_bytes": 151709373,
+        "get_content_length": 151709373,
+        "etag": "\"90ae6bd-663e3185bb2e6\"",
+        "last_modified": "Thu, 31 Dec 2026 00:27:57 GMT",
+        "snapshot": "2026-12-30T21:21:26Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/wales/updates",
+        "sha256": "9873e8bf95c0488368c3702324d6814a0d51bb9b391fa018410172ccca6c1677",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "slaskie",
+      "parts": [
+        {
+          "name": "slaskie",
+          "bounds": [
+            17.569280000000003,
+            49.03529,
+            20.066789999999997,
+            51.44646
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/poland/slaskie/slaskie-latest.osm.pbf",
+            "sha256": "fa58345ef4767a382efd3213cdfd958c73cbb6b83eef9880915e1037cf88adc0",
+            "bytes": 188215315,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:36:07.837452+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/poland/slaskie/slaskie-latest.osm.pbf",
+        "planned_bytes": 188215315,
+        "received_bytes": 188215315,
+        "get_content_length": 188215315,
+        "etag": "\"b37f013-663e32521ea59\"",
+        "last_modified": "Thu, 31 Dec 2026 00:31:31 GMT",
+        "snapshot": "2026-12-30T21:21:26Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/poland/slaskie/updates",
+        "sha256": "fa58345ef4767a382efd3213cdfd958c73cbb6b83eef9880915e1037cf88adc0",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "zuid-holland",
+      "parts": [
+        {
+          "name": "zuid-holland",
+          "bounds": [
+            3.48333,
+            51.160000000000004,
+            5.6224300000000005,
+            52.91
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/netherlands/zuid-holland/zuid-holland-latest.osm.pbf",
+            "sha256": "3cd2feada2c6db1a0c15ad3ba9978b5e9d51f49dcebcffb4a50c9f1fce1358e6",
+            "bytes": 213952090,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:41:18.822621+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/netherlands/zuid-holland/zuid-holland-latest.osm.pbf",
+        "planned_bytes": 213930208,
+        "received_bytes": 213952090,
+        "get_content_length": 213952090,
+        "etag": "\"cc0a65a-663f6df6fea15\"",
+        "last_modified": "Fri, 01 Jan 2027 00:03:42 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/netherlands/zuid-holland/updates",
+        "sha256": "3cd2feada2c6db1a0c15ad3ba9978b5e9d51f49dcebcffb4a50c9f1fce1358e6",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "dolnoslaskie",
+      "parts": [
+        {
+          "name": "dolnoslaskie",
+          "bounds": [
+            14.63768,
+            49.78488,
+            18.039859999999997,
+            52.31361
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/poland/dolnoslaskie/dolnoslaskie-latest.osm.pbf",
+            "sha256": "3b7ae1460b0653a032a917ca9a1b26813100e3cd9bc247b613e978efa08d1c9a",
+            "bytes": 184070114,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:37:24.528391+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/poland/dolnoslaskie/dolnoslaskie-latest.osm.pbf",
+        "planned_bytes": 184070114,
+        "received_bytes": 184070114,
+        "get_content_length": 184070114,
+        "etag": "\"af8afe2-663e3270b603e\"",
+        "last_modified": "Thu, 31 Dec 2026 00:32:04 GMT",
+        "snapshot": "2026-12-30T21:21:26Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/poland/dolnoslaskie/updates",
+        "sha256": "3b7ae1460b0653a032a917ca9a1b26813100e3cd9bc247b613e978efa08d1c9a",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/missouri",
+      "parts": [
+        {
+          "name": "us-missouri",
+          "bounds": [
+            -95.20468000000001,
+            36.393390000000004,
+            -89.65455999999999,
+            39.89611
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/missouri/missouri-latest.osm.pbf",
+            "sha256": "9936f99d6ff4d5d0f33b25bc7b61f8f324f8821b3a2a7b8c627cbc44e4c5d782",
+            "bytes": 203053293,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:40:35.472009+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/north-america/us/missouri/missouri-latest.osm.pbf",
+        "planned_bytes": 202998354,
+        "received_bytes": 203053293,
+        "get_content_length": 203053293,
+        "etag": "\"c1a58ed-663f708365f26\"",
+        "last_modified": "Fri, 01 Jan 2027 00:15:06 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/north-america/us/missouri/updates",
+        "sha256": "9936f99d6ff4d5d0f33b25bc7b61f8f324f8821b3a2a7b8c627cbc44e4c5d782",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/mississippi",
+      "parts": [
+        {
+          "name": "us-mississippi",
+          "bounds": [
+            -91.70978000000001,
+            29.715760000000003,
+            -87.77726,
+            35.60537
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/mississippi/mississippi-latest.osm.pbf",
+            "sha256": "3076aea5b64c8d3d2e8e7f2d34d3cc20e44f1c227cbec368506ba45012870247",
+            "bytes": 95622190,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:38:41.872613+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/north-america/us/mississippi/mississippi-latest.osm.pbf",
+        "planned_bytes": 95618738,
+        "received_bytes": 95622190,
+        "get_content_length": 95622190,
+        "etag": "\"5b3142e-663f6fa331f51\"",
+        "last_modified": "Fri, 01 Jan 2027 00:11:11 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/north-america/us/mississippi/updates",
+        "sha256": "3076aea5b64c8d3d2e8e7f2d34d3cc20e44f1c227cbec368506ba45012870247",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "us-kansas",
+        "us-missouri"
+      ],
+      "shared_junction_ids": 302,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "arnsberg-regbez",
+        "detmold-regbez"
+      ],
+      "shared_junction_ids": 160,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-arkansas",
+        "us-missouri"
+      ],
+      "shared_junction_ids": 143,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-alabama",
+        "us-mississippi"
+      ],
+      "shared_junction_ids": 127,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-mississippi",
+        "us-tennessee"
+      ],
+      "shared_junction_ids": 119,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "detmold-regbez",
+        "muenster-regbez"
+      ],
+      "shared_junction_ids": 14,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_new_source_bytes": 1388140795
+}

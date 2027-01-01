@@ -1,0 +1,1108 @@
+{
+  "policy": "serial exact archived graph reviews, largest groups first, both worlds; max 100 city targets per graph",
+  "selected_groups": 84,
+  "selected_target_records": 726,
+  "groups": [
+    {
+      "world": "eu",
+      "source_id": "sweden",
+      "target_cities": 54,
+      "graphs": [
+        "sweden-south-candidates.json",
+        "sweden-north-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "niedersachsen",
+      "target_cities": 43,
+      "graphs": [
+        "niedersachsen-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "belarus",
+      "target_cities": 40,
+      "graphs": [
+        "belarus-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "mazowieckie",
+      "target_cities": 36,
+      "graphs": [
+        "mazowieckie-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "sachsen",
+      "target_cities": 34,
+      "graphs": [
+        "sachsen-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "slovakia",
+      "target_cities": 30,
+      "graphs": [
+        "slovakia-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "quebec",
+      "target_cities": 29,
+      "graphs": [
+        "quebec-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "thueringen",
+      "target_cities": 21,
+      "graphs": [
+        "thueringen-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "finland",
+      "target_cities": 20,
+      "graphs": [
+        "finland-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "nord-est",
+      "target_cities": 20,
+      "graphs": [
+        "nord-est-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "wielkopolskie",
+      "target_cities": 20,
+      "graphs": [
+        "wielkopolskie-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "denmark",
+      "target_cities": 19,
+      "graphs": [
+        "denmark-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "switzerland",
+      "target_cities": 19,
+      "graphs": [
+        "switzerland-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "freiburg-regbez",
+      "target_cities": 18,
+      "graphs": [
+        "freiburg-regbez-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "hessen",
+      "target_cities": 18,
+      "graphs": [
+        "hessen-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "ireland-and-northern-ireland",
+      "target_cities": 16,
+      "graphs": [
+        "ireland-and-northern-ireland-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "lodzkie",
+      "target_cities": 16,
+      "graphs": [
+        "lodzkie-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "ukraine",
+      "target_cities": 15,
+      "graphs": [
+        "ukraine-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "northwestern-fed-district",
+      "target_cities": 13,
+      "graphs": [
+        "northwestern-fed-district-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "austria",
+      "target_cities": 12,
+      "graphs": [
+        "austria-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "brandenburg",
+      "target_cities": 10,
+      "graphs": [
+        "brandenburg-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "zachodniopomorskie",
+      "target_cities": 10,
+      "graphs": [
+        "zachodniopomorskie-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "ontario",
+      "target_cities": 10,
+      "graphs": [
+        "ontario-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "central-fed-district",
+      "target_cities": 9,
+      "graphs": [
+        "central-fed-district-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "rhone-alpes",
+      "target_cities": 9,
+      "graphs": [
+        "rhone-alpes-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "volga-fed-district",
+      "target_cities": 9,
+      "graphs": [
+        "volga-fed-district-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "warminsko-mazurskie",
+      "target_cities": 9,
+      "graphs": [
+        "warminsko-mazurskie-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "kujawsko-pomorskie",
+      "target_cities": 8,
+      "graphs": [
+        "kujawsko-pomorskie-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/virginia",
+      "target_cities": 8,
+      "graphs": [
+        "us-virginia-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "opolskie",
+      "target_cities": 7,
+      "graphs": [
+        "opolskie-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "provence-alpes-cote-d-azur",
+      "target_cities": 7,
+      "graphs": [
+        "provence-alpes-cote-d-azur-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "sachsen-anhalt",
+      "target_cities": 7,
+      "graphs": [
+        "sachsen-anhalt-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "cornwall",
+      "target_cities": 6,
+      "graphs": [
+        "cornwall-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "estonia",
+      "target_cities": 6,
+      "graphs": [
+        "estonia-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "tuebingen-regbez",
+      "target_cities": 5,
+      "graphs": [
+        "tuebingen-regbez-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/georgia",
+      "target_cities": 5,
+      "graphs": [
+        "us-georgia-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/oklahoma",
+      "target_cities": 5,
+      "graphs": [
+        "us-oklahoma-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "castilla-y-leon",
+      "target_cities": 4,
+      "graphs": [
+        "castilla-y-leon-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "hampshire",
+      "target_cities": 4,
+      "graphs": [
+        "hampshire-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "hertfordshire",
+      "target_cities": 4,
+      "graphs": [
+        "hertfordshire-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "islas-baleares",
+      "target_cities": 4,
+      "graphs": [
+        "islas-baleares-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "lubuskie",
+      "target_cities": 4,
+      "graphs": [
+        "lubuskie-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "noord-brabant",
+      "target_cities": 4,
+      "graphs": [
+        "noord-brabant-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "oxfordshire",
+      "target_cities": 4,
+      "graphs": [
+        "oxfordshire-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/arizona",
+      "target_cities": 4,
+      "graphs": [
+        "us-arizona-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "berkshire",
+      "target_cities": 3,
+      "graphs": [
+        "berkshire-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "devon",
+      "target_cities": 3,
+      "graphs": [
+        "devon-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "east-sussex",
+      "target_cities": 3,
+      "graphs": [
+        "east-sussex-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "schleswig-holstein",
+      "target_cities": 3,
+      "graphs": [
+        "schleswig-holstein-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "warwickshire",
+      "target_cities": 3,
+      "graphs": [
+        "warwickshire-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "manitoba",
+      "target_cities": 3,
+      "graphs": [
+        "manitoba-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "buckinghamshire",
+      "target_cities": 2,
+      "graphs": [
+        "buckinghamshire-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "cambridgeshire",
+      "target_cities": 2,
+      "graphs": [
+        "cambridgeshire-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "castilla-la-mancha",
+      "target_cities": 2,
+      "graphs": [
+        "castilla-la-mancha-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "croatia",
+      "target_cities": 2,
+      "graphs": [
+        "croatia-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "derbyshire",
+      "target_cities": 2,
+      "graphs": [
+        "derbyshire-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "extremadura",
+      "target_cities": 2,
+      "graphs": [
+        "extremadura-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "gloucestershire",
+      "target_cities": 2,
+      "graphs": [
+        "gloucestershire-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "leicestershire",
+      "target_cities": 2,
+      "graphs": [
+        "leicestershire-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "limburg",
+      "target_cities": 2,
+      "graphs": [
+        "limburg-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "lithuania",
+      "target_cities": 2,
+      "graphs": [
+        "lithuania-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "moravskoslezky",
+      "target_cities": 2,
+      "graphs": [
+        "moravskoslezky-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "northamptonshire",
+      "target_cities": 2,
+      "graphs": [
+        "northamptonshire-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "scotland",
+      "target_cities": 2,
+      "graphs": [
+        "scotland-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "surrey",
+      "target_cities": 2,
+      "graphs": [
+        "surrey-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "utrecht",
+      "target_cities": 2,
+      "graphs": [
+        "utrecht-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "alberta",
+      "target_cities": 2,
+      "graphs": [
+        "alberta-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "island-admreg",
+      "target_cities": 2,
+      "graphs": [
+        "island-admreg-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/alaska",
+      "target_cities": 2,
+      "graphs": [
+        "us-alaska-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/kentucky",
+      "target_cities": 2,
+      "graphs": [
+        "us-kentucky-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/wyoming",
+      "target_cities": 2,
+      "graphs": [
+        "us-wyoming-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "aquitaine",
+      "target_cities": 1,
+      "graphs": [
+        "aquitaine-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "bedfordshire",
+      "target_cities": 1,
+      "graphs": [
+        "bedfordshire-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "flevoland",
+      "target_cities": 1,
+      "graphs": [
+        "flevoland-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "gelderland",
+      "target_cities": 1,
+      "graphs": [
+        "gelderland-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "navarra",
+      "target_cities": 1,
+      "graphs": [
+        "navarra-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "nottinghamshire",
+      "target_cities": 1,
+      "graphs": [
+        "nottinghamshire-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "somerset",
+      "target_cities": 1,
+      "graphs": [
+        "somerset-candidates.json"
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "suffolk",
+      "target_cities": 1,
+      "graphs": [
+        "suffolk-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "interior-admreg",
+      "target_cities": 1,
+      "graphs": [
+        "interior-admreg-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "kootenay-admreg",
+      "target_cities": 1,
+      "graphs": [
+        "kootenay-admreg-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/colorado",
+      "target_cities": 1,
+      "graphs": [
+        "us-colorado-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/idaho",
+      "target_cities": 1,
+      "graphs": [
+        "us-idaho-candidates.json"
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/wisconsin",
+      "target_cities": 1,
+      "graphs": [
+        "us-wisconsin-candidates.json"
+      ]
+    }
+  ],
+  "unavailable_prepared_groups": [
+    {
+      "world": "eu",
+      "source_id": "greece",
+      "target_cities": 46,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/new-jersey",
+      "target_cities": 33,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "andalucia",
+      "target_cities": 29,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "stuttgart-regbez",
+      "target_cities": 29,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "praha",
+      "target_cities": 23,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "arnsberg-regbez",
+      "target_cities": 22,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "cataluna",
+      "target_cities": 20,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "detmold-regbez",
+      "target_cities": 20,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "dolnoslaskie",
+      "target_cities": 20,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "slaskie",
+      "target_cities": 20,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "bulgaria",
+      "target_cities": 19,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "karlsruhe-regbez",
+      "target_cities": 19,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/new-york",
+      "target_cities": 19,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/florida",
+      "target_cities": 18,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "ile-de-france",
+      "target_cities": 17,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "koeln-regbez",
+      "target_cities": 16,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "norcal",
+      "target_cities": 16,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "socal",
+      "target_cities": 15,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "nord-ovest",
+      "target_cities": 14,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "pomorskie",
+      "target_cities": 14,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "sud",
+      "target_cities": 14,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "muenster-regbez",
+      "target_cities": 12,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "portugal",
+      "target_cities": 12,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "southcoast-admreg",
+      "target_cities": 12,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "centro",
+      "target_cities": 11,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "cyprus",
+      "target_cities": 11,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "duesseldorf-regbez",
+      "target_cities": 10,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "hungary",
+      "target_cities": 10,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "zuid-holland",
+      "target_cities": 10,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/texas",
+      "target_cities": 10,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/washington",
+      "target_cities": 10,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "berlin",
+      "target_cities": 9,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "pais-vasco",
+      "target_cities": 9,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "hamburg",
+      "target_cities": 8,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "nova-scotia",
+      "target_cities": 8,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "turkey",
+      "target_cities": 7,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "isole",
+      "target_cities": 6,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "kent",
+      "target_cities": 6,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "albania",
+      "target_cities": 4,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "belgium",
+      "target_cities": 4,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "noord-holland",
+      "target_cities": 4,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "saarland",
+      "target_cities": 4,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/connecticut",
+      "target_cities": 4,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "greater-london",
+      "target_cities": 3,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "north-caucasus-fed-district",
+      "target_cities": 3,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "south-fed-district",
+      "target_cities": 3,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "valencia",
+      "target_cities": 3,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "mexico",
+      "target_cities": 3,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/south-carolina",
+      "target_cities": 3,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "bremen",
+      "target_cities": 2,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "galicia",
+      "target_cities": 2,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "lancashire",
+      "target_cities": 2,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "macedonia",
+      "target_cities": 2,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "madrid",
+      "target_cities": 2,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "montenegro",
+      "target_cities": 2,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "romania",
+      "target_cities": 2,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "greater-manchester",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "liechtenstein",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "serbia",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "tyne-and-wear",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "eu",
+      "source_id": "west-midlands",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "okanagan-admreg",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "prince-edward-island",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/illinois",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/louisiana",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/maryland",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/massachusetts",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/michigan",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/nevada",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/new-mexico",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    },
+    {
+      "world": "na",
+      "source_id": "us/south-dakota",
+      "target_cities": 1,
+      "reason": "exact archived regional graph unavailable"
+    }
+  ]
+}

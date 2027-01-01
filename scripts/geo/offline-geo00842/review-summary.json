@@ -1,0 +1,54 @@
+{
+  "status": "private-offline-candidate-only",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 4750,
+      "cities_with_both_directions": 3595,
+      "directed_candidate_corridors": 7708,
+      "largest_component": 397,
+      "activated": 0,
+      "new_city_candidates": 105
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2846,
+      "cities_with_both_directions": 2172,
+      "directed_candidate_corridors": 5084,
+      "largest_component": 1138,
+      "activated": 0,
+      "new_city_candidates": 12
+    }
+  },
+  "baseline_pack_count": 587,
+  "total_pack_count": 613,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 90,
+  "total_directed_corridors": 12792,
+  "newly_replayed_directions_including_duplicate": 90,
+  "duplicate_alternatives_held": 0,
+  "selected_groups": 84,
+  "selected_pending_records": 726,
+  "bulk_validation": {
+    "graph_reviews": 85,
+    "reviewed_graphs": 85,
+    "held_graphs": 0,
+    "unique_targets_checked": 708,
+    "unique_targets_with_candidate": 117,
+    "verified_archives": 6,
+    "positive_packs": 26,
+    "passed": true
+  },
+  "held_graphs": [],
+  "unavailable_prepared_groups": 71,
+  "unavailable_prepared_city_records": 671,
+  "selected_rest_fuel_records": 5840,
+  "offline_tests_passed": 66,
+  "remaining_city_gaps": 1808,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "d8464c7f32101f047eb48e288bb93e31906378ca9ceb08411421e10ad67cedb7",
+  "new_raw_downloads": 0,
+  "profile_candidates_changed": false,
+  "activation": 0
+}

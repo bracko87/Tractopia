@@ -1,0 +1,36 @@
+{
+  "required_prior_graph_packages": [
+    {
+      "filename": "Tractopia-GEO-008.41-Compact-Road-Expansion.zip",
+      "library_file_id": "libfile_b7e80a582a8c8191844fa5d97b8ff888",
+      "sha256": "d8464c7f32101f047eb48e288bb93e31906378ca9ceb08411421e10ad67cedb7"
+    },
+    {
+      "filename": "Tractopia-GEO-008.40-Partial-Road-Checkpoint.zip",
+      "library_file_id": "libfile_580c8ddb05d48191a1f34e088bc4aa17",
+      "sha256": "80eaf10c55638645081473af889531f8c141a024fb42cb9a637323878631bf25"
+    },
+    {
+      "filename": "Tractopia-GEO-008.39-Compact-Road-Expansion.zip",
+      "library_file_id": "libfile_fcc6fb37699081919a7ab94908b3d713",
+      "sha256": "482e6a645085f21ef63d3327f6cc0b4dade46946003d23b305869901437f6c93"
+    },
+    {
+      "filename": "Tractopia-GEO-008.38-Compact-Road-Expansion.zip",
+      "library_file_id": "libfile_65bc5d2dfb8c81919acbc886450e7311",
+      "sha256": "7bdbd59cde973a6b424b65855a1117a3b56aaade5f96286d52eb5fbc7e1dbe99"
+    },
+    {
+      "filename": "Tractopia-GEO-008.37-Partial-Road-Checkpoint.zip",
+      "library_file_id": "libfile_1cd7a2976c14819187cebb7412c7ffc6",
+      "sha256": "5682ca41a8d9d6e115e5d6737d134a1c6cf88e43ac059013465df167e6f1129d"
+    },
+    {
+      "filename": "Tractopia-GEO-008.36-Compact-Road-Expansion.zip",
+      "library_file_id": "libfile_e6494290df10819184953b1e763a38ad",
+      "sha256": "bacf33434594c01036d389e6563748d3afcc3d93eff86c9fdbd8df70b8727274"
+    }
+  ],
+  "all_cumulative_route_packs_included": true,
+  "prior_generic_graphs_referenced_not_duplicated": true
+}

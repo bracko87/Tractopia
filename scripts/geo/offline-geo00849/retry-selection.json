@@ -1,0 +1,76 @@
+[
+  {
+    "world": "eu",
+    "source_id": "vestlandet",
+    "source_url": "https://download.geofabrik.de/europe/norway/vestlandet/vestlandet-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "4240",
+      "4241",
+      "4244",
+      "4248",
+      "4250",
+      "4255",
+      "4258",
+      "4266",
+      "4268",
+      "4270",
+      "4271"
+    ],
+    "source_coverage_pending_cities": 11,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 11,
+    "bytes": 258748114,
+    "fixed_url": "https://download.geofabrik.de/europe/norway/vestlandet/vestlandet-261231.osm.pbf",
+    "status": "ready",
+    "cached": true
+  },
+  {
+    "world": "eu",
+    "source_id": "bourgogne",
+    "source_url": "https://download.geofabrik.de/europe/france/bourgogne/bourgogne-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2079",
+      "2107",
+      "2177",
+      "2199",
+      "2225",
+      "2256",
+      "2339",
+      "2384",
+      "2428",
+      "2435"
+    ],
+    "source_coverage_pending_cities": 7,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 10,
+    "bytes": 202207005,
+    "fixed_url": "https://download.geofabrik.de/europe/france/bourgogne/bourgogne-261231.osm.pbf",
+    "status": "ready",
+    "cached": true
+  },
+  {
+    "world": "eu",
+    "source_id": "auvergne",
+    "source_url": "https://download.geofabrik.de/europe/france/auvergne/auvergne-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2037",
+      "2134",
+      "2186",
+      "2192",
+      "2246",
+      "2364",
+      "2383",
+      "2436"
+    ],
+    "source_coverage_pending_cities": 5,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 8,
+    "bytes": 157842825,
+    "fixed_url": "https://download.geofabrik.de/europe/france/auvergne/auvergne-261231.osm.pbf",
+    "status": "ready",
+    "cached": true
+  }
+]

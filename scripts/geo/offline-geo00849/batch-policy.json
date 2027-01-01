@@ -1,0 +1,13 @@
+{
+  "target_cities": 165,
+  "region_count": 43,
+  "source_bytes": 2776295277,
+  "fresh_source_bytes": 2157497333,
+  "cached_retry_regions": 3,
+  "download_workers": 3,
+  "graph_workers": 2,
+  "same_real_road_verification": true,
+  "activation": false,
+  "retry_graph_workers": 1,
+  "prefetch_while_retry": true
+}

@@ -1,0 +1,772 @@
+[
+  {
+    "world": "eu",
+    "source_id": "vestlandet",
+    "source_url": "https://download.geofabrik.de/europe/norway/vestlandet/vestlandet-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "4240",
+      "4241",
+      "4244",
+      "4248",
+      "4250",
+      "4255",
+      "4258",
+      "4266",
+      "4268",
+      "4270",
+      "4271"
+    ],
+    "source_coverage_pending_cities": 11,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 11,
+    "bytes": 258748114,
+    "fixed_url": "https://download.geofabrik.de/europe/norway/vestlandet/vestlandet-261231.osm.pbf",
+    "status": "ready",
+    "cached": true
+  },
+  {
+    "world": "eu",
+    "source_id": "bourgogne",
+    "source_url": "https://download.geofabrik.de/europe/france/bourgogne/bourgogne-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2079",
+      "2107",
+      "2177",
+      "2199",
+      "2225",
+      "2256",
+      "2339",
+      "2384",
+      "2428",
+      "2435"
+    ],
+    "source_coverage_pending_cities": 7,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 10,
+    "bytes": 202207005,
+    "fixed_url": "https://download.geofabrik.de/europe/france/bourgogne/bourgogne-261231.osm.pbf",
+    "status": "ready",
+    "cached": true
+  },
+  {
+    "world": "eu",
+    "source_id": "auvergne",
+    "source_url": "https://download.geofabrik.de/europe/france/auvergne/auvergne-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2037",
+      "2134",
+      "2186",
+      "2192",
+      "2246",
+      "2364",
+      "2383",
+      "2436"
+    ],
+    "source_coverage_pending_cities": 5,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 8,
+    "bytes": 157842825,
+    "fixed_url": "https://download.geofabrik.de/europe/france/auvergne/auvergne-261231.osm.pbf",
+    "status": "ready",
+    "cached": true
+  },
+  {
+    "world": "eu",
+    "source_id": "franche-comte",
+    "source_url": "https://download.geofabrik.de/europe/france/franche-comte/franche-comte-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2145",
+      "2200",
+      "2233",
+      "2338",
+      "2423",
+      "2425"
+    ],
+    "source_coverage_pending_cities": 4,
+    "connection_review_pending_cities": 2,
+    "pending_cities": 6,
+    "bytes": 125732465,
+    "fixed_url": "https://download.geofabrik.de/europe/france/franche-comte/franche-comte-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "swietokrzyskie",
+    "source_url": "https://download.geofabrik.de/europe/poland/swietokrzyskie/swietokrzyskie-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "4293",
+      "4298",
+      "4301",
+      "4313",
+      "4335",
+      "4336"
+    ],
+    "source_coverage_pending_cities": 0,
+    "connection_review_pending_cities": 6,
+    "pending_cities": 6,
+    "bytes": 89822880,
+    "fixed_url": "https://download.geofabrik.de/europe/poland/swietokrzyskie/swietokrzyskie-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "cumbria",
+    "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/cumbria/cumbria-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2523",
+      "2547",
+      "2813",
+      "3008",
+      "3081"
+    ],
+    "source_coverage_pending_cities": 3,
+    "connection_review_pending_cities": 2,
+    "pending_cities": 5,
+    "bytes": 46093490,
+    "fixed_url": "https://download.geofabrik.de/europe/united-kingdom/england/cumbria/cumbria-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "groningen",
+    "source_url": "https://download.geofabrik.de/europe/netherlands/groningen/groningen-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "4074",
+      "4086",
+      "4146",
+      "4166",
+      "4194"
+    ],
+    "source_coverage_pending_cities": 5,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 5,
+    "bytes": 57025035,
+    "fixed_url": "https://download.geofabrik.de/europe/netherlands/groningen/groningen-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "jihocesky",
+    "source_url": "https://download.geofabrik.de/europe/czech-republic/jihocesky/jihocesky-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "401",
+      "403",
+      "415",
+      "449",
+      "467"
+    ],
+    "source_coverage_pending_cities": 4,
+    "connection_review_pending_cities": 1,
+    "pending_cities": 5,
+    "bytes": 97705132,
+    "fixed_url": "https://download.geofabrik.de/europe/czech-republic/jihocesky/jihocesky-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "north-yorkshire",
+    "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/north-yorkshire/north-yorkshire-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2516",
+      "2645",
+      "2649",
+      "2687",
+      "2859"
+    ],
+    "source_coverage_pending_cities": 2,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 5,
+    "bytes": 62202344,
+    "fixed_url": "https://download.geofabrik.de/europe/united-kingdom/england/north-yorkshire/north-yorkshire-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "oberpfalz",
+    "source_url": "https://download.geofabrik.de/europe/germany/bayern/oberpfalz/oberpfalz-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "536",
+      "641",
+      "692",
+      "780",
+      "1259"
+    ],
+    "source_coverage_pending_cities": 2,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 5,
+    "bytes": 86063633,
+    "fixed_url": "https://download.geofabrik.de/europe/germany/bayern/oberpfalz/oberpfalz-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "unterfranken",
+    "source_url": "https://download.geofabrik.de/europe/germany/bayern/unterfranken/unterfranken-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "486",
+      "638",
+      "914",
+      "1237",
+      "1251"
+    ],
+    "source_coverage_pending_cities": 0,
+    "connection_review_pending_cities": 5,
+    "pending_cities": 5,
+    "bytes": 104871646,
+    "fixed_url": "https://download.geofabrik.de/europe/germany/bayern/unterfranken/unterfranken-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "zeeland",
+    "source_url": "https://download.geofabrik.de/europe/netherlands/zeeland/zeeland-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "4068",
+      "4083",
+      "4123",
+      "4170",
+      "4205"
+    ],
+    "source_coverage_pending_cities": 5,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 5,
+    "bytes": 44571155,
+    "fixed_url": "https://download.geofabrik.de/europe/netherlands/zeeland/zeeland-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "zlinsky",
+    "source_url": "https://download.geofabrik.de/europe/czech-republic/zlinsky/zlinsky-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "387",
+      "392",
+      "394",
+      "396",
+      "437"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 4,
+    "pending_cities": 5,
+    "bytes": 53284062,
+    "fixed_url": "https://download.geofabrik.de/europe/czech-republic/zlinsky/zlinsky-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "cantabria",
+    "source_url": "https://download.geofabrik.de/europe/spain/cantabria/cantabria-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "1623",
+      "1640",
+      "1767",
+      "1776"
+    ],
+    "source_coverage_pending_cities": 3,
+    "connection_review_pending_cities": 1,
+    "pending_cities": 4,
+    "bytes": 35863917,
+    "fixed_url": "https://download.geofabrik.de/europe/spain/cantabria/cantabria-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "dorset",
+    "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/dorset/dorset-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2549",
+      "2703",
+      "2984",
+      "3043"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 4,
+    "bytes": 30532956,
+    "fixed_url": "https://download.geofabrik.de/europe/united-kingdom/england/dorset/dorset-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "drenthe",
+    "source_url": "https://download.geofabrik.de/europe/netherlands/drenthe/drenthe-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "4124",
+      "4147",
+      "4178",
+      "4217"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 4,
+    "bytes": 64291728,
+    "fixed_url": "https://download.geofabrik.de/europe/netherlands/drenthe/drenthe-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "east-yorkshire-with-hull",
+    "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/east-yorkshire-with-hull/east-yorkshire-with-hull-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2806",
+      "2884",
+      "3034",
+      "3065"
+    ],
+    "source_coverage_pending_cities": 2,
+    "connection_review_pending_cities": 2,
+    "pending_cities": 4,
+    "bytes": 19664409,
+    "fixed_url": "https://download.geofabrik.de/europe/united-kingdom/england/east-yorkshire-with-hull/east-yorkshire-with-hull-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "friesland",
+    "source_url": "https://download.geofabrik.de/europe/netherlands/friesland/friesland-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "4089",
+      "4135",
+      "4158",
+      "4186"
+    ],
+    "source_coverage_pending_cities": 4,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 4,
+    "bytes": 89866878,
+    "fixed_url": "https://download.geofabrik.de/europe/netherlands/friesland/friesland-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "isle-of-wight",
+    "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/isle-of-wight/isle-of-wight-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2650",
+      "2661",
+      "2739",
+      "2965"
+    ],
+    "source_coverage_pending_cities": 0,
+    "connection_review_pending_cities": 4,
+    "pending_cities": 4,
+    "bytes": 9220886,
+    "fixed_url": "https://download.geofabrik.de/europe/united-kingdom/england/isle-of-wight/isle-of-wight-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "niederbayern",
+    "source_url": "https://download.geofabrik.de/europe/germany/bayern/niederbayern/niederbayern-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "595",
+      "725",
+      "888",
+      "1148"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 4,
+    "bytes": 95972710,
+    "fixed_url": "https://download.geofabrik.de/europe/germany/bayern/niederbayern/niederbayern-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "norfolk",
+    "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/norfolk/norfolk-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2725",
+      "2807",
+      "2875",
+      "3125"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 4,
+    "bytes": 47664850,
+    "fixed_url": "https://download.geofabrik.de/europe/united-kingdom/england/norfolk/norfolk-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "olomoucky",
+    "source_url": "https://download.geofabrik.de/europe/czech-republic/olomoucky/olomoucky-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "402",
+      "410",
+      "412",
+      "420"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 4,
+    "bytes": 59126185,
+    "fixed_url": "https://download.geofabrik.de/europe/czech-republic/olomoucky/olomoucky-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "shropshire",
+    "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/shropshire/shropshire-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2557",
+      "2640",
+      "2777",
+      "3120"
+    ],
+    "source_coverage_pending_cities": 0,
+    "connection_review_pending_cities": 4,
+    "pending_cities": 4,
+    "bytes": 25441672,
+    "fixed_url": "https://download.geofabrik.de/europe/united-kingdom/england/shropshire/shropshire-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "vysocina",
+    "source_url": "https://download.geofabrik.de/europe/czech-republic/vysocina/vysocina-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "389",
+      "399",
+      "450",
+      "456"
+    ],
+    "source_coverage_pending_cities": 0,
+    "connection_review_pending_cities": 4,
+    "pending_cities": 4,
+    "bytes": 73916548,
+    "fixed_url": "https://download.geofabrik.de/europe/czech-republic/vysocina/vysocina-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "wiltshire",
+    "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/wiltshire/wiltshire-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2581",
+      "2595",
+      "2652",
+      "2987"
+    ],
+    "source_coverage_pending_cities": 0,
+    "connection_review_pending_cities": 4,
+    "pending_cities": 4,
+    "bytes": 34991910,
+    "fixed_url": "https://download.geofabrik.de/europe/united-kingdom/england/wiltshire/wiltshire-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "iceland",
+    "source_url": "https://download.geofabrik.de/europe/iceland/iceland-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "3432",
+      "3433",
+      "3434"
+    ],
+    "source_coverage_pending_cities": 3,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 3,
+    "bytes": 65091584,
+    "fixed_url": "https://download.geofabrik.de/europe/iceland/iceland-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "karlovarsky",
+    "source_url": "https://download.geofabrik.de/europe/czech-republic/karlovarsky/karlovarsky-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "407",
+      "448",
+      "465"
+    ],
+    "source_coverage_pending_cities": 2,
+    "connection_review_pending_cities": 1,
+    "pending_cities": 3,
+    "bytes": 31067160,
+    "fixed_url": "https://download.geofabrik.de/europe/czech-republic/karlovarsky/karlovarsky-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "kralovehradecky",
+    "source_url": "https://download.geofabrik.de/europe/czech-republic/kralovehradecky/kralovehradecky-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "397",
+      "424",
+      "452"
+    ],
+    "source_coverage_pending_cities": 3,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 3,
+    "bytes": 60684215,
+    "fixed_url": "https://download.geofabrik.de/europe/czech-republic/kralovehradecky/kralovehradecky-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "liberecky",
+    "source_url": "https://download.geofabrik.de/europe/czech-republic/liberecky/liberecky-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "433",
+      "451",
+      "468"
+    ],
+    "source_coverage_pending_cities": 2,
+    "connection_review_pending_cities": 1,
+    "pending_cities": 3,
+    "bytes": 47296928,
+    "fixed_url": "https://download.geofabrik.de/europe/czech-republic/liberecky/liberecky-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "northumberland",
+    "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/northumberland/northumberland-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2964",
+      "3049",
+      "3097"
+    ],
+    "source_coverage_pending_cities": 0,
+    "connection_review_pending_cities": 3,
+    "pending_cities": 3,
+    "bytes": 26390544,
+    "fixed_url": "https://download.geofabrik.de/europe/united-kingdom/england/northumberland/northumberland-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "sorlandet",
+    "source_url": "https://download.geofabrik.de/europe/norway/sorlandet/sorlandet-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "4256",
+      "4262",
+      "4269"
+    ],
+    "source_coverage_pending_cities": 3,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 3,
+    "bytes": 77210079,
+    "fixed_url": "https://download.geofabrik.de/europe/norway/sorlandet/sorlandet-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "corse",
+    "source_url": "https://download.geofabrik.de/europe/france/corse/corse-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2431",
+      "2461"
+    ],
+    "source_coverage_pending_cities": 2,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 2,
+    "bytes": 34608385,
+    "fixed_url": "https://download.geofabrik.de/europe/france/corse/corse-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "la-rioja",
+    "source_url": "https://download.geofabrik.de/europe/spain/la-rioja/la-rioja-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "1710",
+      "1778"
+    ],
+    "source_coverage_pending_cities": 0,
+    "connection_review_pending_cities": 2,
+    "pending_cities": 2,
+    "bytes": 14698194,
+    "fixed_url": "https://download.geofabrik.de/europe/spain/la-rioja/la-rioja-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "limousin",
+    "source_url": "https://download.geofabrik.de/europe/france/limousin/limousin-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2238",
+      "2405"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 1,
+    "pending_cities": 2,
+    "bytes": 99929803,
+    "fixed_url": "https://download.geofabrik.de/europe/france/limousin/limousin-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "pardubicky",
+    "source_url": "https://download.geofabrik.de/europe/czech-republic/pardubicky/pardubicky-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "416",
+      "462"
+    ],
+    "source_coverage_pending_cities": 2,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 2,
+    "bytes": 55731588,
+    "fixed_url": "https://download.geofabrik.de/europe/czech-republic/pardubicky/pardubicky-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "plzensky",
+    "source_url": "https://download.geofabrik.de/europe/czech-republic/plzensky/plzensky-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "414",
+      "445"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 1,
+    "pending_cities": 2,
+    "bytes": 72446715,
+    "fixed_url": "https://download.geofabrik.de/europe/czech-republic/plzensky/plzensky-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "trondelag",
+    "source_url": "https://download.geofabrik.de/europe/norway/trondelag/trondelag-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "4237",
+      "4253"
+    ],
+    "source_coverage_pending_cities": 2,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 2,
+    "bytes": 183360266,
+    "fixed_url": "https://download.geofabrik.de/europe/norway/trondelag/trondelag-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "andorra",
+    "source_url": "https://download.geofabrik.de/europe/andorra/andorra-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 1,
+    "bytes": 3507973,
+    "fixed_url": "https://download.geofabrik.de/europe/andorra/andorra-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "azores",
+    "source_url": "https://download.geofabrik.de/europe/azores/azores-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "4659"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 1,
+    "bytes": 18005392,
+    "fixed_url": "https://download.geofabrik.de/europe/azores/azores-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "ceuta",
+    "source_url": "https://download.geofabrik.de/europe/spain/ceuta/ceuta-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "1807"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 1,
+    "bytes": 637331,
+    "fixed_url": "https://download.geofabrik.de/europe/spain/ceuta/ceuta-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "herefordshire",
+    "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/herefordshire/herefordshire-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "2844"
+    ],
+    "source_coverage_pending_cities": 0,
+    "connection_review_pending_cities": 1,
+    "pending_cities": 1,
+    "bytes": 11389100,
+    "fixed_url": "https://download.geofabrik.de/europe/united-kingdom/england/herefordshire/herefordshire-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "melilla",
+    "source_url": "https://download.geofabrik.de/europe/spain/melilla/melilla-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "1464"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 1,
+    "bytes": 805210,
+    "fixed_url": "https://download.geofabrik.de/europe/spain/melilla/melilla-261231.osm.pbf",
+    "status": "ready"
+  },
+  {
+    "world": "eu",
+    "source_id": "monaco",
+    "source_url": "https://download.geofabrik.de/europe/monaco/monaco-latest.osm.pbf",
+    "source_previously_prepared": false,
+    "city_ids": [
+      "3996"
+    ],
+    "source_coverage_pending_cities": 1,
+    "connection_review_pending_cities": 0,
+    "pending_cities": 1,
+    "bytes": 710375,
+    "fixed_url": "https://download.geofabrik.de/europe/monaco/monaco-261231.osm.pbf",
+    "status": "ready"
+  }
+]

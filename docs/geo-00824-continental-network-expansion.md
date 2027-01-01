@@ -1,0 +1,9 @@
+# GEO-008.24 — Continental network expansion, private review
+All routes are offline candidates on real sourced OSM geometry. No activation, deployment, database migration or changes to main. OSM attribution: © OpenStreetMap contributors; ODbL 1.0; https://www.openstreetmap.org/copyright.
+
+- Reviewed 5 fresh official source sizes and selected 5 compact continental European regions and US states, with 76 pending catalogue city targets. One bounded targeted-anchor retry recovered 10 additional candidate cities without expanding road classes. 5 of 5 sources processed, 570,697,056 verified fresh-source bytes. 8 exact shared-junction seam reviews returned 19 new retained directions.
+- No existing raw extracts deleted. New extracts retained in temporary working cache; durable snapshot retention is not guaranteed. Prepared graphs, route packs and source receipts retained in the private workspace/package.
+- Preserved 307 byte-identical route packs and 8,556 prior directions; 120 unique new directions, 8,676 total. 121 new replays passed; 9,077 prior replay records retained. 1 alternatives held.
+- 63 newly linked city candidates (EU 37, NA 26); 5,058 of 9,404 cities have at least one candidate (previously 4,995); EU 2,893, NA 2,165; 3,868 have both inbound and outbound candidates. 6,219 cities examined; 3,371 selected rest/fuel records, not approved for play.
+- 4,346 cities lack candidate directions. 700 gaps remain in prepared regions; 4,315 gaps map to 254 source groups; 31 need source-boundary review. Largest weak components EU 319, NA 833; neither world is fully connected. Candidate road endpoints are not verified city-centre access; truck restrictions, overnight access and cross-component routes still held.
+- 40 offline geography tests and 21 isolated backend/PostgreSQL tests passed. Map page remains on the review branch; no new candidate roads activated. Windows localhost installation not changed or tested directly.

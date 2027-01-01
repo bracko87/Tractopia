@@ -1,0 +1,30 @@
+{
+  "status": "previous-cache-preserved",
+  "reclaimed_bytes": 0,
+  "raw_cache_scope": "temporary working storage; no guarantee of long-term raw retention",
+  "downloaded": [
+    {
+      "file_stem": "us-oklahoma.osm.pbf",
+      "bytes": 171908711
+    },
+    {
+      "file_stem": "moravskoslezky.osm.pbf",
+      "bytes": 81006498
+    },
+    {
+      "file_stem": "overijssel.osm.pbf",
+      "bytes": 115117661
+    },
+    {
+      "file_stem": "utrecht.osm.pbf",
+      "bytes": 100362187
+    },
+    {
+      "file_stem": "us-nebraska.osm.pbf",
+      "bytes": 102301999
+    }
+  ],
+  "old_cache_deleted": false,
+  "available_persistent_bytes": 158691328,
+  "available_workspace_bytes_at_packaging": 158687232
+}

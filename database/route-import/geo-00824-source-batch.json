@@ -1,0 +1,558 @@
+{
+  "status": "offline-compact-expansion",
+  "prior_pack_count": 307,
+  "new_download_budget_bytes": 629145600,
+  "planned_new_download_bytes": 570697056,
+  "max_source_bytes": 209715200,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "moravskoslezky",
+      "country": "CZ",
+      "region": "Moravskoslezky",
+      "url": "https://download.geofabrik.de/europe/czech-republic/moravskoslezky/moravskoslezky-latest.osm.pbf",
+      "source_bytes": 81006498,
+      "target_cities": 13,
+      "other_country_targets_held": 0,
+      "bounds": [
+        17.05385,
+        48.94438,
+        19.32078,
+        50.73967
+      ],
+      "file_stem": "moravskoslezky",
+      "tiles": [
+        {
+          "name": "moravskoslezky",
+          "bounds": [
+            17.05385,
+            48.94438,
+            19.32078,
+            50.73967
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "moravskoslezky",
+        "target_cities": 13,
+        "url": "https://download.geofabrik.de/europe/czech-republic/moravskoslezky/moravskoslezky-latest.osm.pbf",
+        "bytes": 81006498,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"4d40fa2-663f6f08ad793\"",
+        "last_modified": "Fri, 01 Jan 2027 00:08:28 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "utrecht",
+      "country": "NL",
+      "region": "Utrecht",
+      "url": "https://download.geofabrik.de/europe/netherlands/utrecht/utrecht-latest.osm.pbf",
+      "source_bytes": 100362187,
+      "target_cities": 15,
+      "other_country_targets_held": 0,
+      "bounds": [
+        4.23333,
+        51.24333,
+        6.20891,
+        52.86167
+      ],
+      "file_stem": "utrecht",
+      "tiles": [
+        {
+          "name": "utrecht",
+          "bounds": [
+            4.23333,
+            51.24333,
+            6.20891,
+            52.86167
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "utrecht",
+        "target_cities": 15,
+        "url": "https://download.geofabrik.de/europe/netherlands/utrecht/utrecht-latest.osm.pbf",
+        "bytes": 100362187,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"5fb67cb-663f6e3fa432b\"",
+        "last_modified": "Fri, 01 Jan 2027 00:04:58 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "overijssel",
+      "country": "NL",
+      "region": "Overijssel",
+      "url": "https://download.geofabrik.de/europe/netherlands/overijssel/overijssel-latest.osm.pbf",
+      "source_bytes": 115117661,
+      "target_cities": 17,
+      "other_country_targets_held": 0,
+      "bounds": [
+        5.2611099999999995,
+        51.50667,
+        7.654170000000001,
+        53.22583
+      ],
+      "file_stem": "overijssel",
+      "tiles": [
+        {
+          "name": "overijssel",
+          "bounds": [
+            5.2611099999999995,
+            51.50667,
+            7.654170000000001,
+            53.22583
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "overijssel",
+        "target_cities": 17,
+        "url": "https://download.geofabrik.de/europe/netherlands/overijssel/overijssel-latest.osm.pbf",
+        "bytes": 115117661,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"6dc8e5d-663f6e013df17\"",
+        "last_modified": "Fri, 01 Jan 2027 00:03:52 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "na",
+      "source_id": "us/nebraska",
+      "country": "US",
+      "region": "Nebraska",
+      "url": "https://download.geofabrik.de/north-america/us/nebraska/nebraska-latest.osm.pbf",
+      "source_bytes": 102301999,
+      "target_cities": 8,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -101.41542000000001,
+        39.93612,
+        -95.84808,
+        42.67834
+      ],
+      "file_stem": "us-nebraska",
+      "tiles": [
+        {
+          "name": "us-nebraska",
+          "bounds": [
+            -101.41542000000001,
+            39.93612,
+            -95.84808,
+            42.67834
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "na",
+        "source_id": "us/nebraska",
+        "target_cities": 8,
+        "url": "https://download.geofabrik.de/north-america/us/nebraska/nebraska-latest.osm.pbf",
+        "bytes": 102301999,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"619012f-663f782755db7\"",
+        "last_modified": "Fri, 01 Jan 2027 00:49:17 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "na",
+      "source_id": "us/oklahoma",
+      "country": "US",
+      "region": "Oklahoma",
+      "url": "https://download.geofabrik.de/north-america/us/oklahoma/oklahoma-latest.osm.pbf",
+      "source_bytes": 171908711,
+      "target_cities": 23,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -99.04033000000001,
+        33.52426,
+        -94.71969,
+        37.39731
+      ],
+      "file_stem": "us-oklahoma",
+      "tiles": [
+        {
+          "name": "us-oklahoma",
+          "bounds": [
+            -99.04033000000001,
+            33.52426,
+            -94.71969,
+            37.39731
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "na",
+        "source_id": "us/oklahoma",
+        "target_cities": 23,
+        "url": "https://download.geofabrik.de/north-america/us/oklahoma/oklahoma-latest.osm.pbf",
+        "bytes": 171908711,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"a3f1e67-663f707bf7d4c\"",
+        "last_modified": "Fri, 01 Jan 2027 00:14:58 GMT",
+        "probe_status": "complete"
+      }
+    }
+  ],
+  "source_size_probes": 5,
+  "selection_note": "Three compact continental regions and two US states; fresh HEAD validation. Raw extracts temporarily retained separately; persistent graphs and evidence unchanged.",
+  "storage_free_bytes_before": 314400768,
+  "target_recovery": [
+    {
+      "world": "eu",
+      "source_id": "moravskoslezky",
+      "targets": 5,
+      "linked": 3,
+      "held": 2,
+      "audit": {
+        "target_cities": 5,
+        "attempted_pairs": 9,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "utrecht",
+      "targets": 9,
+      "linked": 3,
+      "held": 6,
+      "audit": {
+        "target_cities": 9,
+        "attempted_pairs": 39,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "overijssel",
+      "targets": 4,
+      "linked": 3,
+      "held": 1,
+      "audit": {
+        "target_cities": 4,
+        "attempted_pairs": 6,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/nebraska",
+      "targets": 0,
+      "linked": 0,
+      "status": "no-new-targets"
+    },
+    {
+      "world": "na",
+      "source_id": "us/oklahoma",
+      "targets": 6,
+      "linked": 1,
+      "held": 5,
+      "audit": {
+        "target_cities": 6,
+        "attempted_pairs": 34,
+        "newly_linked_targets": 1,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    }
+  ],
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "moravskoslezky",
+      "target_cities": 13,
+      "parts": [
+        {
+          "name": "moravskoslezky",
+          "bounds": [
+            17.05385,
+            48.94438,
+            19.32078,
+            50.73967
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/czech-republic/moravskoslezky/moravskoslezky-latest.osm.pbf",
+            "sha256": "8c969811c8ffc937fb949e1e3c2ab592cb14b0c4d464b5c486294bc84f1d9946",
+            "bytes": 81006498,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:41:31.679587+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/czech-republic/moravskoslezky/moravskoslezky-latest.osm.pbf",
+        "planned_bytes": 81006498,
+        "received_bytes": 81006498,
+        "get_content_length": 81006498,
+        "etag": "\"4d40fa2-663f6f08ad793\"",
+        "last_modified": "Fri, 01 Jan 2027 00:08:28 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/czech-republic/moravskoslezky/updates",
+        "sha256": "8c969811c8ffc937fb949e1e3c2ab592cb14b0c4d464b5c486294bc84f1d9946",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "utrecht",
+      "target_cities": 15,
+      "parts": [
+        {
+          "name": "utrecht",
+          "bounds": [
+            4.23333,
+            51.24333,
+            6.20891,
+            52.86167
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/netherlands/utrecht/utrecht-latest.osm.pbf",
+            "sha256": "0af2c70ae1f94b36634b122bf69fa283f0530160b3fd31822075d936ee8fded5",
+            "bytes": 100362187,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:41:16.024906+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/netherlands/utrecht/utrecht-latest.osm.pbf",
+        "planned_bytes": 100362187,
+        "received_bytes": 100362187,
+        "get_content_length": 100362187,
+        "etag": "\"5fb67cb-663f6e3fa432b\"",
+        "last_modified": "Fri, 01 Jan 2027 00:04:58 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/netherlands/utrecht/updates",
+        "sha256": "0af2c70ae1f94b36634b122bf69fa283f0530160b3fd31822075d936ee8fded5",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "overijssel",
+      "target_cities": 17,
+      "parts": [
+        {
+          "name": "overijssel",
+          "bounds": [
+            5.2611099999999995,
+            51.50667,
+            7.654170000000001,
+            53.22583
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/netherlands/overijssel/overijssel-latest.osm.pbf",
+            "sha256": "0444dfc80c24a0cd83b4b5168968279cf21192e24bdd8bbb119116803b800042",
+            "bytes": 115117661,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:41:22.151214+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/netherlands/overijssel/overijssel-latest.osm.pbf",
+        "planned_bytes": 115117661,
+        "received_bytes": 115117661,
+        "get_content_length": 115117661,
+        "etag": "\"6dc8e5d-663f6e013df17\"",
+        "last_modified": "Fri, 01 Jan 2027 00:03:52 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/netherlands/overijssel/updates",
+        "sha256": "0444dfc80c24a0cd83b4b5168968279cf21192e24bdd8bbb119116803b800042",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/nebraska",
+      "target_cities": 8,
+      "parts": [
+        {
+          "name": "us-nebraska",
+          "bounds": [
+            -101.41542000000001,
+            39.93612,
+            -95.84808,
+            42.67834
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/nebraska/nebraska-latest.osm.pbf",
+            "sha256": "83aba9cf073220bac2f6281a0d9b7097ea30ec1f849e4044cc85a90bae4283f9",
+            "bytes": 102301999,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:40:49.347838+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/north-america/us/nebraska/nebraska-latest.osm.pbf",
+        "planned_bytes": 102301999,
+        "received_bytes": 102301999,
+        "get_content_length": 102301999,
+        "etag": "\"619012f-663f782755db7\"",
+        "last_modified": "Fri, 01 Jan 2027 00:49:17 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/north-america/us/nebraska/updates",
+        "sha256": "83aba9cf073220bac2f6281a0d9b7097ea30ec1f849e4044cc85a90bae4283f9",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/oklahoma",
+      "target_cities": 23,
+      "parts": [
+        {
+          "name": "us-oklahoma",
+          "bounds": [
+            -99.04033000000001,
+            33.52426,
+            -94.71969,
+            37.39731
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/oklahoma/oklahoma-latest.osm.pbf",
+            "sha256": "30da81af5aa66d46776bd6402412b1dbb227a189f4428e5a62aabbd8eccf8943",
+            "bytes": 171908711,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:43:12.743860+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/north-america/us/oklahoma/oklahoma-latest.osm.pbf",
+        "planned_bytes": 171908711,
+        "received_bytes": 171908711,
+        "get_content_length": 171908711,
+        "etag": "\"a3f1e67-663f707bf7d4c\"",
+        "last_modified": "Fri, 01 Jan 2027 00:14:58 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/north-america/us/oklahoma/updates",
+        "sha256": "30da81af5aa66d46776bd6402412b1dbb227a189f4428e5a62aabbd8eccf8943",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "moravskoslezky",
+        "slaskie"
+      ],
+      "shared_junction_ids": 419,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "noord-holland",
+        "utrecht"
+      ],
+      "shared_junction_ids": 175,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "utrecht",
+        "zuid-holland"
+      ],
+      "shared_junction_ids": 122,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "texas-east-north",
+        "us-oklahoma"
+      ],
+      "shared_junction_ids": 117,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "texas-west-north",
+        "us-oklahoma"
+      ],
+      "shared_junction_ids": 111,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-iowa",
+        "us-nebraska"
+      ],
+      "shared_junction_ids": 88,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "muenster-regbez",
+        "overijssel"
+      ],
+      "shared_junction_ids": 35,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-kansas",
+        "us-nebraska"
+      ],
+      "shared_junction_ids": 3,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_new_source_bytes": 570697056
+}

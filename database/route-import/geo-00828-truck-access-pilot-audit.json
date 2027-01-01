@@ -1,0 +1,371 @@
+{
+  "status": "private-profile-candidate-only",
+  "baseline_package_sha256": "3bc496de1fc5875122460a03f185afa15fb2be2ee01ac7c3802193811f83ec19",
+  "baseline_pack_count": 359,
+  "baseline_unchanged": true,
+  "baseline_worlds": {
+    "eu": {
+      "candidate_cities": 3086,
+      "total": 6326
+    },
+    "na": {
+      "candidate_cities": 2165,
+      "total": 3078
+    }
+  },
+  "baseline_directions": 8984,
+  "profiles": {
+    "8": {
+      "targets": 36,
+      "standalone_target_ids": [
+        "4297",
+        "4367",
+        "4368",
+        "4375",
+        "4379",
+        "4383",
+        "4385",
+        "4397",
+        "4401",
+        "4402",
+        "4407",
+        "4413",
+        "4414",
+        "4419",
+        "4423",
+        "4424",
+        "4427",
+        "4429",
+        "4442",
+        "4446",
+        "4453",
+        "4454",
+        "4458",
+        "4459",
+        "4461",
+        "4468",
+        "4473",
+        "4479",
+        "4482",
+        "4508",
+        "4511"
+      ],
+      "direct_baseline_attachments": 0,
+      "standalone_corridors": 56,
+      "admitted_way_records": 19955
+    },
+    "11.5": {
+      "targets": 36,
+      "standalone_target_ids": [
+        "4367",
+        "4368",
+        "4397",
+        "4407",
+        "4414",
+        "4419",
+        "4423",
+        "4427",
+        "4508",
+        "4511"
+      ],
+      "direct_baseline_attachments": 0,
+      "standalone_corridors": 11,
+      "admitted_way_records": 11057
+    }
+  },
+  "regions": [
+    {
+      "region": "lodzkie",
+      "profile_t": "11.5",
+      "targets": 16,
+      "linked_targets": 0,
+      "linked_target_ids": [],
+      "corridors": 0,
+      "corridors_using_axle_tags": 0,
+      "restricted_linked_target_ids": [],
+      "graph": {
+        "junction_nodes": 11065,
+        "directed_edges": 16359,
+        "weak_components": 253,
+        "largest_component": 2186,
+        "no_outgoing": 389,
+        "no_incoming": 387,
+        "retained_ways": 11044,
+        "admitted_axle_ways": 4635,
+        "hold_counts": {
+          "conditional-or-vehicle-limit": 2829,
+          "access-not-cleared": 31,
+          "not-operational-linear-way": 30,
+          "barrier-or-restricted-node": 5,
+          "unsupported-restriction-relation": 173,
+          "way-held-for-restriction": 135
+        }
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/poland/lodzkie/lodzkie-latest.osm.pbf",
+        "sha256": "0331a691501a5e18cc205078f65105bad8aad89db787eaff45d596f18b3cd301",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "bytes": 134330645,
+        "attribution": "\u00a9 OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright"
+      },
+      "status": "private-profile-candidate-only",
+      "standalone_target_ids": [
+        "4367",
+        "4368",
+        "4407",
+        "4414",
+        "4423",
+        "4427",
+        "4508",
+        "4511"
+      ],
+      "standalone_restricted_target_ids": [
+        "4367",
+        "4368",
+        "4407",
+        "4414",
+        "4423",
+        "4427",
+        "4508",
+        "4511"
+      ],
+      "standalone_corridors": 10,
+      "standalone_corridors_using_axle_tags": 10,
+      "already_covered_city_ids_in_standalone": []
+    },
+    {
+      "region": "lodzkie",
+      "profile_t": "8",
+      "targets": 16,
+      "linked_targets": 0,
+      "linked_target_ids": [],
+      "corridors": 0,
+      "corridors_using_axle_tags": 0,
+      "restricted_linked_target_ids": [],
+      "graph": {
+        "junction_nodes": 13193,
+        "directed_edges": 20357,
+        "weak_components": 198,
+        "largest_component": 8878,
+        "no_outgoing": 345,
+        "no_incoming": 347,
+        "retained_ways": 13301,
+        "admitted_axle_ways": 6892,
+        "hold_counts": {
+          "conditional-or-vehicle-limit": 506,
+          "access-not-cleared": 32,
+          "not-operational-linear-way": 55,
+          "barrier-or-restricted-node": 9,
+          "unsupported-restriction-relation": 173,
+          "way-held-for-restriction": 171
+        }
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/poland/lodzkie/lodzkie-latest.osm.pbf",
+        "sha256": "0331a691501a5e18cc205078f65105bad8aad89db787eaff45d596f18b3cd301",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "bytes": 134330645,
+        "attribution": "\u00a9 OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright"
+      },
+      "status": "private-profile-candidate-only",
+      "standalone_target_ids": [
+        "4297",
+        "4367",
+        "4368",
+        "4379",
+        "4407",
+        "4414",
+        "4423",
+        "4427",
+        "4446",
+        "4453",
+        "4508",
+        "4511"
+      ],
+      "standalone_restricted_target_ids": [
+        "4297",
+        "4367",
+        "4368",
+        "4379",
+        "4407",
+        "4414",
+        "4423",
+        "4427",
+        "4446",
+        "4453",
+        "4508",
+        "4511"
+      ],
+      "standalone_corridors": 22,
+      "standalone_corridors_using_axle_tags": 22,
+      "already_covered_city_ids_in_standalone": []
+    },
+    {
+      "region": "wielkopolskie",
+      "profile_t": "11.5",
+      "targets": 20,
+      "linked_targets": 0,
+      "linked_target_ids": [],
+      "corridors": 0,
+      "corridors_using_axle_tags": 0,
+      "restricted_linked_target_ids": [],
+      "graph": {
+        "junction_nodes": 13371,
+        "directed_edges": 19463,
+        "weak_components": 323,
+        "largest_component": 1313,
+        "no_outgoing": 510,
+        "no_incoming": 488,
+        "retained_ways": 13143,
+        "admitted_axle_ways": 6422,
+        "hold_counts": {
+          "conditional-or-vehicle-limit": 7106,
+          "access-not-cleared": 26,
+          "barrier-or-restricted-node": 30,
+          "not-operational-linear-way": 6,
+          "unsupported-restriction-relation": 377,
+          "way-held-for-restriction": 218
+        }
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/poland/wielkopolskie/wielkopolskie-latest.osm.pbf",
+        "sha256": "bdde6f04400cc23f2406043d57832007d41c35d5d8a69e2fa058554676f7fc55",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "bytes": 160440369,
+        "attribution": "\u00a9 OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright"
+      },
+      "status": "private-profile-candidate-only",
+      "standalone_target_ids": [
+        "4397",
+        "4419"
+      ],
+      "standalone_restricted_target_ids": [
+        "4397",
+        "4419"
+      ],
+      "standalone_corridors": 1,
+      "standalone_corridors_using_axle_tags": 1,
+      "already_covered_city_ids_in_standalone": []
+    },
+    {
+      "region": "wielkopolskie",
+      "profile_t": "8",
+      "targets": 20,
+      "linked_targets": 0,
+      "linked_target_ids": [],
+      "corridors": 0,
+      "corridors_using_axle_tags": 0,
+      "restricted_linked_target_ids": [],
+      "graph": {
+        "junction_nodes": 19759,
+        "directed_edges": 31500,
+        "weak_components": 195,
+        "largest_component": 15585,
+        "no_outgoing": 426,
+        "no_incoming": 405,
+        "retained_ways": 19784,
+        "admitted_axle_ways": 13063,
+        "hold_counts": {
+          "conditional-or-vehicle-limit": 399,
+          "access-not-cleared": 28,
+          "barrier-or-restricted-node": 32,
+          "not-operational-linear-way": 9,
+          "unknown-oneway": 13,
+          "unsupported-restriction-relation": 377,
+          "way-held-for-restriction": 264
+        }
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/poland/wielkopolskie/wielkopolskie-latest.osm.pbf",
+        "sha256": "bdde6f04400cc23f2406043d57832007d41c35d5d8a69e2fa058554676f7fc55",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "bytes": 160440369,
+        "attribution": "\u00a9 OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright"
+      },
+      "status": "private-profile-candidate-only",
+      "standalone_target_ids": [
+        "4375",
+        "4383",
+        "4385",
+        "4397",
+        "4401",
+        "4402",
+        "4413",
+        "4419",
+        "4424",
+        "4429",
+        "4442",
+        "4454",
+        "4458",
+        "4459",
+        "4461",
+        "4468",
+        "4473",
+        "4479",
+        "4482"
+      ],
+      "standalone_restricted_target_ids": [
+        "4375",
+        "4383",
+        "4385",
+        "4397",
+        "4401",
+        "4402",
+        "4413",
+        "4419",
+        "4424",
+        "4429",
+        "4442",
+        "4454",
+        "4458",
+        "4459",
+        "4461",
+        "4468",
+        "4473",
+        "4479",
+        "4482"
+      ],
+      "standalone_corridors": 34,
+      "standalone_corridors_using_axle_tags": 34,
+      "already_covered_city_ids_in_standalone": []
+    }
+  ],
+  "offline_unit_tests_passed": 50,
+  "runtime_database_test": "not-run",
+  "activated": 0,
+  "notes": "Synthetic maximum loaded axle profiles; no actual vehicle assignment, no legal or city access verification, no network attachments, no activation.",
+  "raw_tag_replay_verification": [
+    {
+      "profile": "11.5",
+      "region": "lodzkie",
+      "raw_ways_checked": 4635,
+      "replayed_corridors": 10
+    },
+    {
+      "profile": "8",
+      "region": "lodzkie",
+      "raw_ways_checked": 6892,
+      "replayed_corridors": 22
+    },
+    {
+      "profile": "11.5",
+      "region": "wielkopolskie",
+      "raw_ways_checked": 6422,
+      "replayed_corridors": 1
+    },
+    {
+      "profile": "8",
+      "region": "wielkopolskie",
+      "raw_ways_checked": 13063,
+      "replayed_corridors": 34
+    }
+  ]
+}

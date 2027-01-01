@@ -78,7 +78,7 @@ def facility(ref, tags, coords=None):
             "truck_access_tag": tags.get("hgv"), "overnight_tags": {k:v for k,v in tags.items() if "overnight" in k or k in ("parking:condition", "maxstay", "opening_hours")},
             "overnight_confirmed": False, "direction_confirmed": False, "review_required": True}
 
-def read_extract(path, connectors, major_secondary=False, bounds=None):
+def read_extract(path, connectors, major_secondary=False, bounds=None, *, way_policy=None):
     def inside(p):
         return bounds is None or (bounds[0]<=p[0]<=bounds[2] and bounds[1]<=p[1]<=bounds[3])
     import osmium
@@ -115,7 +115,7 @@ def read_extract(path, connectors, major_secondary=False, bounds=None):
             cls = t.get("highway")
             if cls not in MAIN and not (major_secondary and cls in ("secondary","secondary_link")) and not (cls in CONNECTORS and w.id in connectors):
                 return
-            ds, reason = directions(t)
+            ds, reason = directions(t) if way_policy is None else way_policy(w.id, t)
             if not ds:
                 self.holds[reason] += 1
                 return

@@ -1,0 +1,659 @@
+{
+  "status": "read-only-raw-source-restriction-audit",
+  "source": {
+    "source_url": "https://download.geofabrik.de/europe/poland/lodzkie/lodzkie-latest.osm.pbf",
+    "planned_bytes": 134330645,
+    "received_bytes": 134330645,
+    "get_content_length": 134330645,
+    "etag": "\"801b915-663f752958c96\"",
+    "last_modified": "Fri, 01 Jan 2027 00:35:53 GMT",
+    "snapshot": "2026-12-31T21:24:20Z",
+    "replication_base_url": "https://download.geofabrik.de/europe/poland/lodzkie/updates",
+    "sha256": "0331a691501a5e18cc205078f65105bad8aad89db787eaff45d596f18b3cd301",
+    "status": "complete-source"
+  },
+  "road_scope": "motorway, trunk, primary, secondary and links, whole extract; counts not directly comparable with bounded graph",
+  "held_ways": 7519,
+  "road_classes": {
+    "primary": 4248,
+    "motorway": 1953,
+    "motorway_link": 402,
+    "secondary": 835,
+    "primary_link": 49,
+    "secondary_link": 16,
+    "trunk": 16
+  },
+  "tag_keys": {
+    "maxaxleload": 7372,
+    "maxheight": 240,
+    "maxheight:signed": 110,
+    "maxweight": 92,
+    "maxweight:signed": 32,
+    "hazmat": 31,
+    "hazmat:explosive": 16,
+    "maxwidth:lanes": 9,
+    "maxweightrating:hgv": 4
+  },
+  "top_tag_values": [
+    {
+      "key": "maxaxleload",
+      "value": "11.5",
+      "ways": 5031
+    },
+    {
+      "key": "maxaxleload",
+      "value": "10",
+      "ways": 1949
+    },
+    {
+      "key": "maxaxleload",
+      "value": "8",
+      "ways": 392
+    },
+    {
+      "key": "maxheight",
+      "value": "default",
+      "ways": 230
+    },
+    {
+      "key": "maxheight:signed",
+      "value": "no",
+      "ways": 110
+    },
+    {
+      "key": "maxweight",
+      "value": "3.5",
+      "ways": 68
+    },
+    {
+      "key": "maxweight:signed",
+      "value": "no",
+      "ways": 32
+    },
+    {
+      "key": "hazmat",
+      "value": "no",
+      "ways": 25
+    },
+    {
+      "key": "hazmat:explosive",
+      "value": "no",
+      "ways": 16
+    },
+    {
+      "key": "maxweight",
+      "value": "30",
+      "ways": 10
+    },
+    {
+      "key": "hazmat",
+      "value": "damaged_road",
+      "ways": 6
+    },
+    {
+      "key": "maxheight",
+      "value": "3.5",
+      "ways": 6
+    },
+    {
+      "key": "maxweight",
+      "value": "5",
+      "ways": 5
+    },
+    {
+      "key": "maxweight",
+      "value": "12",
+      "ways": 5
+    },
+    {
+      "key": "maxweight",
+      "value": "15",
+      "ways": 4
+    },
+    {
+      "key": "maxwidth:lanes",
+      "value": "2|2|",
+      "ways": 4
+    },
+    {
+      "key": "maxweightrating:hgv",
+      "value": "12",
+      "ways": 4
+    },
+    {
+      "key": "maxwidth:lanes",
+      "value": "2|2||",
+      "ways": 3
+    },
+    {
+      "key": "maxheight",
+      "value": "3.6",
+      "ways": 2
+    },
+    {
+      "key": "maxwidth:lanes",
+      "value": "2|none",
+      "ways": 2
+    },
+    {
+      "key": "maxheight",
+      "value": "3.7",
+      "ways": 1
+    },
+    {
+      "key": "maxheight",
+      "value": "5.50",
+      "ways": 1
+    }
+  ],
+  "top_key_combinations": [
+    {
+      "keys": [
+        "maxaxleload"
+      ],
+      "ways": 7035
+    },
+    {
+      "keys": [
+        "maxaxleload",
+        "maxheight"
+      ],
+      "ways": 170
+    },
+    {
+      "keys": [
+        "maxaxleload",
+        "maxheight:signed"
+      ],
+      "ways": 66
+    },
+    {
+      "keys": [
+        "maxaxleload",
+        "maxweight"
+      ],
+      "ways": 55
+    },
+    {
+      "keys": [
+        "maxweight"
+      ],
+      "ways": 35
+    },
+    {
+      "keys": [
+        "maxweight:signed"
+      ],
+      "ways": 26
+    },
+    {
+      "keys": [
+        "maxaxleload",
+        "maxheight",
+        "maxheight:signed"
+      ],
+      "ways": 25
+    },
+    {
+      "keys": [
+        "maxheight"
+      ],
+      "ways": 24
+    },
+    {
+      "keys": [
+        "hazmat"
+      ],
+      "ways": 21
+    },
+    {
+      "keys": [
+        "maxheight",
+        "maxheight:signed"
+      ],
+      "ways": 14
+    },
+    {
+      "keys": [
+        "hazmat:explosive"
+      ],
+      "ways": 13
+    },
+    {
+      "keys": [
+        "maxaxleload",
+        "maxwidth:lanes"
+      ],
+      "ways": 9
+    },
+    {
+      "keys": [
+        "hazmat",
+        "maxaxleload"
+      ],
+      "ways": 6
+    },
+    {
+      "keys": [
+        "maxaxleload",
+        "maxweight:signed"
+      ],
+      "ways": 6
+    },
+    {
+      "keys": [
+        "maxheight:signed"
+      ],
+      "ways": 3
+    },
+    {
+      "keys": [
+        "hazmat:explosive",
+        "maxheight"
+      ],
+      "ways": 3
+    },
+    {
+      "keys": [
+        "hazmat",
+        "maxheight"
+      ],
+      "ways": 2
+    },
+    {
+      "keys": [
+        "maxweight",
+        "maxweightrating:hgv"
+      ],
+      "ways": 2
+    },
+    {
+      "keys": [
+        "hazmat",
+        "maxheight",
+        "maxheight:signed"
+      ],
+      "ways": 2
+    },
+    {
+      "keys": [
+        "maxweightrating:hgv"
+      ],
+      "ways": 2
+    }
+  ],
+  "sample_osm_way_ids": {
+    "maxaxleload": [
+      {
+        "way": 4428934,
+        "value": "11.5"
+      },
+      {
+        "way": 4692718,
+        "value": "10"
+      },
+      {
+        "way": 4724063,
+        "value": "11.5"
+      }
+    ],
+    "maxheight": [
+      {
+        "way": 4793130,
+        "value": "default"
+      },
+      {
+        "way": 4902007,
+        "value": "default"
+      },
+      {
+        "way": 4986806,
+        "value": "default"
+      }
+    ],
+    "maxheight:signed": [
+      {
+        "way": 5063629,
+        "value": "no"
+      },
+      {
+        "way": 5063631,
+        "value": "no"
+      },
+      {
+        "way": 5063637,
+        "value": "no"
+      }
+    ],
+    "maxweight": [
+      {
+        "way": 22794844,
+        "value": "3.5"
+      },
+      {
+        "way": 54163505,
+        "value": "30"
+      },
+      {
+        "way": 56395185,
+        "value": "30"
+      }
+    ],
+    "maxweight:signed": [
+      {
+        "way": 26133163,
+        "value": "no"
+      },
+      {
+        "way": 26133166,
+        "value": "no"
+      },
+      {
+        "way": 112183030,
+        "value": "no"
+      }
+    ],
+    "hazmat": [
+      {
+        "way": 29583508,
+        "value": "damaged_road"
+      },
+      {
+        "way": 307907777,
+        "value": "damaged_road"
+      },
+      {
+        "way": 307907815,
+        "value": "damaged_road"
+      }
+    ],
+    "hazmat:explosive": [
+      {
+        "way": 172856501,
+        "value": "no"
+      },
+      {
+        "way": 377623902,
+        "value": "no"
+      },
+      {
+        "way": 377623903,
+        "value": "no"
+      }
+    ],
+    "maxwidth:lanes": [
+      {
+        "way": 300153669,
+        "value": "2|2|"
+      },
+      {
+        "way": 300160283,
+        "value": "2|2|"
+      },
+      {
+        "way": 300160285,
+        "value": "2|2|"
+      }
+    ],
+    "maxweightrating:hgv": [
+      {
+        "way": 668572048,
+        "value": "12"
+      },
+      {
+        "way": 947130339,
+        "value": "12"
+      },
+      {
+        "way": 962334671,
+        "value": "12"
+      }
+    ]
+  },
+  "direction_filter_counts": {
+    "allowed-by-direction-filter": 6501,
+    "conditional-or-vehicle-limit": 7519,
+    "access-not-cleared": 29,
+    "not-operational-linear-way": 25
+  },
+  "prior_hold_diagnostic": {
+    "status": "held-existing-access-rules",
+    "source": {
+      "url": "https://download.geofabrik.de/europe/germany/thueringen/thueringen-latest.osm.pbf",
+      "sha256": "13e8af958e549a9847a89fed6b3a66c0e0fa2830744aa710c9aed180218f73e5",
+      "bytes": 161143922,
+      "snapshot": "2026-12-31T21:24:20Z",
+      "attribution": "\u00a9 OpenStreetMap contributors",
+      "licence": "ODbL 1.0",
+      "terms": "https://www.openstreetmap.org/copyright",
+      "retrieved_processing_time_utc": "2027-01-01T01:50:00.113675+00:00"
+    },
+    "regional_city_targets": 22,
+    "standalone_directional_candidates": 0,
+    "targeted_recovery_candidates": 0,
+    "previous_shared_junction_directions": 1,
+    "graph_junctions": 19147,
+    "weak_components": 963,
+    "largest_component": 591,
+    "proposed_anchors": 23,
+    "hold_counts": {
+      "conditional-or-vehicle-limit": 16835,
+      "access-not-cleared": 134,
+      "barrier-or-restricted-node": 39,
+      "not-operational-linear-way": 1,
+      "unsupported-restriction-relation": 99,
+      "way-held-for-restriction": 76
+    },
+    "decision": "Source graph fragmentary under conservative existing vehicle/access constraints. Exact raw prior source is no longer available after workspace reset; no access rule changed and no invented connections. Review actual tagged road segments in a future dedicated check.",
+    "outstanding_target_count": 21,
+    "target_anchor_review": [
+      {
+        "city_id": "533",
+        "name": "Weimar",
+        "candidate_road_node": 2083407779,
+        "component_junctions": 38
+      },
+      {
+        "city_id": "591",
+        "name": "Suhl",
+        "candidate_road_node": 888477766,
+        "component_junctions": 2
+      },
+      {
+        "city_id": "613",
+        "name": "Sonneberg",
+        "candidate_road_node": 788122048,
+        "component_junctions": 26
+      },
+      {
+        "city_id": "614",
+        "name": "Sondershausen",
+        "candidate_road_node": 1613177745,
+        "component_junctions": 2
+      },
+      {
+        "city_id": "615",
+        "name": "S\u00f6mmerda",
+        "candidate_road_node": 1842009244,
+        "component_junctions": 117
+      },
+      {
+        "city_id": "664",
+        "name": "Saalfeld",
+        "candidate_road_node": 3895667120,
+        "component_junctions": 4
+      },
+      {
+        "city_id": "668",
+        "name": "Rudolstadt",
+        "candidate_road_node": 1537027215,
+        "component_junctions": 30
+      },
+      {
+        "city_id": "757",
+        "name": "Nordhausen",
+        "candidate_road_node": 1412514720,
+        "component_junctions": 33
+      },
+      {
+        "city_id": "799",
+        "name": "M\u00fchlhausen",
+        "candidate_road_node": 3834425765,
+        "component_junctions": 41
+      },
+      {
+        "city_id": "819",
+        "name": "Meiningen",
+        "candidate_road_node": 6098383765,
+        "component_junctions": 87
+      },
+      {
+        "city_id": "839",
+        "name": "Lusan",
+        "candidate_road_node": 5012391713,
+        "component_junctions": 19
+      },
+      {
+        "city_id": "857",
+        "name": "Lobeda",
+        "candidate_road_node": 35304375,
+        "component_junctions": 6
+      },
+      {
+        "city_id": "935",
+        "name": "Jena",
+        "candidate_road_node": 260383967,
+        "component_junctions": 24
+      },
+      {
+        "city_id": "941",
+        "name": "Ilmenau",
+        "candidate_road_node": 3231568319,
+        "component_junctions": 217
+      },
+      {
+        "city_id": "1022",
+        "name": "Greiz",
+        "candidate_road_node": 248215694,
+        "component_junctions": 10
+      },
+      {
+        "city_id": "1025",
+        "name": "Gotha",
+        "candidate_road_node": 3808579310,
+        "component_junctions": 197
+      },
+      {
+        "city_id": "1045",
+        "name": "Gera",
+        "candidate_road_node": 12189715112,
+        "component_junctions": 51
+      },
+      {
+        "city_id": "1099",
+        "name": "Erfurt",
+        "candidate_road_node": 7602895732,
+        "component_junctions": 90
+      },
+      {
+        "city_id": "1117",
+        "name": "Eisenach",
+        "candidate_road_node": 1995784911,
+        "component_junctions": 2
+      },
+      {
+        "city_id": "1252",
+        "name": "Arnstadt",
+        "candidate_road_node": 5730690298,
+        "component_junctions": 15
+      },
+      {
+        "city_id": "1254",
+        "name": "Apolda",
+        "candidate_road_node": 1829649142,
+        "component_junctions": 28
+      }
+    ],
+    "targets_with_candidate_anchor": 21,
+    "targets_without_candidate_anchor": 0,
+    "target_anchor_component_counts": {
+      "38": 1,
+      "2": 3,
+      "26": 1,
+      "117": 1,
+      "4": 1,
+      "30": 1,
+      "33": 1,
+      "41": 1,
+      "87": 1,
+      "19": 1,
+      "6": 1,
+      "24": 1,
+      "217": 1,
+      "10": 1,
+      "197": 1,
+      "51": 1,
+      "90": 1,
+      "15": 1,
+      "28": 1
+    },
+    "new_lodzkie_hold": {
+      "standalone_directions": 0,
+      "recovery_directions": 0,
+      "targets": 16,
+      "source": {
+        "url": "https://download.geofabrik.de/europe/poland/lodzkie/lodzkie-latest.osm.pbf",
+        "sha256": "0331a691501a5e18cc205078f65105bad8aad89db787eaff45d596f18b3cd301",
+        "bytes": 134330645,
+        "snapshot": "2026-12-31T21:24:20Z",
+        "attribution": "\u00a9 OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2027-01-01T08:47:53.120110+00:00"
+      },
+      "hold_counts": {
+        "conditional-or-vehicle-limit": 7519,
+        "access-not-cleared": 29,
+        "not-operational-linear-way": 25,
+        "barrier-or-restricted-node": 5,
+        "unsupported-restriction-relation": 173,
+        "way-held-for-restriction": 87
+      },
+      "weak_components": 331,
+      "largest_component": 470,
+      "decision": "No fabricated links or rule relaxation; further access validation required."
+    }
+  },
+  "decision": "Do not change access rules or clear any genuine restrictions; use raw evidence to identify nonrestrictive metadata and propose a separately validated policy if warranted.",
+  "findings": {
+    "dominant_cause": "Current generic truck-candidate filter holds all tagged vehicle limits, including explicit axle-load restrictions. The two most common raw values are 11.5 and 10; they cannot be treated as universally unrestricted.",
+    "note": "Tag-value counts can overlap; no unique aggregate across values claimed.",
+    "recommendation": "Separate candidate road geometry from a small truck-eligibility summary per corridor: retain explicit axle, weight, height, width and length limits as the most restrictive known value along the route. Permit only a truck with known compatible dimensions/loaded axle demand. Keep ambiguous, conditional, access, unsupported turn and hazardous-cargo conflicts held. No actual rule change made; private pilot and user approval required before adopting."
+  },
+  "wielkopolskie_preparation": {
+    "source": {
+      "url": "https://download.geofabrik.de/europe/poland/wielkopolskie/wielkopolskie-latest.osm.pbf",
+      "sha256": "bdde6f04400cc23f2406043d57832007d41c35d5d8a69e2fa058554676f7fc55",
+      "bytes": 160440369,
+      "snapshot": "2026-12-31T21:24:20Z",
+      "attribution": "\u00a9 OpenStreetMap contributors",
+      "licence": "ODbL 1.0",
+      "terms": "https://www.openstreetmap.org/copyright",
+      "retrieved_processing_time_utc": "2027-01-01T08:58:08.465341+00:00"
+    },
+    "standalone_directions": 0,
+    "graph_junctions": 7094,
+    "weak_components": 478,
+    "largest_component": 622,
+    "hold_counts": {
+      "conditional-or-vehicle-limit": 13665,
+      "outside-source-bounds": 220,
+      "access-not-cleared": 24,
+      "barrier-or-restricted-node": 15,
+      "not-operational-linear-way": 3,
+      "unsupported-restriction-relation": 377,
+      "way-held-for-restriction": 99
+    },
+    "decision": "Existing access rules unchanged; candidate-free regional graph held pending vehicle-specific review."
+  }
+}

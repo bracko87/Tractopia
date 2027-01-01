@@ -1,0 +1,447 @@
+{
+  "status": "offline-compact-expansion",
+  "prior_pack_count": 347,
+  "new_download_budget_bytes": 891289600,
+  "planned_new_download_bytes": 808979984,
+  "max_source_bytes": 272629760,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "nord-pas-de-calais",
+      "country": "FR",
+      "region": "Nord Pas De Calais",
+      "url": "https://download.geofabrik.de/europe/france/nord-pas-de-calais/nord-pas-de-calais-latest.osm.pbf",
+      "source_bytes": 243596050,
+      "target_cities": 32,
+      "other_country_targets_held": 0,
+      "bounds": [
+        0.9637300000000001,
+        49.525960000000005,
+        4.62267,
+        51.6844
+      ],
+      "file_stem": "nord-pas-de-calais",
+      "tiles": [
+        {
+          "name": "nord-pas-de-calais",
+          "bounds": [
+            0.9637300000000001,
+            49.525960000000005,
+            4.62267,
+            51.6844
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "nord-pas-de-calais",
+        "target_cities": 32,
+        "url": "https://download.geofabrik.de/europe/france/nord-pas-de-calais/nord-pas-de-calais-latest.osm.pbf",
+        "bytes": 243596050,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"e84fb12-663f76981acec\"",
+        "last_modified": "Fri, 01 Jan 2027 00:42:18 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "noord-brabant",
+      "country": "NL",
+      "region": "Noord Brabant",
+      "url": "https://download.geofabrik.de/europe/netherlands/noord-brabant/noord-brabant-latest.osm.pbf",
+      "source_bytes": 208308497,
+      "target_cities": 26,
+      "other_country_targets_held": 0,
+      "bounds": [
+        3.64167,
+        50.70083,
+        6.31111,
+        52.415
+      ],
+      "file_stem": "noord-brabant",
+      "tiles": [
+        {
+          "name": "noord-brabant",
+          "bounds": [
+            3.64167,
+            50.70083,
+            6.31111,
+            52.415
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "noord-brabant",
+        "target_cities": 26,
+        "url": "https://download.geofabrik.de/europe/netherlands/noord-brabant/noord-brabant-latest.osm.pbf",
+        "bytes": 208308497,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"c6a8911-663f6e1d385b5\"",
+        "last_modified": "Fri, 01 Jan 2027 00:04:22 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "wielkopolskie",
+      "country": "PL",
+      "region": "Wielkopolskie",
+      "url": "https://download.geofabrik.de/europe/poland/wielkopolskie/wielkopolskie-latest.osm.pbf",
+      "source_bytes": 160440369,
+      "target_cities": 20,
+      "other_country_targets_held": 0,
+      "bounds": [
+        15.924940000000001,
+        50.95946,
+        19.288649999999997,
+        53.801449999999996
+      ],
+      "file_stem": "wielkopolskie",
+      "tiles": [
+        {
+          "name": "wielkopolskie",
+          "bounds": [
+            15.924940000000001,
+            50.95946,
+            19.288649999999997,
+            53.801449999999996
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "wielkopolskie",
+        "target_cities": 20,
+        "url": "https://download.geofabrik.de/europe/poland/wielkopolskie/wielkopolskie-latest.osm.pbf",
+        "bytes": 160440369,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"9902031-663f75998b391\"",
+        "last_modified": "Fri, 01 Jan 2027 00:37:51 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "gelderland",
+      "country": "NL",
+      "region": "Gelderland",
+      "url": "https://download.geofabrik.de/europe/netherlands/gelderland/gelderland-latest.osm.pbf",
+      "source_bytes": 196635068,
+      "target_cities": 24,
+      "other_country_targets_held": 0,
+      "bounds": [
+        4.57778,
+        51.15917,
+        7.36944,
+        53.0975
+      ],
+      "file_stem": "gelderland",
+      "tiles": [
+        {
+          "name": "gelderland",
+          "bounds": [
+            4.57778,
+            51.15917,
+            7.36944,
+            53.0975
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "gelderland",
+        "target_cities": 24,
+        "url": "https://download.geofabrik.de/europe/netherlands/gelderland/gelderland-latest.osm.pbf",
+        "bytes": 196635068,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"bb869bc-663f6e39ae0ff\"",
+        "last_modified": "Fri, 01 Jan 2027 00:04:51 GMT",
+        "probe_status": "complete"
+      }
+    }
+  ],
+  "source_size_probes": 4,
+  "selection_note": "Four continental European regions in France, Netherlands and Poland; fresh HEAD validation. Raw extracts temporarily retained separately; persistent graphs and evidence unchanged.",
+  "storage_free_bytes_before": 15941754880,
+  "target_recovery": [
+    {
+      "world": "eu",
+      "source_id": "nord-pas-de-calais",
+      "targets": 3,
+      "linked": 3,
+      "held": 0,
+      "audit": {
+        "target_cities": 3,
+        "attempted_pairs": 6,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "noord-brabant",
+      "targets": 7,
+      "linked": 3,
+      "held": 4,
+      "audit": {
+        "target_cities": 7,
+        "attempted_pairs": 21,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "wielkopolskie",
+      "targets": 20,
+      "linked": 0,
+      "held": 20,
+      "audit": {
+        "target_cities": 20,
+        "attempted_pairs": 0,
+        "newly_linked_targets": 0,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "gelderland",
+      "targets": 5,
+      "linked": 3,
+      "held": 2,
+      "audit": {
+        "target_cities": 5,
+        "attempted_pairs": 17,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    }
+  ],
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "nord-pas-de-calais",
+      "target_cities": 32,
+      "parts": [
+        {
+          "name": "nord-pas-de-calais",
+          "bounds": [
+            0.9637300000000001,
+            49.525960000000005,
+            4.62267,
+            51.6844
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/france/nord-pas-de-calais/nord-pas-de-calais-latest.osm.pbf",
+            "sha256": "a5ccedc6111d06a2fc5e1542e8a17303fc53e554524a243dcc5149f023392cfb",
+            "bytes": 243596050,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T08:58:58.683337+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/france/nord-pas-de-calais/nord-pas-de-calais-latest.osm.pbf",
+        "planned_bytes": 243596050,
+        "received_bytes": 243596050,
+        "get_content_length": 243596050,
+        "etag": "\"e84fb12-663f76981acec\"",
+        "last_modified": "Fri, 01 Jan 2027 00:42:18 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/france/nord-pas-de-calais/updates",
+        "sha256": "a5ccedc6111d06a2fc5e1542e8a17303fc53e554524a243dcc5149f023392cfb",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "noord-brabant",
+      "target_cities": 26,
+      "parts": [
+        {
+          "name": "noord-brabant",
+          "bounds": [
+            3.64167,
+            50.70083,
+            6.31111,
+            52.415
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/netherlands/noord-brabant/noord-brabant-latest.osm.pbf",
+            "sha256": "8e6b88610337f16d1b5b0c63530fc8518960d7fa5a0317f2b2f23559e8835695",
+            "bytes": 208308497,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T08:57:25.522310+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/netherlands/noord-brabant/noord-brabant-latest.osm.pbf",
+        "planned_bytes": 208308497,
+        "received_bytes": 208308497,
+        "get_content_length": 208308497,
+        "etag": "\"c6a8911-663f6e1d385b5\"",
+        "last_modified": "Fri, 01 Jan 2027 00:04:22 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/netherlands/noord-brabant/updates",
+        "sha256": "8e6b88610337f16d1b5b0c63530fc8518960d7fa5a0317f2b2f23559e8835695",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "wielkopolskie",
+      "target_cities": 20,
+      "parts": [
+        {
+          "name": "wielkopolskie",
+          "bounds": [
+            15.924940000000001,
+            50.95946,
+            19.288649999999997,
+            53.801449999999996
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/poland/wielkopolskie/wielkopolskie-latest.osm.pbf",
+            "sha256": "bdde6f04400cc23f2406043d57832007d41c35d5d8a69e2fa058554676f7fc55",
+            "bytes": 160440369,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T08:58:08.465341+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/poland/wielkopolskie/wielkopolskie-latest.osm.pbf",
+        "planned_bytes": 160440369,
+        "received_bytes": 160440369,
+        "get_content_length": 160440369,
+        "etag": "\"9902031-663f75998b391\"",
+        "last_modified": "Fri, 01 Jan 2027 00:37:51 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/poland/wielkopolskie/updates",
+        "sha256": "bdde6f04400cc23f2406043d57832007d41c35d5d8a69e2fa058554676f7fc55",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "gelderland",
+      "target_cities": 24,
+      "parts": [
+        {
+          "name": "gelderland",
+          "bounds": [
+            4.57778,
+            51.15917,
+            7.36944,
+            53.0975
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/netherlands/gelderland/gelderland-latest.osm.pbf",
+            "sha256": "fe9b688c72689d1ca5f21ace2d5fa1316c6009e8518a79a21730a2490f8bec2e",
+            "bytes": 196635068,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T08:57:11.811883+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/netherlands/gelderland/gelderland-latest.osm.pbf",
+        "planned_bytes": 196635068,
+        "received_bytes": 196635068,
+        "get_content_length": 196635068,
+        "etag": "\"bb869bc-663f6e39ae0ff\"",
+        "last_modified": "Fri, 01 Jan 2027 00:04:51 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/netherlands/gelderland/updates",
+        "sha256": "fe9b688c72689d1ca5f21ace2d5fa1316c6009e8518a79a21730a2490f8bec2e",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "limburg",
+        "noord-brabant"
+      ],
+      "shared_junction_ids": 317,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "gelderland",
+        "utrecht"
+      ],
+      "shared_junction_ids": 224,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "gelderland",
+        "overijssel"
+      ],
+      "shared_junction_ids": 133,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "lodzkie",
+        "wielkopolskie"
+      ],
+      "shared_junction_ids": 41,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "gelderland",
+        "noord-brabant"
+      ],
+      "shared_junction_ids": 36,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_new_source_bytes": 808979984
+}

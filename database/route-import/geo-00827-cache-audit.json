@@ -1,0 +1,28 @@
+{
+  "status": "previous-cache-preserved",
+  "reclaimed_bytes": 0,
+  "raw_cache_scope": "temporary working storage; no guarantee of long-term raw retention",
+  "downloaded": [
+    {
+      "file_stem": "nord-pas-de-calais.osm.pbf",
+      "bytes": 243596050
+    },
+    {
+      "file_stem": "wielkopolskie.osm.pbf",
+      "bytes": 160440369
+    },
+    {
+      "file_stem": "gelderland.osm.pbf",
+      "bytes": 196635068
+    },
+    {
+      "file_stem": "noord-brabant.osm.pbf",
+      "bytes": 208308497
+    }
+  ],
+  "old_cache_deleted": false,
+  "available_prior_graphs": 21,
+  "older_raw_extracts_unavailable_after_workspace_reset": true,
+  "available_persistent_bytes": 14710075392,
+  "available_workspace_bytes_at_packaging": 14710063104
+}

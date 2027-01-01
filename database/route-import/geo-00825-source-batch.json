@@ -1,0 +1,649 @@
+{
+  "status": "offline-compact-expansion",
+  "prior_pack_count": 324,
+  "new_download_budget_bytes": 796917760,
+  "planned_new_download_bytes": 724128038,
+  "max_source_bytes": 262144000,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "derbyshire",
+      "country": "GB",
+      "region": "Derbyshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/derbyshire/derbyshire-latest.osm.pbf",
+      "source_bytes": 44477062,
+      "target_cities": 13,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.55982,
+        52.124,
+        -0.62136,
+        54.01797
+      ],
+      "file_stem": "derbyshire",
+      "tiles": [
+        {
+          "name": "derbyshire",
+          "bounds": [
+            -2.55982,
+            52.124,
+            -0.62136,
+            54.01797
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "derbyshire",
+        "target_cities": 13,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/derbyshire/derbyshire-latest.osm.pbf",
+        "bytes": 44477062,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"2a6aa86-663f7b27507bf\"",
+        "last_modified": "Fri, 01 Jan 2027 01:02:42 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "hampshire",
+      "country": "GB",
+      "region": "Hampshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/hampshire/hampshire-latest.osm.pbf",
+      "source_bytes": 63146845,
+      "target_cities": 17,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.3158,
+        50.106010000000005,
+        -0.10565000000000002,
+        51.99305
+      ],
+      "file_stem": "hampshire",
+      "tiles": [
+        {
+          "name": "hampshire",
+          "bounds": [
+            -2.3158,
+            50.106010000000005,
+            -0.10565000000000002,
+            51.99305
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "hampshire",
+        "target_cities": 17,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/hampshire/hampshire-latest.osm.pbf",
+        "bytes": 63146845,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"3c38b5d-663f74ea237bb\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:47 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "west-sussex",
+      "country": "GB",
+      "region": "West Sussex",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-sussex/west-sussex-latest.osm.pbf",
+      "source_bytes": 50824998,
+      "target_cities": 13,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -1.43003,
+        50.13206,
+        0.6439,
+        51.77382
+      ],
+      "file_stem": "west-sussex",
+      "tiles": [
+        {
+          "name": "west-sussex",
+          "bounds": [
+            -1.43003,
+            50.13206,
+            0.6439,
+            51.77382
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "west-sussex",
+        "target_cities": 13,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-sussex/west-sussex-latest.osm.pbf",
+        "bytes": 50824998,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"3078726-663f74adb1b87\"",
+        "last_modified": "Fri, 01 Jan 2027 00:33:44 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "sachsen-anhalt",
+      "country": "DE",
+      "region": "Sachsen Anhalt",
+      "url": "https://download.geofabrik.de/europe/germany/sachsen-anhalt/sachsen-anhalt-latest.osm.pbf",
+      "source_bytes": 179109173,
+      "target_cities": 28,
+      "other_country_targets_held": 0,
+      "bounds": [
+        10.132159999999999,
+        50.39962,
+        13.29973,
+        53.65005
+      ],
+      "file_stem": "sachsen-anhalt",
+      "tiles": [
+        {
+          "name": "sachsen-anhalt",
+          "bounds": [
+            10.132159999999999,
+            50.39962,
+            13.29973,
+            53.65005
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "sachsen-anhalt",
+        "target_cities": 28,
+        "url": "https://download.geofabrik.de/europe/germany/sachsen-anhalt/sachsen-anhalt-latest.osm.pbf",
+        "bytes": 179109173,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"aacfd35-663f77c8fc91f\"",
+        "last_modified": "Fri, 01 Jan 2027 00:47:38 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "thueringen",
+      "country": "DE",
+      "region": "Thueringen",
+      "url": "https://download.geofabrik.de/europe/germany/thueringen/thueringen-latest.osm.pbf",
+      "source_bytes": 161143922,
+      "target_cities": 22,
+      "other_country_targets_held": 0,
+      "bounds": [
+        9.66522,
+        49.7092,
+        13.08684,
+        52.1518
+      ],
+      "file_stem": "thueringen",
+      "tiles": [
+        {
+          "name": "thueringen",
+          "bounds": [
+            9.66522,
+            49.7092,
+            13.08684,
+            52.1518
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "thueringen",
+        "target_cities": 22,
+        "url": "https://download.geofabrik.de/europe/germany/thueringen/thueringen-latest.osm.pbf",
+        "bytes": 161143922,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"99adc72-663f72d020a2b\"",
+        "last_modified": "Fri, 01 Jan 2027 00:25:23 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "lithuania",
+      "country": "LT",
+      "region": "Lithuania",
+      "url": "https://download.geofabrik.de/europe/lithuania/lithuania-latest.osm.pbf",
+      "source_bytes": 225426038,
+      "target_cities": 30,
+      "other_country_targets_held": 0,
+      "bounds": [
+        20.48912,
+        53.745740000000005,
+        26.25462,
+        56.96667
+      ],
+      "file_stem": "lithuania",
+      "tiles": [
+        {
+          "name": "lithuania",
+          "bounds": [
+            20.48912,
+            53.745740000000005,
+            26.25462,
+            56.96667
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "lithuania",
+        "target_cities": 30,
+        "url": "https://download.geofabrik.de/europe/lithuania/lithuania-latest.osm.pbf",
+        "bytes": 225426038,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"d6fba76-663f715fe22af\"",
+        "last_modified": "Fri, 01 Jan 2027 00:18:57 GMT",
+        "probe_status": "complete"
+      }
+    }
+  ],
+  "source_size_probes": 6,
+  "selection_note": "Six European regions in England, Germany and Lithuania; fresh HEAD validation. Raw extracts temporarily retained separately; persistent graphs and evidence unchanged.",
+  "storage_free_bytes_before": 158277632,
+  "target_recovery": [
+    {
+      "world": "eu",
+      "source_id": "derbyshire",
+      "targets": 4,
+      "linked": 1,
+      "held": 3,
+      "audit": {
+        "target_cities": 4,
+        "attempted_pairs": 1,
+        "newly_linked_targets": 1,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "hampshire",
+      "targets": 8,
+      "linked": 4,
+      "held": 4,
+      "audit": {
+        "target_cities": 8,
+        "attempted_pairs": 6,
+        "newly_linked_targets": 4,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "west-sussex",
+      "targets": 1,
+      "linked": 0,
+      "held": 1,
+      "audit": {
+        "target_cities": 1,
+        "attempted_pairs": 0,
+        "newly_linked_targets": 0,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "sachsen-anhalt",
+      "targets": 13,
+      "linked": 6,
+      "held": 7,
+      "audit": {
+        "target_cities": 13,
+        "attempted_pairs": 18,
+        "newly_linked_targets": 6,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "thueringen",
+      "targets": 22,
+      "linked": 0,
+      "held": 22,
+      "audit": {
+        "target_cities": 22,
+        "attempted_pairs": 0,
+        "newly_linked_targets": 0,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "lithuania",
+      "targets": 9,
+      "linked": 7,
+      "held": 2,
+      "audit": {
+        "target_cities": 9,
+        "attempted_pairs": 28,
+        "newly_linked_targets": 7,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    }
+  ],
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "derbyshire",
+      "target_cities": 13,
+      "parts": [
+        {
+          "name": "derbyshire",
+          "bounds": [
+            -2.55982,
+            52.124,
+            -0.62136,
+            54.01797
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/derbyshire/derbyshire-latest.osm.pbf",
+            "sha256": "d4c1c3ee1340ac1450df2aaa90d10d621a616d788b479a6008ed50cb0a3dc7a3",
+            "bytes": 44477062,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:47:32.538568+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/derbyshire/derbyshire-latest.osm.pbf",
+        "planned_bytes": 44477062,
+        "received_bytes": 44477062,
+        "get_content_length": 44477062,
+        "etag": "\"2a6aa86-663f7b27507bf\"",
+        "last_modified": "Fri, 01 Jan 2027 01:02:42 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/derbyshire/updates",
+        "sha256": "d4c1c3ee1340ac1450df2aaa90d10d621a616d788b479a6008ed50cb0a3dc7a3",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "hampshire",
+      "target_cities": 17,
+      "parts": [
+        {
+          "name": "hampshire",
+          "bounds": [
+            -2.3158,
+            50.106010000000005,
+            -0.10565000000000002,
+            51.99305
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/hampshire/hampshire-latest.osm.pbf",
+            "sha256": "bf8558ee536082b04015e0acea9116807e9e38516e01168519778c851242cc9c",
+            "bytes": 63146845,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:47:21.509645+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/hampshire/hampshire-latest.osm.pbf",
+        "planned_bytes": 63146845,
+        "received_bytes": 63146845,
+        "get_content_length": 63146845,
+        "etag": "\"3c38b5d-663f74ea237bb\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:47 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/hampshire/updates",
+        "sha256": "bf8558ee536082b04015e0acea9116807e9e38516e01168519778c851242cc9c",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "west-sussex",
+      "target_cities": 13,
+      "parts": [
+        {
+          "name": "west-sussex",
+          "bounds": [
+            -1.43003,
+            50.13206,
+            0.6439,
+            51.77382
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-sussex/west-sussex-latest.osm.pbf",
+            "sha256": "c62d24bab979c353e556422007e3b49ac1620e62def4cc314ce2c57bd19da107",
+            "bytes": 50824998,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:47:35.617449+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/west-sussex/west-sussex-latest.osm.pbf",
+        "planned_bytes": 50824998,
+        "received_bytes": 50824998,
+        "get_content_length": 50824998,
+        "etag": "\"3078726-663f74adb1b87\"",
+        "last_modified": "Fri, 01 Jan 2027 00:33:44 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/west-sussex/updates",
+        "sha256": "c62d24bab979c353e556422007e3b49ac1620e62def4cc314ce2c57bd19da107",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "sachsen-anhalt",
+      "target_cities": 28,
+      "parts": [
+        {
+          "name": "sachsen-anhalt",
+          "bounds": [
+            10.132159999999999,
+            50.39962,
+            13.29973,
+            53.65005
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/germany/sachsen-anhalt/sachsen-anhalt-latest.osm.pbf",
+            "sha256": "751c57e4cbdccef3932571c0ad5c2ca1ccf7d8c8f58fc369382ab32754c51eda",
+            "bytes": 179109173,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:49:04.173098+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/germany/sachsen-anhalt/sachsen-anhalt-latest.osm.pbf",
+        "planned_bytes": 179109173,
+        "received_bytes": 179109173,
+        "get_content_length": 179109173,
+        "etag": "\"aacfd35-663f72cc7088e\"",
+        "last_modified": "Fri, 01 Jan 2027 00:25:19 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/germany/sachsen-anhalt/updates",
+        "sha256": "751c57e4cbdccef3932571c0ad5c2ca1ccf7d8c8f58fc369382ab32754c51eda",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "thueringen",
+      "target_cities": 22,
+      "parts": [
+        {
+          "name": "thueringen",
+          "bounds": [
+            9.66522,
+            49.7092,
+            13.08684,
+            52.1518
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/germany/thueringen/thueringen-latest.osm.pbf",
+            "sha256": "13e8af958e549a9847a89fed6b3a66c0e0fa2830744aa710c9aed180218f73e5",
+            "bytes": 161143922,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:50:00.113675+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/germany/thueringen/thueringen-latest.osm.pbf",
+        "planned_bytes": 161143922,
+        "received_bytes": 161143922,
+        "get_content_length": 161143922,
+        "etag": "\"99adc72-663f77cc7157f\"",
+        "last_modified": "Fri, 01 Jan 2027 00:47:41 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/germany/thueringen/updates",
+        "sha256": "13e8af958e549a9847a89fed6b3a66c0e0fa2830744aa710c9aed180218f73e5",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "lithuania",
+      "target_cities": 30,
+      "parts": [
+        {
+          "name": "lithuania",
+          "bounds": [
+            20.48912,
+            53.745740000000005,
+            26.25462,
+            56.96667
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/lithuania/lithuania-latest.osm.pbf",
+            "sha256": "568079ce60b116f48a4d5c8a243d3cd8bf06124a1ae2073f3cb60fc4b83ec515",
+            "bytes": 225426038,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:49:22.297328+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/lithuania/lithuania-latest.osm.pbf",
+        "planned_bytes": 225426038,
+        "received_bytes": 225426038,
+        "get_content_length": 225426038,
+        "etag": "\"d6fba76-663f715fe22af\"",
+        "last_modified": "Fri, 01 Jan 2027 00:18:57 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/lithuania/updates",
+        "sha256": "568079ce60b116f48a4d5c8a243d3cd8bf06124a1ae2073f3cb60fc4b83ec515",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "sachsen-anhalt",
+        "thueringen"
+      ],
+      "shared_junction_ids": 550,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "hampshire",
+        "surrey"
+      ],
+      "shared_junction_ids": 337,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "surrey",
+        "west-sussex"
+      ],
+      "shared_junction_ids": 208,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "hampshire",
+        "west-sussex"
+      ],
+      "shared_junction_ids": 62,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "derbyshire",
+        "greater-manchester"
+      ],
+      "shared_junction_ids": 18,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "derbyshire",
+        "west-yorkshire"
+      ],
+      "shared_junction_ids": 2,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_new_source_bytes": 724128038
+}

@@ -1,0 +1,34 @@
+{
+  "status": "previous-cache-preserved",
+  "reclaimed_bytes": 0,
+  "raw_cache_scope": "temporary working storage; no guarantee of long-term raw retention",
+  "downloaded": [
+    {
+      "file_stem": "thueringen.osm.pbf",
+      "bytes": 161143922
+    },
+    {
+      "file_stem": "lithuania.osm.pbf",
+      "bytes": 225426038
+    },
+    {
+      "file_stem": "sachsen-anhalt.osm.pbf",
+      "bytes": 179109173
+    },
+    {
+      "file_stem": "west-sussex.osm.pbf",
+      "bytes": 50824998
+    },
+    {
+      "file_stem": "derbyshire.osm.pbf",
+      "bytes": 44477062
+    },
+    {
+      "file_stem": "hampshire.osm.pbf",
+      "bytes": 63146845
+    }
+  ],
+  "old_cache_deleted": false,
+  "available_persistent_bytes": 104632320,
+  "available_workspace_bytes_at_packaging": 104628224
+}

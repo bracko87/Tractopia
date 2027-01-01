@@ -1,0 +1,1960 @@
+{
+  "status": "candidate-only-offline",
+  "method": "prior-archive-exact-source-graph-reuse",
+  "reviewed_city_count": 1015,
+  "recovered_city_count": 390,
+  "held_city_count": 625,
+  "held_reasons": {
+    "no-bounded-source-route-to-existing-anchor": 624,
+    "no-cached-source-for-city-country": 1
+  },
+  "eligible_city_count": 1014,
+  "source_groups": 74,
+  "graph_review_attempts": 84,
+  "screen": {
+    "targets": 1015,
+    "linked_before_screen": 390,
+    "cross_pack_collisions_held": 0,
+    "linked_after_screen": 390,
+    "status": "candidate-only"
+  },
+  "prior_packs_preserved": 200,
+  "groups": [
+    {
+      "world": "eu",
+      "source_id": "albania",
+      "reviewed": 4,
+      "linked": 0,
+      "held": 4,
+      "graphs": [
+        {
+          "graph": "albania",
+          "targets": 4,
+          "linked": 0,
+          "audit": {
+            "target_cities": 4,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "b212342f89aed82f9340930ead2026b530f069909125fba07c19283e9e6c767e"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "andalucia",
+      "reviewed": 29,
+      "linked": 0,
+      "held": 29,
+      "graphs": [
+        {
+          "graph": "recover-andalucia",
+          "targets": 29,
+          "linked": 0,
+          "audit": {
+            "target_cities": 29,
+            "attempted_pairs": 27,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "2d9dae9a0ee26cbffd6d0ebcb18f465367bb77edf7d55eb31e952b15f4aaa6c4"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "arnsberg-regbez",
+      "reviewed": 22,
+      "linked": 0,
+      "held": 22,
+      "graphs": [
+        {
+          "graph": "recover-arnsberg-regbez",
+          "targets": 22,
+          "linked": 0,
+          "audit": {
+            "target_cities": 22,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "2adc9800bb83f99e00a02f91368951f037b98037cf54b49b01d6540be978aba5"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "belgium",
+      "reviewed": 17,
+      "linked": 13,
+      "held": 4,
+      "graphs": [
+        {
+          "graph": "belgium-east",
+          "targets": 17,
+          "linked": 10,
+          "audit": {
+            "target_cities": 17,
+            "attempted_pairs": 43,
+            "newly_linked_targets": 10,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "30f632211527af5496f96a8614921c1e31c63f7aea900e62dd08f5ebb02e6d9a"
+        },
+        {
+          "graph": "belgium-west",
+          "targets": 7,
+          "linked": 3,
+          "audit": {
+            "target_cities": 7,
+            "attempted_pairs": 30,
+            "newly_linked_targets": 3,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "30f632211527af5496f96a8614921c1e31c63f7aea900e62dd08f5ebb02e6d9a"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "berlin",
+      "reviewed": 11,
+      "linked": 0,
+      "held": 11,
+      "graphs": [
+        {
+          "graph": "recover-berlin",
+          "targets": 11,
+          "linked": 0,
+          "audit": {
+            "target_cities": 11,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "1fe542bda3de199116cf3ba7473e45f39336aeefec1fd1b649d9b92a7c714ce9"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "bremen",
+      "reviewed": 2,
+      "linked": 0,
+      "held": 2,
+      "graphs": [
+        {
+          "graph": "bremen",
+          "targets": 2,
+          "linked": 0,
+          "audit": {
+            "target_cities": 2,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "6b758aa994eddf21fa1e684053704869189fead53b3b63b70805a8ce71d97c09"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "bulgaria",
+      "reviewed": 19,
+      "linked": 0,
+      "held": 19,
+      "graphs": [
+        {
+          "graph": "recover-bulgaria",
+          "targets": 19,
+          "linked": 0,
+          "audit": {
+            "target_cities": 19,
+            "attempted_pairs": 15,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "4209fafda158258722844dcc20723589ea0f910919f3efc162d6ff35150b3290"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "cataluna",
+      "reviewed": 21,
+      "linked": 1,
+      "held": 20,
+      "graphs": [
+        {
+          "graph": "recover-cataluna",
+          "targets": 21,
+          "linked": 1,
+          "audit": {
+            "target_cities": 21,
+            "attempted_pairs": 49,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "7a3e7dd5cbd832bd00bf29a5f73f7fdf159f1076ac4e1e43010f5f59cf013095"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "centro",
+      "reviewed": 20,
+      "linked": 9,
+      "held": 11,
+      "graphs": [
+        {
+          "graph": "centro",
+          "targets": 19,
+          "linked": 9,
+          "audit": {
+            "target_cities": 19,
+            "attempted_pairs": 46,
+            "newly_linked_targets": 9,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "d0485cfa9e0fc8a9be80c7146c6d7ea9d007483bed39ecf9a7c258903be45de2"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "cyprus",
+      "reviewed": 11,
+      "linked": 0,
+      "held": 11,
+      "graphs": [
+        {
+          "graph": "cyprus",
+          "targets": 11,
+          "linked": 0,
+          "audit": {
+            "target_cities": 11,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "c71650df27cab383e5b04c97f01b5a4efe52518c030db895b916aeaa76c2bc57"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "detmold-regbez",
+      "reviewed": 23,
+      "linked": 2,
+      "held": 21,
+      "graphs": [
+        {
+          "graph": "detmold-regbez",
+          "targets": 23,
+          "linked": 2,
+          "audit": {
+            "target_cities": 23,
+            "attempted_pairs": 5,
+            "newly_linked_targets": 2,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "3ef2b730adf4cc66c7bc701a41b0f4632edb42d6e5ce2da50b4161ccf9fe75b7"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "dolnoslaskie",
+      "reviewed": 20,
+      "linked": 0,
+      "held": 20,
+      "graphs": [
+        {
+          "graph": "recover-dolnoslaskie",
+          "targets": 20,
+          "linked": 0,
+          "audit": {
+            "target_cities": 20,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "3b7ae1460b0653a032a917ca9a1b26813100e3cd9bc247b613e978efa08d1c9a"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "duesseldorf-regbez",
+      "reviewed": 10,
+      "linked": 0,
+      "held": 10,
+      "graphs": [
+        {
+          "graph": "recover-duesseldorf",
+          "targets": 10,
+          "linked": 0,
+          "audit": {
+            "target_cities": 10,
+            "attempted_pairs": 6,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "4d8d33fe57bac60ad0ac878e1b554428af9a77cbf2ace232ac55fe7485191bb5"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "greater-london",
+      "reviewed": 18,
+      "linked": 15,
+      "held": 3,
+      "graphs": [
+        {
+          "graph": "greater-london",
+          "targets": 18,
+          "linked": 15,
+          "audit": {
+            "target_cities": 18,
+            "attempted_pairs": 34,
+            "newly_linked_targets": 15,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "db451eb3ab4b97d467d74218e9201402d6e919dfd49d42bcc2feb984299b510d"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "greater-manchester",
+      "reviewed": 5,
+      "linked": 4,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "greater-manchester",
+          "targets": 5,
+          "linked": 4,
+          "audit": {
+            "target_cities": 5,
+            "attempted_pairs": 13,
+            "newly_linked_targets": 4,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "72c04bf4056952abedd595af41ee8a8077c27f59d3535cd1637ec4b3edb0585b"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "greece",
+      "reviewed": 46,
+      "linked": 0,
+      "held": 46,
+      "graphs": [
+        {
+          "graph": "recover-greece",
+          "targets": 46,
+          "linked": 0,
+          "audit": {
+            "target_cities": 46,
+            "attempted_pairs": 54,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "b788be17cdcb4a9127679109af41822e1bb69ca8831a830fff5a6813630bf15e"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "hamburg",
+      "reviewed": 18,
+      "linked": 8,
+      "held": 10,
+      "graphs": [
+        {
+          "graph": "hamburg",
+          "targets": 18,
+          "linked": 8,
+          "audit": {
+            "target_cities": 18,
+            "attempted_pairs": 10,
+            "newly_linked_targets": 8,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "4da7c6360a13d491e17b6e9eb559fddc065989bef0ef0413cdb10f42f4e1a62c"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "hungary",
+      "reviewed": 11,
+      "linked": 1,
+      "held": 10,
+      "graphs": [
+        {
+          "graph": "recover-hungary",
+          "targets": 11,
+          "linked": 1,
+          "audit": {
+            "target_cities": 11,
+            "attempted_pairs": 37,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "89eff1abcd38c2c25ad8d5f035d491bf0e3e9384c9000e95378a6c2df3b79662"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "ile-de-france",
+      "reviewed": 17,
+      "linked": 0,
+      "held": 17,
+      "graphs": [
+        {
+          "graph": "recover-ile-de-france",
+          "targets": 17,
+          "linked": 0,
+          "audit": {
+            "target_cities": 17,
+            "attempted_pairs": 129,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "3a23bac50d34b48bf258429a70b4f38148e2c997f6f412d27456850ed3cb7d02"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "isole",
+      "reviewed": 13,
+      "linked": 7,
+      "held": 6,
+      "graphs": [
+        {
+          "graph": "isole",
+          "targets": 13,
+          "linked": 7,
+          "audit": {
+            "target_cities": 13,
+            "attempted_pairs": 25,
+            "newly_linked_targets": 7,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "87fed188a5ee1740d8724041fd65e8c9fa75ad196b0473229117e964c635f0e2"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "karlsruhe-regbez",
+      "reviewed": 22,
+      "linked": 2,
+      "held": 20,
+      "graphs": [
+        {
+          "graph": "karlsruhe-regbez",
+          "targets": 22,
+          "linked": 2,
+          "audit": {
+            "target_cities": 22,
+            "attempted_pairs": 2,
+            "newly_linked_targets": 2,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "a14f7a42148311c35f5d29d3c041f20305b7e96e27e14055dc5b10818a7fd328"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "koeln-regbez",
+      "reviewed": 16,
+      "linked": 0,
+      "held": 16,
+      "graphs": [
+        {
+          "graph": "recover-koeln",
+          "targets": 16,
+          "linked": 0,
+          "audit": {
+            "target_cities": 16,
+            "attempted_pairs": 27,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "697fc08a88c89a59cb9bba9071604b874c8da9f98946391d1946b89abe22c274"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "kosovo",
+      "reviewed": 4,
+      "linked": 4,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "kosovo",
+          "targets": 4,
+          "linked": 4,
+          "audit": {
+            "target_cities": 4,
+            "attempted_pairs": 4,
+            "newly_linked_targets": 4,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "4257d77c34b1f0a4f00f9b0bc8b5acc5674cf6a67af86caf259668a507af09f6"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "liechtenstein",
+      "reviewed": 1,
+      "linked": 0,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "liechtenstein",
+          "targets": 1,
+          "linked": 0,
+          "audit": {
+            "target_cities": 1,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "401eada0a1bb474172a2e7ccec3af1bc750c825046013d203e84bbe92003cc6d"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "macedonia",
+      "reviewed": 2,
+      "linked": 0,
+      "held": 2,
+      "graphs": [
+        {
+          "graph": "north-macedonia",
+          "targets": 2,
+          "linked": 0,
+          "audit": {
+            "target_cities": 2,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "91f4a7d89d397c3b5fe473c6a7a5990f6663f434fb1fb4ab57c6baa1dda8b2ac"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "madrid",
+      "reviewed": 11,
+      "linked": 9,
+      "held": 2,
+      "graphs": [
+        {
+          "graph": "madrid",
+          "targets": 11,
+          "linked": 9,
+          "audit": {
+            "target_cities": 11,
+            "attempted_pairs": 26,
+            "newly_linked_targets": 9,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "458d9a347051bd02c768f5a3b7f227ce8794cb7304a429e12883f71289778db2"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "montenegro",
+      "reviewed": 2,
+      "linked": 0,
+      "held": 2,
+      "graphs": [
+        {
+          "graph": "montenegro",
+          "targets": 2,
+          "linked": 0,
+          "audit": {
+            "target_cities": 2,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "e110fd9028a82848a16c6638eeb8930e3c77f4efc8728017ad5a2e1d24ee46e9"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "muenster-regbez",
+      "reviewed": 18,
+      "linked": 6,
+      "held": 12,
+      "graphs": [
+        {
+          "graph": "muenster-regbez",
+          "targets": 18,
+          "linked": 6,
+          "audit": {
+            "target_cities": 18,
+            "attempted_pairs": 18,
+            "newly_linked_targets": 6,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "34a794ff8efa2b206940ab5c04da3bd587b3112d6b0c311ed9ca5acd0a30cec9"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "murcia",
+      "reviewed": 2,
+      "linked": 2,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "murcia",
+          "targets": 2,
+          "linked": 2,
+          "audit": {
+            "target_cities": 2,
+            "attempted_pairs": 4,
+            "newly_linked_targets": 2,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "cf440abf70e8980d9230b430105723d4586c30c01d036af4a789181cd941cb35"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "nord-ovest",
+      "reviewed": 34,
+      "linked": 20,
+      "held": 14,
+      "graphs": [
+        {
+          "graph": "nord-ovest-west",
+          "targets": 34,
+          "linked": 18,
+          "audit": {
+            "target_cities": 34,
+            "attempted_pairs": 58,
+            "newly_linked_targets": 18,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "6029deec471804d5ad1432c65c3804c2c55bf388f8c3cb1d7f93c22569a6c834"
+        },
+        {
+          "graph": "nord-ovest-east",
+          "targets": 16,
+          "linked": 2,
+          "audit": {
+            "target_cities": 16,
+            "attempted_pairs": 35,
+            "newly_linked_targets": 2,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "6029deec471804d5ad1432c65c3804c2c55bf388f8c3cb1d7f93c22569a6c834"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "north-caucasus-fed-district",
+      "reviewed": 3,
+      "linked": 0,
+      "held": 3,
+      "graphs": [
+        {
+          "graph": "north-caucasus-fed-district",
+          "targets": 3,
+          "linked": 0,
+          "audit": {
+            "target_cities": 3,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "7859ced12a69495b06406329e74dd3f727d96b193061d1bb5f28884dd8e6ce84"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "pais-vasco",
+      "reviewed": 13,
+      "linked": 4,
+      "held": 9,
+      "graphs": [
+        {
+          "graph": "basque-country",
+          "targets": 13,
+          "linked": 4,
+          "audit": {
+            "target_cities": 13,
+            "attempted_pairs": 7,
+            "newly_linked_targets": 4,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "c65c282dfeddc9e01a71623578f6f8a51b66a19e7c031e1b7c768efaea0fb626"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "portugal",
+      "reviewed": 12,
+      "linked": 0,
+      "held": 12,
+      "graphs": [
+        {
+          "graph": "recover-portugal",
+          "targets": 12,
+          "linked": 0,
+          "audit": {
+            "target_cities": 12,
+            "attempted_pairs": 57,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "18f5ea0ba1cba37fa4ab09d20f0fd4cd8783950d84ce9d956a3e48ebf587acec"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "romania",
+      "reviewed": 7,
+      "linked": 5,
+      "held": 2,
+      "graphs": [
+        {
+          "graph": "romania",
+          "targets": 7,
+          "linked": 5,
+          "audit": {
+            "target_cities": 7,
+            "attempted_pairs": 10,
+            "newly_linked_targets": 5,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "798a0d678b5ab1aa5f30d39d962fff213302188a24d70e3962e561dac1efb13b"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "saarland",
+      "reviewed": 7,
+      "linked": 3,
+      "held": 4,
+      "graphs": [
+        {
+          "graph": "saarland",
+          "targets": 7,
+          "linked": 3,
+          "audit": {
+            "target_cities": 7,
+            "attempted_pairs": 24,
+            "newly_linked_targets": 3,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "6e9a5536784f839c7ecf2d5da512638e6dedd6ca5866a1409146b26ee2799dbf"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "serbia",
+      "reviewed": 5,
+      "linked": 4,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "serbia",
+          "targets": 5,
+          "linked": 4,
+          "audit": {
+            "target_cities": 5,
+            "attempted_pairs": 14,
+            "newly_linked_targets": 4,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "a1baace07652e5e83bc09df3a415c58c6a58bc612ce3b6b55923859694a6841e"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "slaskie",
+      "reviewed": 20,
+      "linked": 0,
+      "held": 20,
+      "graphs": [
+        {
+          "graph": "recover-slaskie",
+          "targets": 20,
+          "linked": 0,
+          "audit": {
+            "target_cities": 20,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "fa58345ef4767a382efd3213cdfd958c73cbb6b83eef9880915e1037cf88adc0"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "south-fed-district",
+      "reviewed": 7,
+      "linked": 4,
+      "held": 3,
+      "graphs": [
+        {
+          "graph": "south-fed-district",
+          "targets": 7,
+          "linked": 4,
+          "audit": {
+            "target_cities": 7,
+            "attempted_pairs": 11,
+            "newly_linked_targets": 4,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "284feeea8a4b948b5c49a4aacac2918f296c9ecec6601709350beb20ec0667d5"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "stuttgart-regbez",
+      "reviewed": 30,
+      "linked": 1,
+      "held": 29,
+      "graphs": [
+        {
+          "graph": "recover-stuttgart-regbez",
+          "targets": 30,
+          "linked": 1,
+          "audit": {
+            "target_cities": 30,
+            "attempted_pairs": 17,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "816b95108c6683c587c2b7f61c4377e0186c4e90833fd522fd2b3a4ae1840228"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "sud",
+      "reviewed": 27,
+      "linked": 13,
+      "held": 14,
+      "graphs": [
+        {
+          "graph": "sud",
+          "targets": 27,
+          "linked": 13,
+          "audit": {
+            "target_cities": 27,
+            "attempted_pairs": 64,
+            "newly_linked_targets": 13,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "7bfe21963ded01c547b4517ecee68bd736c925e212a9a62e8e13ecd09bd4600d"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "turkey",
+      "reviewed": 18,
+      "linked": 11,
+      "held": 7,
+      "graphs": [
+        {
+          "graph": "turkey-east",
+          "targets": 18,
+          "linked": 1,
+          "audit": {
+            "target_cities": 18,
+            "attempted_pairs": 17,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "30df0fc62e1ac0e3323f6dcd1d991897f230405a6a9b1afee1238f3e821791e5"
+        },
+        {
+          "graph": "turkey-west",
+          "targets": 17,
+          "linked": 10,
+          "audit": {
+            "target_cities": 17,
+            "attempted_pairs": 38,
+            "newly_linked_targets": 10,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "30df0fc62e1ac0e3323f6dcd1d991897f230405a6a9b1afee1238f3e821791e5"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "valencia",
+      "reviewed": 7,
+      "linked": 4,
+      "held": 3,
+      "graphs": [
+        {
+          "graph": "valencia",
+          "targets": 7,
+          "linked": 4,
+          "audit": {
+            "target_cities": 7,
+            "attempted_pairs": 13,
+            "newly_linked_targets": 4,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "41970998e8380704f95302d8914770cc06c9fa0b737ce072ed07dbba367d0c78"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "wales",
+      "reviewed": 4,
+      "linked": 4,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "wales",
+          "targets": 4,
+          "linked": 4,
+          "audit": {
+            "target_cities": 4,
+            "attempted_pairs": 7,
+            "newly_linked_targets": 4,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "9873e8bf95c0488368c3702324d6814a0d51bb9b391fa018410172ccca6c1677"
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "zuid-holland",
+      "reviewed": 12,
+      "linked": 0,
+      "held": 12,
+      "graphs": [
+        {
+          "graph": "recover-zuid-holland",
+          "targets": 12,
+          "linked": 0,
+          "audit": {
+            "target_cities": 12,
+            "attempted_pairs": 54,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "3cd2feada2c6db1a0c15ad3ba9978b5e9d51f49dcebcffb4a50c9f1fce1358e6"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "mexico",
+      "reviewed": 4,
+      "linked": 1,
+      "held": 3,
+      "graphs": [
+        {
+          "graph": "mexico-north",
+          "targets": 4,
+          "linked": 1,
+          "audit": {
+            "target_cities": 4,
+            "attempted_pairs": 19,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "66c8425b5166beae23ee210a7e771635fb43ec228d53cd9bbc99efb778738181"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "norcal",
+      "reviewed": 49,
+      "linked": 33,
+      "held": 16,
+      "graphs": [
+        {
+          "graph": "norcal-north",
+          "targets": 49,
+          "linked": 28,
+          "audit": {
+            "target_cities": 49,
+            "attempted_pairs": 166,
+            "newly_linked_targets": 28,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "98b1bb0222216370428c54ce187b2a9864ac0957c968724924622376f057b900"
+        },
+        {
+          "graph": "norcal-south",
+          "targets": 21,
+          "linked": 5,
+          "audit": {
+            "target_cities": 21,
+            "attempted_pairs": 113,
+            "newly_linked_targets": 5,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "98b1bb0222216370428c54ce187b2a9864ac0957c968724924622376f057b900"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "nova-scotia",
+      "reviewed": 8,
+      "linked": 0,
+      "held": 8,
+      "graphs": [
+        {
+          "graph": "nova-scotia",
+          "targets": 8,
+          "linked": 0,
+          "audit": {
+            "target_cities": 8,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "89c48362c7aca3257fa1638a441bb38111e31420ff83ed5593b49534bebd311b"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "okanagan-admreg",
+      "reviewed": 2,
+      "linked": 1,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "okanagan-admreg",
+          "targets": 2,
+          "linked": 1,
+          "audit": {
+            "target_cities": 2,
+            "attempted_pairs": 5,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "e486de76bf57b5d5ca25d91ae00e81620c6c9f9ddff3db8d60268e66196d0f01"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "prince-edward-island",
+      "reviewed": 1,
+      "linked": 0,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "pei",
+          "targets": 1,
+          "linked": 0,
+          "audit": {
+            "target_cities": 1,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "4791c00e92045b7951717236895cf2733cbfdb769cc2b9884bd216f853855bc7"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "socal",
+      "reviewed": 74,
+      "linked": 59,
+      "held": 15,
+      "graphs": [
+        {
+          "graph": "socal-west",
+          "targets": 74,
+          "linked": 50,
+          "audit": {
+            "target_cities": 74,
+            "attempted_pairs": 147,
+            "newly_linked_targets": 50,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "a22c5ccaeb3f1f0e89fde3e0890c66f55350eb018032f988d31d9e9100dce978"
+        },
+        {
+          "graph": "socal-east-north",
+          "targets": 24,
+          "linked": 6,
+          "audit": {
+            "target_cities": 24,
+            "attempted_pairs": 71,
+            "newly_linked_targets": 6,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "a22c5ccaeb3f1f0e89fde3e0890c66f55350eb018032f988d31d9e9100dce978"
+        },
+        {
+          "graph": "socal-east-south",
+          "targets": 18,
+          "linked": 3,
+          "audit": {
+            "target_cities": 18,
+            "attempted_pairs": 23,
+            "newly_linked_targets": 3,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "a22c5ccaeb3f1f0e89fde3e0890c66f55350eb018032f988d31d9e9100dce978"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "southcoast-admreg",
+      "reviewed": 34,
+      "linked": 22,
+      "held": 12,
+      "graphs": [
+        {
+          "graph": "southcoast-admreg",
+          "targets": 34,
+          "linked": 22,
+          "audit": {
+            "target_cities": 34,
+            "attempted_pairs": 57,
+            "newly_linked_targets": 22,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "cff176159db5fa727dd06b3468b6e906d4721b85e0e2c2dce1cf20a1541c3bb2"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/alabama",
+      "reviewed": 1,
+      "linked": 1,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "us-alabama",
+          "targets": 1,
+          "linked": 1,
+          "audit": {
+            "target_cities": 1,
+            "attempted_pairs": 1,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "8789f9b4d74647c6e3079bfc86958359b49f1ee3112df359978718c4e4b74071"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/arkansas",
+      "reviewed": 1,
+      "linked": 1,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "us-arkansas",
+          "targets": 1,
+          "linked": 1,
+          "audit": {
+            "target_cities": 1,
+            "attempted_pairs": 1,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "bb31f35635815386fa9d74dae322e5f4847ef36dfff4632564dd36cdfab3777a"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/connecticut",
+      "reviewed": 9,
+      "linked": 5,
+      "held": 4,
+      "graphs": [
+        {
+          "graph": "connecticut",
+          "targets": 9,
+          "linked": 5,
+          "audit": {
+            "target_cities": 9,
+            "attempted_pairs": 17,
+            "newly_linked_targets": 5,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "ee7b68b3990fe27279495cb820826c25a2c0c894443481d744caba960a86eaae"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/district-of-columbia",
+      "reviewed": 3,
+      "linked": 3,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "us-district-of-columbia",
+          "targets": 3,
+          "linked": 3,
+          "audit": {
+            "target_cities": 3,
+            "attempted_pairs": 4,
+            "newly_linked_targets": 3,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "f24d32efaf1309903894edccedaa6a19c854ded094b89efd1538f4124ce2d1ad"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/florida",
+      "reviewed": 56,
+      "linked": 38,
+      "held": 18,
+      "graphs": [
+        {
+          "graph": "us-florida-north",
+          "targets": 56,
+          "linked": 14,
+          "audit": {
+            "target_cities": 56,
+            "attempted_pairs": 33,
+            "newly_linked_targets": 14,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "3c4941b27602995c9b02bb27eb4fd85324285484c683d50c0931f49202e56569"
+        },
+        {
+          "graph": "us-florida-south",
+          "targets": 42,
+          "linked": 24,
+          "audit": {
+            "target_cities": 42,
+            "attempted_pairs": 91,
+            "newly_linked_targets": 24,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "3c4941b27602995c9b02bb27eb4fd85324285484c683d50c0931f49202e56569"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/illinois",
+      "reviewed": 15,
+      "linked": 14,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "us-illinois",
+          "targets": 15,
+          "linked": 14,
+          "audit": {
+            "target_cities": 15,
+            "attempted_pairs": 24,
+            "newly_linked_targets": 14,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "8b156564538d754d2640fafe26840e0fdb03ae862b53a797cace196da0afd0fa"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/indiana",
+      "reviewed": 1,
+      "linked": 1,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "us-indiana",
+          "targets": 1,
+          "linked": 1,
+          "audit": {
+            "target_cities": 1,
+            "attempted_pairs": 1,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "5e89ff947d0610c37fc66ef5649eb22a0ac6bcbc6e408ba456a2b5161454ee25"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/kansas",
+      "reviewed": 2,
+      "linked": 2,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "us-kansas",
+          "targets": 2,
+          "linked": 2,
+          "audit": {
+            "target_cities": 2,
+            "attempted_pairs": 4,
+            "newly_linked_targets": 2,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "15895880ae11df44c740d9e5af6fbdfebd6ec12659a72e8aa7bb0ffaa6aac8c7"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/maryland",
+      "reviewed": 14,
+      "linked": 13,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "maryland",
+          "targets": 14,
+          "linked": 13,
+          "audit": {
+            "target_cities": 14,
+            "attempted_pairs": 23,
+            "newly_linked_targets": 13,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "004cbf60813cfaf443ba3ff6893972719836c0db430e158fefa1d6da8c64c7cc"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/massachusetts",
+      "reviewed": 5,
+      "linked": 4,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "us-massachusetts",
+          "targets": 5,
+          "linked": 4,
+          "audit": {
+            "target_cities": 5,
+            "attempted_pairs": 17,
+            "newly_linked_targets": 4,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "d87de30cf5c6ba85108b1a0daa0691586f989d59fda16f0e4b4581e90393d1fc"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/michigan",
+      "reviewed": 3,
+      "linked": 2,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "us-michigan",
+          "targets": 3,
+          "linked": 2,
+          "audit": {
+            "target_cities": 3,
+            "attempted_pairs": 2,
+            "newly_linked_targets": 2,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "ab07a3f36c386d947e2d85f1078303f896a547f306d4483d2f13f48d5c71a711"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/minnesota",
+      "reviewed": 3,
+      "linked": 3,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "us-minnesota",
+          "targets": 3,
+          "linked": 3,
+          "audit": {
+            "target_cities": 3,
+            "attempted_pairs": 4,
+            "newly_linked_targets": 3,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "458bbfde2f5a1144b452a6d1722d29007db03c8adb266efffd65af9ba4cd44b8"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/missouri",
+      "reviewed": 1,
+      "linked": 1,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "us-missouri",
+          "targets": 1,
+          "linked": 1,
+          "audit": {
+            "target_cities": 1,
+            "attempted_pairs": 1,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "9936f99d6ff4d5d0f33b25bc7b61f8f324f8821b3a2a7b8c627cbc44e4c5d782"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/nevada",
+      "reviewed": 3,
+      "linked": 2,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "nevada",
+          "targets": 3,
+          "linked": 2,
+          "audit": {
+            "target_cities": 3,
+            "attempted_pairs": 11,
+            "newly_linked_targets": 2,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "19c154d6c5b2f14bb298b436cb2d9fd96de4ac98e30d675490df77e4cbee7c6f"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/new-jersey",
+      "reviewed": 33,
+      "linked": 0,
+      "held": 33,
+      "graphs": [
+        {
+          "graph": "recover-new-jersey",
+          "targets": 33,
+          "linked": 0,
+          "audit": {
+            "target_cities": 33,
+            "attempted_pairs": 93,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "b95a3be9242d3c4ce4e101aa756c998457ad56997f9f52fcce4b4dc4dc32ecda"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/new-mexico",
+      "reviewed": 3,
+      "linked": 2,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "new-mexico",
+          "targets": 3,
+          "linked": 2,
+          "audit": {
+            "target_cities": 3,
+            "attempted_pairs": 11,
+            "newly_linked_targets": 2,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "18ec5017f882ea5684950934c9e73961f5025007714923d3bcf89a6c4e8aa8a0"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/new-york",
+      "reviewed": 20,
+      "linked": 1,
+      "held": 19,
+      "graphs": [
+        {
+          "graph": "recover-us-new-york",
+          "targets": 20,
+          "linked": 1,
+          "audit": {
+            "target_cities": 20,
+            "attempted_pairs": 64,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "9a49219c1d3865086caa501ae53aecd6d1347db85d54f596650d3305e4c062cf"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/ohio",
+      "reviewed": 4,
+      "linked": 4,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "us-ohio",
+          "targets": 4,
+          "linked": 4,
+          "audit": {
+            "target_cities": 4,
+            "attempted_pairs": 4,
+            "newly_linked_targets": 4,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "bd6e5559ca7eb3f9412d7b2a8e445134e682f359905d98ca5bede909609a41a9"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/south-carolina",
+      "reviewed": 3,
+      "linked": 0,
+      "held": 3,
+      "graphs": [
+        {
+          "graph": "us-south-carolina",
+          "targets": 3,
+          "linked": 0,
+          "audit": {
+            "target_cities": 3,
+            "attempted_pairs": 9,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "a036538a7dd503d61d99c876ac89eae5467dc64c1b6d15ab20909af63dfd2bd1"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/south-dakota",
+      "reviewed": 1,
+      "linked": 0,
+      "held": 1,
+      "graphs": [
+        {
+          "graph": "south-dakota",
+          "targets": 1,
+          "linked": 0,
+          "audit": {
+            "target_cities": 1,
+            "attempted_pairs": 0,
+            "newly_linked_targets": 0,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "b401426c70a001514d8778b3d0b645e88948101341bc8e304578036ded53095f"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/tennessee",
+      "reviewed": 2,
+      "linked": 2,
+      "held": 0,
+      "graphs": [
+        {
+          "graph": "us-tennessee",
+          "targets": 2,
+          "linked": 2,
+          "audit": {
+            "target_cities": 2,
+            "attempted_pairs": 2,
+            "newly_linked_targets": 2,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "fd681c3bbf3c444f09c8387016ae9852c536b416371abbac6608ac42907e3b04"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/texas",
+      "reviewed": 24,
+      "linked": 14,
+      "held": 10,
+      "graphs": [
+        {
+          "graph": "texas-west-north",
+          "targets": 24,
+          "linked": 8,
+          "audit": {
+            "target_cities": 24,
+            "attempted_pairs": 78,
+            "newly_linked_targets": 8,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "5cf75ad9657e137c1eeb6fa33f8e7f34213e7dcde5f0b2a795f22fd74901a0b1"
+        },
+        {
+          "graph": "texas-east-south",
+          "targets": 16,
+          "linked": 1,
+          "audit": {
+            "target_cities": 16,
+            "attempted_pairs": 1,
+            "newly_linked_targets": 1,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "5cf75ad9657e137c1eeb6fa33f8e7f34213e7dcde5f0b2a795f22fd74901a0b1"
+        },
+        {
+          "graph": "texas-east-north",
+          "targets": 15,
+          "linked": 3,
+          "audit": {
+            "target_cities": 15,
+            "attempted_pairs": 49,
+            "newly_linked_targets": 3,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "5cf75ad9657e137c1eeb6fa33f8e7f34213e7dcde5f0b2a795f22fd74901a0b1"
+        },
+        {
+          "graph": "texas-west-south",
+          "targets": 12,
+          "linked": 2,
+          "audit": {
+            "target_cities": 12,
+            "attempted_pairs": 17,
+            "newly_linked_targets": 2,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "5cf75ad9657e137c1eeb6fa33f8e7f34213e7dcde5f0b2a795f22fd74901a0b1"
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/washington",
+      "reviewed": 15,
+      "linked": 5,
+      "held": 10,
+      "graphs": [
+        {
+          "graph": "us-washington",
+          "targets": 15,
+          "linked": 5,
+          "audit": {
+            "target_cities": 15,
+            "attempted_pairs": 50,
+            "newly_linked_targets": 5,
+            "required_connector_way_count": 0,
+            "anchor_radius_m": 2500,
+            "max_route_m": 150000,
+            "candidate_only": true
+          },
+          "source_sha256": "9d41f85eb1471a19d0d915fdad5309cc0ecfa614533f7f9da6f428d374b104f1"
+        }
+      ]
+    }
+  ],
+  "new_download_bytes": 0,
+  "deleted_cached_sources": 0,
+  "available_workspace_bytes_at_packaging": 923901952,
+  "offline_tests": 40,
+  "isolated_backend_tests": 21,
+  "private_browser_map_acceptance": "passed",
+  "map_preview_uses_synthetic_fixtures": true,
+  "map_page_present_in_review_branch": true,
+  "map_page_in_main_at_start": false,
+  "windows_localhost_installed": false
+}

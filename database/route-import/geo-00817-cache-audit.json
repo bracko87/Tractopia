@@ -1,0 +1,611 @@
+{
+  "status": "verified-cache-reclamation",
+  "library_baseline": "libfile_b26587566b3c8191bdc538d1e69ff48b",
+  "baseline_pack_count": 126,
+  "baseline_sha256": "ef1d27e04b4cb85055614665c63d82fe4f1f419c54ae6ef10f37e2bb7755e4b5",
+  "items": [
+    {
+      "path": "geo00816/sources/arnsberg-regbez.osm.pbf",
+      "source": "arnsberg-regbez",
+      "sha256": "2adc9800bb83f99e00a02f91368951f037b98037cf54b49b01d6540be978aba5",
+      "bytes": 195774457,
+      "pending": 35,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00816/graphs/arnsberg-regbez-candidates.json",
+          "sha256": "911079153273765c08fc40574788ca4f06d42aefa5c4f725cb3db5e852127432"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00816/sources/greater-manchester.osm.pbf",
+      "source": "greater-manchester",
+      "sha256": "72c04bf4056952abedd595af41ee8a8077c27f59d3535cd1637ec4b3edb0585b",
+      "bytes": 52583071,
+      "pending": 5,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00816/graphs/greater-manchester-candidates.json",
+          "sha256": "2e5b6e3a45847fb72965a15d68e98ba05d4c9e5cc6ff6235da115652a30ed412"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00816/sources/nord-ovest.osm.pbf",
+      "source": "nord-ovest",
+      "sha256": "6029deec471804d5ad1432c65c3804c2c55bf388f8c3cb1d7f93c22569a6c834",
+      "bytes": 598923236,
+      "pending": 34,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00816/graphs/nord-ovest-east-candidates.json",
+          "sha256": "43f21d601a70800cdf96ab3920b70209162fc1e4e4d0b94fc36cea7f7d0b249f"
+        },
+        {
+          "path": "geo00816/graphs/nord-ovest-west-candidates.json",
+          "sha256": "3d675d427ef2bf56040a9fa74ead5b61f59ac8eaee6e39d44e0cf615887f0217"
+        }
+      ],
+      "retained_pack_count": 2,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00816/sources/portugal.osm.pbf",
+      "source": "portugal",
+      "sha256": "18f5ea0ba1cba37fa4ab09d20f0fd4cd8783950d84ce9d956a3e48ebf587acec",
+      "bytes": 432411220,
+      "pending": 26,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00816/graphs/portugal-candidates.json",
+          "sha256": "ee4ad90fb0fe3ce14a231c8d1d3fac420708233c8402cfe7956c0a729241fbd3"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00816/sources/sud.osm.pbf",
+      "source": "sud",
+      "sha256": "7bfe21963ded01c547b4517ecee68bd736c925e212a9a62e8e13ecd09bd4600d",
+      "bytes": 428178325,
+      "pending": 27,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00816/graphs/sud-candidates.json",
+          "sha256": "7414b6df98108bd0c3e52cdb0a391918e138fe0ead7dbd117b7893c5c8cec0bc"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00816/sources/us-district-of-columbia.osm.pbf",
+      "source": "us/district-of-columbia",
+      "sha256": "f24d32efaf1309903894edccedaa6a19c854ded094b89efd1538f4124ce2d1ad",
+      "bytes": 21156437,
+      "pending": 3,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00816/graphs/us-district-of-columbia-candidates.json",
+          "sha256": "7aa4bec92afbde7b5ce09cefe470c18cd1f10d1f99ff637800d6ef0cc8a416e5"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00816/sources/us-indiana.osm.pbf",
+      "source": "us/indiana",
+      "sha256": "5e89ff947d0610c37fc66ef5649eb22a0ac6bcbc6e408ba456a2b5161454ee25",
+      "bytes": 205437615,
+      "pending": 1,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00816/graphs/us-indiana-candidates.json",
+          "sha256": "9927aa4d4f2c433635d8a3f8ea782d46f68c49452883a7d84be054404c34a46e"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00816/sources/us-michigan.osm.pbf",
+      "source": "us/michigan",
+      "sha256": "ab07a3f36c386d947e2d85f1078303f896a547f306d4483d2f13f48d5c71a711",
+      "bytes": 321168658,
+      "pending": 3,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00816/graphs/us-michigan-candidates.json",
+          "sha256": "035d72bee4869861f9c998ab067fbd2686a58926c5c1e5f453bba64b41dd9641"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00816/sources/us-minnesota.osm.pbf",
+      "source": "us/minnesota",
+      "sha256": "458bbfde2f5a1144b452a6d1722d29007db03c8adb266efffd65af9ba4cd44b8",
+      "bytes": 296655193,
+      "pending": 3,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00816/graphs/us-minnesota-candidates.json",
+          "sha256": "e3fe6ba889c3a28ece80ed187db5e6707c25e9f178c9632f4594e8c9313ac4bb"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00816/sources/us-washington.osm.pbf",
+      "source": "us/washington",
+      "sha256": "9d41f85eb1471a19d0d915fdad5309cc0ecfa614533f7f9da6f428d374b104f1",
+      "bytes": 367952414,
+      "pending": 15,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00816/graphs/us-washington-candidates.json",
+          "sha256": "87cb23423eda9fbf16cbad196b6721b6adde9de6578eb4d3f87149ea995e4956"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/basque-country.osm.pbf",
+      "source": "pais-vasco",
+      "sha256": "c65c282dfeddc9e01a71623578f6f8a51b66a19e7c031e1b7c768efaea0fb626",
+      "bytes": 69950723,
+      "pending": 13,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/basque-country-candidates.json",
+          "sha256": "377923a57a1c7d590a52f5c147962a9d0d13b0f2682e688bf58644665a467a2c"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/berlin.osm.pbf",
+      "source": "berlin",
+      "sha256": "1fe542bda3de199116cf3ba7473e45f39336aeefec1fd1b649d9b92a7c714ce9",
+      "bytes": 100672978,
+      "pending": 28,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/berlin-candidates.json",
+          "sha256": "936caa45079de75144361750eaee4badbbb7fc9a9770a37f00b5fdfbb559fe1d"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/cyprus.osm.pbf",
+      "source": "cyprus",
+      "sha256": "c71650df27cab383e5b04c97f01b5a4efe52518c030db895b916aeaa76c2bc57",
+      "bytes": 38129375,
+      "pending": 11,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/cyprus-candidates.json",
+          "sha256": "b29c445ac1f21d67a74650862b381ccd7423591dfe2bcd0e511da270cc634469"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/duesseldorf.osm.pbf",
+      "source": "duesseldorf-regbez",
+      "sha256": "4d8d33fe57bac60ad0ac878e1b554428af9a77cbf2ace232ac55fe7485191bb5",
+      "bytes": 218469130,
+      "pending": 29,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/duesseldorf-candidates.json",
+          "sha256": "48d4fe4ab87eb27f08ff437118cbda837b6851b86841dd08c52201af9d344beb"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/koeln.osm.pbf",
+      "source": "koeln-regbez",
+      "sha256": "697fc08a88c89a59cb9bba9071604b874c8da9f98946391d1946b89abe22c274",
+      "bytes": 226112157,
+      "pending": 32,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/koeln-candidates.json",
+          "sha256": "fb9ccedc2ef36168c55ae5b6250b7c4fd4dd9d44536a83503f6ad7b7d68c547e"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/madrid.osm.pbf",
+      "source": "madrid",
+      "sha256": "458d9a347051bd02c768f5a3b7f227ce8794cb7304a429e12883f71289778db2",
+      "bytes": 86455338,
+      "pending": 11,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/madrid-candidates.json",
+          "sha256": "274433aecb25d6cec73f9183b7e0a2dceea39ddd0065769d5feadcb19366569c"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/maine.osm.pbf",
+      "source": "us/maine",
+      "sha256": "ab2cd84080c7e1e5669be0e0d269d9325a31dbd0969e8d6643b44d24f5c13073",
+      "bytes": 91572798,
+      "pending": 0,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/maine-candidates.json",
+          "sha256": "c87e9aebc673058190841d35dbedb11051dd6f19883a87946ca198b9be25e9e4"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/malta.osm.pbf",
+      "source": "malta",
+      "sha256": "7034d6b5076e1d5774e54277ba2aa9e71e6d4f90077833993fc6349789daa9ac",
+      "bytes": 9103502,
+      "pending": 0,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/malta-candidates.json",
+          "sha256": "3f6189f63e28bef612c6e25c6c650f49c0614b42739cf779966ef794d01ac664"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/maryland.osm.pbf",
+      "source": "us/maryland",
+      "sha256": "004cbf60813cfaf443ba3ff6893972719836c0db430e158fefa1d6da8c64c7cc",
+      "bytes": 218649964,
+      "pending": 14,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/maryland-candidates.json",
+          "sha256": "da09edfa4ae8692c747d992f683029f029601c2c5fd6dbb067925f0d1a37322d"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/moldova.osm.pbf",
+      "source": "moldova",
+      "sha256": "d204835b575a98355d3aa312032de29f37588ced41c1592520d3a129120bba7d",
+      "bytes": 101862193,
+      "pending": 0,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/moldova-candidates.json",
+          "sha256": "8a4cec0647e0f9a0f9afeaa3cd49d7541ca3880f1f384cfa666b092d94a2755e"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/murcia.osm.pbf",
+      "source": "murcia",
+      "sha256": "cf440abf70e8980d9230b430105723d4586c30c01d036af4a789181cd941cb35",
+      "bytes": 35556114,
+      "pending": 2,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/murcia-candidates.json",
+          "sha256": "7f870b67ce7ba40cc2bf722f49ea809c10232544744d63cc42066bd8bf033c45"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/nevada.osm.pbf",
+      "source": "us/nevada",
+      "sha256": "19c154d6c5b2f14bb298b436cb2d9fd96de4ac98e30d675490df77e4cbee7c6f",
+      "bytes": 124714384,
+      "pending": 3,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/nevada-candidates.json",
+          "sha256": "7164d26f55256fe934bb14bc25284d22b35742cddeedde2c252588df215caf6f"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/new-hampshire.osm.pbf",
+      "source": "us/new-hampshire",
+      "sha256": "d41dc0a75c80b9c7a103d27d2811b7deef2bca3144709f5b452be0021e32938f",
+      "bytes": 73693993,
+      "pending": 0,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/new-hampshire-candidates.json",
+          "sha256": "06dfa8c2e17ab818b119290fb54e103698e5cfaf7fd16239ae0e7b01cc03a59d"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/new-mexico.osm.pbf",
+      "source": "us/new-mexico",
+      "sha256": "18ec5017f882ea5684950934c9e73961f5025007714923d3bcf89a6c4e8aa8a0",
+      "bytes": 137370019,
+      "pending": 3,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/new-mexico-candidates.json",
+          "sha256": "e5e35a9c5ec6c582a4cfe28891d33f05bb0cb8b344992e56356ed09f4d1f11ac"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/serbia.osm.pbf",
+      "source": "serbia",
+      "sha256": "a1baace07652e5e83bc09df3a415c58c6a58bc612ce3b6b55923859694a6841e",
+      "bytes": 245537614,
+      "pending": 5,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/serbia-candidates.json",
+          "sha256": "4c8b21847672c265d09f5339ad8d5fbcd4e3fdd75c3cb294f7faa85a98c61f98"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/south-dakota.osm.pbf",
+      "source": "us/south-dakota",
+      "sha256": "b401426c70a001514d8778b3d0b645e88948101341bc8e304578036ded53095f",
+      "bytes": 51578960,
+      "pending": 1,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/south-dakota-candidates.json",
+          "sha256": "821704d25310f30a9187736227950b9564db3c4f7647d0530993cbe5c08e5654"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/valencia.osm.pbf",
+      "source": "valencia",
+      "sha256": "41970998e8380704f95302d8914770cc06c9fa0b737ce072ed07dbba367d0c78",
+      "bytes": 142861490,
+      "pending": 7,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/valencia-candidates.json",
+          "sha256": "a9d7ba99f721f90b470f41650d4ff527fa65fdcb520d130cab87159c2b79f7f0"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00813/sources/vermont.osm.pbf",
+      "source": "us/vermont",
+      "sha256": "22667640237a44bebd8529589d6a569777bbf8132d7582c8e59ab41f3cfd66c1",
+      "bytes": 46580132,
+      "pending": 0,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00813/graphs/vermont-candidates.json",
+          "sha256": "90f02ae5f4d335d7551dbaed25b1ad20f8817fea1fbbe907e658530ca0b35050"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00812-actual/sources/albania.osm.pbf",
+      "source": "albania",
+      "sha256": "b212342f89aed82f9340930ead2026b530f069909125fba07c19283e9e6c767e",
+      "bytes": 54925925,
+      "pending": 4,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00812-actual/graphs/albania-candidates.json",
+          "sha256": "daef1f574892b0388655e5027a25db35180cbb926f7c4e06571b86787f25b6d3"
+        }
+      ],
+      "retained_pack_count": 2,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00812-actual/sources/bremen.osm.pbf",
+      "source": "bremen",
+      "sha256": "6b758aa994eddf21fa1e684053704869189fead53b3b63b70805a8ce71d97c09",
+      "bytes": 21342611,
+      "pending": 2,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00812-actual/graphs/bremen-candidates.json",
+          "sha256": "65068a3377baa01b50c2634a00ebb26d12c60350c86d0022fba6a32ccd5dbc30"
+        }
+      ],
+      "retained_pack_count": 2,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00812-actual/sources/connecticut.osm.pbf",
+      "source": "us/connecticut",
+      "sha256": "ee7b68b3990fe27279495cb820826c25a2c0c894443481d744caba960a86eaae",
+      "bytes": 218083251,
+      "pending": 9,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00812-actual/graphs/connecticut-candidates.json",
+          "sha256": "7325853330638d63e44945bb2ccea494356b88b44e638f2833b7e9938df8d3ae"
+        }
+      ],
+      "retained_pack_count": 1,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00812-actual/sources/delaware.osm.pbf",
+      "source": "us/delaware",
+      "sha256": "5e1541f4c0056252715664f2227aa90a070a18fc6b2784fd9b63e1290815d825",
+      "bytes": 22396408,
+      "pending": 0,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00812-actual/graphs/delaware-candidates.json",
+          "sha256": "993e1a3304d05c98a1fd02d1cfb83b2f2abdb0250ac186133f5e7b9720488621"
+        }
+      ],
+      "retained_pack_count": 2,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00812-actual/sources/kosovo.osm.pbf",
+      "source": "kosovo",
+      "sha256": "4257d77c34b1f0a4f00f9b0bc8b5acc5674cf6a67af86caf259668a507af09f6",
+      "bytes": 30979276,
+      "pending": 4,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00812-actual/graphs/kosovo-candidates.json",
+          "sha256": "1de22e5c3d29dcd28133dcf83a3ed2cc8ee3aa7b7722dbc10d61f391327bc2c3"
+        }
+      ],
+      "retained_pack_count": 2,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00812-actual/sources/luxembourg.osm.pbf",
+      "source": "luxembourg",
+      "sha256": "728b267e4ec0db7298b326ffac615ea2724c50a9aa51d6d5dca2e06321e3aca7",
+      "bytes": 48214021,
+      "pending": 0,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00812-actual/graphs/luxembourg-candidates.json",
+          "sha256": "65e824ed8597edee5642bb28e6ceccba6672df02c36cc5819aa0b7a5eb63a1d1"
+        }
+      ],
+      "retained_pack_count": 2,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    },
+    {
+      "path": "geo00812-actual/sources/north-macedonia.osm.pbf",
+      "source": "macedonia",
+      "sha256": "91f4a7d89d397c3b5fe473c6a7a5990f6663f434fb1fb4ab57c6baa1dda8b2ac",
+      "bytes": 30290314,
+      "pending": 2,
+      "unexamined": 0,
+      "retained_graphs": [
+        {
+          "path": "geo00812-actual/graphs/north-macedonia-candidates.json",
+          "sha256": "46c85d0491e323bbaf9cdf24994100251a6bb07e5489ce1dc05182e52d313d95"
+        }
+      ],
+      "retained_pack_count": 2,
+      "snapshot_retention": "parsed graph and candidate evidence only; raw snapshot may not be recoverable"
+    }
+  ],
+  "held": [
+    {
+      "source": "mexico-north",
+      "pending": 4,
+      "unexamined": 0,
+      "reason": "retain for follow-up, ambiguous source identity or cache budget"
+    },
+    {
+      "source": "montenegro",
+      "pending": 2,
+      "unexamined": 0,
+      "reason": "retain for follow-up, ambiguous source identity or cache budget"
+    },
+    {
+      "source": "new-brunswick",
+      "pending": 0,
+      "unexamined": 0,
+      "reason": "retain for follow-up, ambiguous source identity or cache budget"
+    },
+    {
+      "source": "new-jersey",
+      "pending": 48,
+      "unexamined": 0,
+      "reason": "retain for follow-up, ambiguous source identity or cache budget"
+    },
+    {
+      "source": "nova-scotia",
+      "pending": 8,
+      "unexamined": 0,
+      "reason": "retain for follow-up, ambiguous source identity or cache budget"
+    },
+    {
+      "source": "saarland",
+      "pending": 7,
+      "unexamined": 0,
+      "reason": "retain for follow-up, ambiguous source identity or cache budget"
+    }
+  ],
+  "reclaimed_bytes": 5365343296
+}

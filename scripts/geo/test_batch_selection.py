@@ -1,6 +1,6 @@
-import unittest
+import unittest, json, pathlib, tempfile
 from batch_selection import select_batches,MiB
-from seam_plan import choose_seams
+from seam_plan import choose_seams, junction_index
 def city(id,country,lon=0):
     return {"id":id,"country":country,"lon":lon,"lat":50}
 class PlannedBatchTest(unittest.TestCase):
@@ -20,6 +20,15 @@ class PlannedBatchTest(unittest.TestCase):
         d=select_batches(cat,plan,sizes,1000*MiB,2)
         self.assertEqual([x["world"] for x in d["selected"]],["na"])
         self.assertEqual(d["held"][0]["reason"],"unknown-or-oversized-source")
+    def test_streamed_junction_index_matches_full_graph(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p=pathlib.Path(tmp)/"graph.json"
+            # Nested lookalike key and multi-chunk prefix data must not confuse key decoding.
+            graph={"status":"candidate-only","world":"eu","audit":{"junctions":{"wrong":1},"padding":"x"*(4*1024*1024)},"junctions":{"1":[0,0],"2":[1,1]},"edges":["large output"*(500000)]}
+            p.write_text(json.dumps(graph));self.assertEqual(junction_index(p),("eu",{1,2}))
+            graph["status"]="active";p.write_text(json.dumps(graph))
+            with self.assertRaises(ValueError):junction_index(p)
+            graph={"status":"candidate-only","world":"na","junctions":{"3":[0,0]},"edges":[]};p.write_text(json.dumps(graph));self.assertEqual(junction_index(p),("na",{3}))
     def test_exact_junction_seam_selection(self):
         new={"new":("eu",{1,2,3,4})}
         prior={"same":("eu",{2,3}),"other":("na",{1,2,3,4}),"none":("eu",{9}),"weak":("eu",{4})}

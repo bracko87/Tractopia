@@ -1,0 +1,866 @@
+{
+  "status": "offline-source-batch-only",
+  "budget_bytes": 3460300800,
+  "max_source_bytes": 805306368,
+  "selected_bytes": 3414606341,
+  "target_cities": 747,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "isole",
+      "country": "IT",
+      "region": "Isole",
+      "url": "https://download.geofabrik.de/europe/italy/isole/isole-latest.osm.pbf",
+      "source_bytes": 217245415,
+      "target_cities": 62,
+      "other_country_targets_held": 0,
+      "bounds": [
+        7.66953,
+        36.065220000000004,
+        16.20256,
+        41.57337
+      ],
+      "file_stem": "isole"
+    },
+    {
+      "world": "na",
+      "source_id": "norcal",
+      "country": "US",
+      "region": "California",
+      "url": "https://download.geofabrik.de/north-america/us/california/norcal/norcal-latest.osm.pbf",
+      "source_bytes": 660499641,
+      "target_cities": 142,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -124.81367,
+        35.41523,
+        -118.36676999999999,
+        41.45207
+      ],
+      "file_stem": "norcal"
+    },
+    {
+      "world": "eu",
+      "source_id": "south-fed-district",
+      "country": "RU",
+      "region": "South Fed District",
+      "url": "https://download.geofabrik.de/russia/south-fed-district/south-fed-district-latest.osm.pbf",
+      "source_bytes": 319189060,
+      "target_cities": 80,
+      "other_country_targets_held": 0,
+      "bounds": [
+        36.66623,
+        42.77896,
+        48.69076,
+        51.455999999999996
+      ],
+      "file_stem": "south-fed-district"
+    },
+    {
+      "world": "na",
+      "source_id": "us/texas",
+      "country": "US",
+      "region": "Texas",
+      "url": "https://download.geofabrik.de/north-america/us/texas/texas-latest.osm.pbf",
+      "source_bytes": 733417901,
+      "target_cities": 149,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -107.13693,
+        25.25175,
+        -93.29232999999999,
+        35.872
+      ],
+      "file_stem": "us-texas"
+    },
+    {
+      "world": "eu",
+      "source_id": "belgium",
+      "country": "BE",
+      "region": "Belgium",
+      "url": "https://download.geofabrik.de/europe/belgium/belgium-latest.osm.pbf",
+      "source_bytes": 702593426,
+      "target_cities": 148,
+      "other_country_targets_held": 0,
+      "bounds": [
+        1.98772,
+        49.03333,
+        6.51241,
+        52.0
+      ],
+      "file_stem": "belgium"
+    },
+    {
+      "world": "na",
+      "source_id": "us/alabama",
+      "country": "US",
+      "region": "Alabama",
+      "url": "https://download.geofabrik.de/north-america/us/alabama/alabama-latest.osm.pbf",
+      "source_bytes": 153900873,
+      "target_cities": 32,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -88.72889,
+        29.95353,
+        -84.35077,
+        35.45953
+      ],
+      "file_stem": "us-alabama"
+    },
+    {
+      "world": "eu",
+      "source_id": "centro",
+      "country": "IT",
+      "region": "Centro",
+      "url": "https://download.geofabrik.de/europe/italy/centro/centro-latest.osm.pbf",
+      "source_bytes": 389871531,
+      "target_cities": 91,
+      "other_country_targets_held": 1,
+      "bounds": [
+        9.39142,
+        40.606320000000004,
+        14.526760000000001,
+        44.72926
+      ],
+      "file_stem": "centro"
+    },
+    {
+      "world": "na",
+      "source_id": "us/tennessee",
+      "country": "US",
+      "region": "Tennessee",
+      "url": "https://download.geofabrik.de/north-america/us/tennessee/tennessee-latest.osm.pbf",
+      "source_bytes": 192888002,
+      "target_cities": 37,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -90.70676,
+        34.36424,
+        -81.53873999999999,
+        37.24511
+      ],
+      "file_stem": "us-tennessee"
+    },
+    {
+      "world": "na",
+      "source_id": "okanagan-admreg",
+      "country": "CA",
+      "region": "British Columbia",
+      "url": "https://download.geofabrik.de/north-america/canada/british-columbia/okanagan-admreg/okanagan-admreg-latest.osm.pbf",
+      "source_bytes": 45000492,
+      "target_cities": 6,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -120.23584000000001,
+        48.83062,
+        -118.62337,
+        50.91729
+      ],
+      "file_stem": "okanagan-admreg"
+    }
+  ],
+  "held": [
+    {
+      "world": "eu",
+      "source_id": "northwestern-fed-district",
+      "reason": "needs-smaller-source-envelope",
+      "pending_cities": 101
+    },
+    {
+      "world": "na",
+      "source_id": "us/pennsylvania",
+      "reason": "batch-byte-budget",
+      "pending_cities": 62
+    },
+    {
+      "world": "eu",
+      "source_id": "bulgaria",
+      "reason": "batch-byte-budget",
+      "pending_cities": 45
+    },
+    {
+      "world": "eu",
+      "source_id": "muenster-regbez",
+      "reason": "batch-byte-budget",
+      "pending_cities": 36
+    },
+    {
+      "world": "eu",
+      "source_id": "volga-fed-district",
+      "reason": "batch-byte-budget",
+      "pending_cities": 139
+    },
+    {
+      "world": "eu",
+      "source_id": "niedersachsen",
+      "reason": "batch-byte-budget",
+      "pending_cities": 90
+    },
+    {
+      "world": "eu",
+      "source_id": "hessen",
+      "reason": "batch-byte-budget",
+      "pending_cities": 64
+    },
+    {
+      "world": "eu",
+      "source_id": "stuttgart-regbez",
+      "reason": "batch-byte-budget",
+      "pending_cities": 43
+    },
+    {
+      "world": "eu",
+      "source_id": "detmold-regbez",
+      "reason": "batch-byte-budget",
+      "pending_cities": 29
+    },
+    {
+      "world": "eu",
+      "source_id": "wales",
+      "reason": "batch-byte-budget",
+      "pending_cities": 31
+    },
+    {
+      "world": "eu",
+      "source_id": "slaskie",
+      "reason": "batch-byte-budget",
+      "pending_cities": 36
+    },
+    {
+      "world": "eu",
+      "source_id": "zuid-holland",
+      "reason": "batch-byte-budget",
+      "pending_cities": 39
+    },
+    {
+      "world": "eu",
+      "source_id": "dolnoslaskie",
+      "reason": "batch-byte-budget",
+      "pending_cities": 34
+    },
+    {
+      "world": "eu",
+      "source_id": "noord-holland",
+      "reason": "batch-byte-budget",
+      "pending_cities": 35
+    },
+    {
+      "world": "eu",
+      "source_id": "karlsruhe-regbez",
+      "reason": "batch-byte-budget",
+      "pending_cities": 26
+    },
+    {
+      "world": "eu",
+      "source_id": "provence-alpes-cote-d-azur",
+      "reason": "batch-byte-budget",
+      "pending_cities": 54
+    },
+    {
+      "world": "eu",
+      "source_id": "sachsen-anhalt",
+      "reason": "batch-byte-budget",
+      "pending_cities": 28
+    },
+    {
+      "world": "eu",
+      "source_id": "mazowieckie",
+      "reason": "batch-byte-budget",
+      "pending_cities": 41
+    },
+    {
+      "world": "eu",
+      "source_id": "slovakia",
+      "reason": "batch-byte-budget",
+      "pending_cities": 44
+    },
+    {
+      "world": "eu",
+      "source_id": "nord-pas-de-calais",
+      "reason": "batch-byte-budget",
+      "pending_cities": 32
+    },
+    {
+      "world": "eu",
+      "source_id": "lithuania",
+      "reason": "batch-byte-budget",
+      "pending_cities": 30
+    },
+    {
+      "world": "eu",
+      "source_id": "scotland",
+      "reason": "batch-byte-budget",
+      "pending_cities": 39
+    },
+    {
+      "world": "eu",
+      "source_id": "sachsen",
+      "reason": "batch-byte-budget",
+      "pending_cities": 33
+    },
+    {
+      "world": "eu",
+      "source_id": "belarus",
+      "reason": "batch-byte-budget",
+      "pending_cities": 40
+    },
+    {
+      "world": "eu",
+      "source_id": "noord-brabant",
+      "reason": "batch-byte-budget",
+      "pending_cities": 26
+    },
+    {
+      "world": "eu",
+      "source_id": "denmark",
+      "reason": "batch-byte-budget",
+      "pending_cities": 50
+    },
+    {
+      "world": "eu",
+      "source_id": "nord-est",
+      "reason": "batch-byte-budget",
+      "pending_cities": 59
+    },
+    {
+      "world": "eu",
+      "source_id": "finland",
+      "reason": "batch-byte-budget",
+      "pending_cities": 70
+    },
+    {
+      "world": "eu",
+      "source_id": "switzerland",
+      "reason": "batch-byte-budget",
+      "pending_cities": 52
+    },
+    {
+      "world": "eu",
+      "source_id": "rhone-alpes",
+      "reason": "batch-byte-budget",
+      "pending_cities": 44
+    },
+    {
+      "world": "eu",
+      "source_id": "aquitaine",
+      "reason": "batch-byte-budget",
+      "pending_cities": 24
+    },
+    {
+      "world": "eu",
+      "source_id": "brandenburg",
+      "reason": "batch-byte-budget",
+      "pending_cities": 24
+    },
+    {
+      "world": "eu",
+      "source_id": "ireland-and-northern-ireland",
+      "reason": "batch-byte-budget",
+      "pending_cities": 30
+    },
+    {
+      "world": "na",
+      "source_id": "us/mississippi",
+      "reason": "batch-byte-budget",
+      "pending_cities": 21
+    },
+    {
+      "world": "na",
+      "source_id": "us/arkansas",
+      "reason": "batch-byte-budget",
+      "pending_cities": 22
+    },
+    {
+      "world": "na",
+      "source_id": "us/missouri",
+      "reason": "batch-byte-budget",
+      "pending_cities": 35
+    },
+    {
+      "world": "na",
+      "source_id": "us/arizona",
+      "reason": "batch-byte-budget",
+      "pending_cities": 48
+    },
+    {
+      "world": "na",
+      "source_id": "us/georgia",
+      "reason": "batch-byte-budget",
+      "pending_cities": 54
+    },
+    {
+      "world": "na",
+      "source_id": "us/virginia",
+      "reason": "batch-byte-budget",
+      "pending_cities": 58
+    },
+    {
+      "world": "na",
+      "source_id": "us/south-carolina",
+      "reason": "batch-byte-budget",
+      "pending_cities": 27
+    },
+    {
+      "world": "na",
+      "source_id": "us/louisiana",
+      "reason": "batch-byte-budget",
+      "pending_cities": 23
+    },
+    {
+      "world": "na",
+      "source_id": "us/wisconsin",
+      "reason": "batch-byte-budget",
+      "pending_cities": 37
+    },
+    {
+      "world": "na",
+      "source_id": "us/oklahoma",
+      "reason": "batch-byte-budget",
+      "pending_cities": 23
+    },
+    {
+      "world": "na",
+      "source_id": "us/north-carolina",
+      "reason": "batch-byte-budget",
+      "pending_cities": 48
+    },
+    {
+      "world": "na",
+      "source_id": "us/oregon",
+      "reason": "batch-byte-budget",
+      "pending_cities": 31
+    },
+    {
+      "world": "na",
+      "source_id": "us/iowa",
+      "reason": "batch-byte-budget",
+      "pending_cities": 18
+    },
+    {
+      "world": "na",
+      "source_id": "us/kentucky",
+      "reason": "batch-byte-budget",
+      "pending_cities": 19
+    },
+    {
+      "world": "na",
+      "source_id": "us/colorado",
+      "reason": "batch-byte-budget",
+      "pending_cities": 39
+    },
+    {
+      "world": "na",
+      "source_id": "us/idaho",
+      "reason": "batch-byte-budget",
+      "pending_cities": 15
+    },
+    {
+      "world": "na",
+      "source_id": "island-admreg",
+      "reason": "batch-byte-budget",
+      "pending_cities": 11
+    },
+    {
+      "world": "na",
+      "source_id": "us/nebraska",
+      "reason": "batch-byte-budget",
+      "pending_cities": 10
+    },
+    {
+      "world": "na",
+      "source_id": "saskatchewan",
+      "reason": "batch-byte-budget",
+      "pending_cities": 11
+    },
+    {
+      "world": "na",
+      "source_id": "alberta",
+      "reason": "batch-byte-budget",
+      "pending_cities": 22
+    },
+    {
+      "world": "na",
+      "source_id": "manitoba",
+      "reason": "batch-byte-budget",
+      "pending_cities": 14
+    },
+    {
+      "world": "na",
+      "source_id": "us/montana",
+      "reason": "batch-byte-budget",
+      "pending_cities": 7
+    },
+    {
+      "world": "na",
+      "source_id": "us/north-dakota",
+      "reason": "batch-byte-budget",
+      "pending_cities": 7
+    },
+    {
+      "world": "na",
+      "source_id": "us/wyoming",
+      "reason": "batch-byte-budget",
+      "pending_cities": 5
+    },
+    {
+      "world": "na",
+      "source_id": "newfoundland-and-labrador",
+      "reason": "batch-byte-budget",
+      "pending_cities": 7
+    },
+    {
+      "world": "na",
+      "source_id": "us/alaska",
+      "reason": "batch-byte-budget",
+      "pending_cities": 4
+    },
+    {
+      "world": "na",
+      "source_id": "us/west-virginia",
+      "reason": "batch-byte-budget",
+      "pending_cities": 2
+    },
+    {
+      "world": "na",
+      "source_id": "kootenay-admreg",
+      "reason": "batch-byte-budget",
+      "pending_cities": 1
+    },
+    {
+      "world": "na",
+      "source_id": "yukon",
+      "reason": "batch-byte-budget",
+      "pending_cities": 1
+    },
+    {
+      "world": "na",
+      "source_id": "interior-admreg",
+      "reason": "batch-byte-budget",
+      "pending_cities": 1
+    },
+    {
+      "world": "na",
+      "source_id": "north-admreg",
+      "reason": "batch-byte-budget",
+      "pending_cities": 2
+    },
+    {
+      "world": "na",
+      "source_id": "northwest-territories",
+      "reason": "batch-byte-budget",
+      "pending_cities": 1
+    }
+  ],
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "isole",
+      "parts": [
+        {
+          "name": "isole",
+          "bounds": [
+            7.66953,
+            36.065220000000004,
+            16.20256,
+            41.57337
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "norcal",
+      "parts": [
+        {
+          "name": "norcal-south",
+          "bounds": [
+            -124.81367,
+            35.41523,
+            -118.36676999999999,
+            38.08326
+          ],
+          "status": "processed",
+          "reason": null
+        },
+        {
+          "name": "norcal-north",
+          "bounds": [
+            -124.81367,
+            37.44326,
+            -118.36676999999999,
+            41.45207
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "south-fed-district",
+      "parts": [
+        {
+          "name": "south-fed-district",
+          "bounds": [
+            36.66623,
+            42.77896,
+            48.69076,
+            51.455999999999996
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/texas",
+      "parts": [
+        {
+          "name": "us-texas-west",
+          "bounds": [
+            -107.13693,
+            25.25175,
+            -96.61473,
+            35.872
+          ],
+          "status": "held",
+          "reason": "Road limit; use a smaller regional extract\n"
+        },
+        {
+          "name": "us-texas-east",
+          "bounds": [
+            -97.51473,
+            25.25175,
+            -93.29232999999999,
+            35.872
+          ],
+          "status": "held",
+          "reason": "Road limit; use a smaller regional extract\n"
+        }
+      ],
+      "status": "partial-or-held"
+    },
+    {
+      "world": "eu",
+      "source_id": "belgium",
+      "parts": [
+        {
+          "name": "belgium-west",
+          "bounds": [
+            1.98772,
+            49.03333,
+            4.639075,
+            52.0
+          ],
+          "status": "processed",
+          "reason": null
+        },
+        {
+          "name": "belgium-east",
+          "bounds": [
+            4.159075,
+            49.03333,
+            6.51241,
+            52.0
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/alabama",
+      "parts": [
+        {
+          "name": "us-alabama",
+          "bounds": [
+            -88.72889,
+            29.95353,
+            -84.35077,
+            35.45953
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "centro",
+      "parts": [
+        {
+          "name": "centro",
+          "bounds": [
+            9.39142,
+            40.606320000000004,
+            14.526760000000001,
+            44.72926
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/tennessee",
+      "parts": [
+        {
+          "name": "us-tennessee",
+          "bounds": [
+            -90.70676,
+            34.36424,
+            -81.53873999999999,
+            37.24511
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "okanagan-admreg",
+      "parts": [
+        {
+          "name": "okanagan-admreg",
+          "bounds": [
+            -120.23584000000001,
+            48.83062,
+            -118.62337,
+            50.91729
+          ],
+          "status": "processed",
+          "reason": null
+        }
+      ],
+      "status": "processed"
+    }
+  ],
+  "resumed_downloads": [
+    {
+      "source": "norcal",
+      "offset": 447385086,
+      "validated_bytes": 660499641,
+      "validators": {
+        "etag": "\"275e6cb9-663e2f044aa33\"",
+        "last-modified": "Thu, 31 Dec 2026 00:16:45 GMT",
+        "content-length": "660499641",
+        "accept-ranges": "bytes"
+      }
+    },
+    {
+      "source": "us-texas",
+      "offset": 481050123,
+      "validated_bytes": 733417901,
+      "validators": {
+        "etag": "\"2bb711ad-663e2f7708350\"",
+        "last-modified": "Thu, 31 Dec 2026 00:18:45 GMT",
+        "content-length": "733417901",
+        "accept-ranges": "bytes"
+      }
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "norcal-north",
+        "norcal-south"
+      ],
+      "shared_junction_ids": 45004,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "belgium-east",
+        "belgium-west"
+      ],
+      "shared_junction_ids": 26579,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "centro",
+        "sud"
+      ],
+      "shared_junction_ids": 963,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "belgium-east",
+        "koeln"
+      ],
+      "shared_junction_ids": 269,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "centro",
+        "nord-ovest-east"
+      ],
+      "shared_junction_ids": 171,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-alabama",
+        "us-florida-north"
+      ],
+      "shared_junction_ids": 115,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "nevada",
+        "norcal-north"
+      ],
+      "shared_junction_ids": 88,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-alabama",
+        "us-tennessee"
+      ],
+      "shared_junction_ids": 81,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "north-caucasus-fed-district",
+        "south-fed-district"
+      ],
+      "shared_junction_ids": 69,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "norcal-south",
+        "socal-west"
+      ],
+      "shared_junction_ids": 59,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "okanagan-admreg",
+        "us-washington"
+      ],
+      "shared_junction_ids": 25,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_source_bytes": 3414606341
+}

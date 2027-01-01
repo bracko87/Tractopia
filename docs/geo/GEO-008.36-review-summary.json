@@ -1,0 +1,350 @@
+{
+  "status": "private-offline-candidate-only",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 3755,
+      "cities_with_both_directions": 2880,
+      "directed_candidate_corridors": 6179,
+      "largest_component": 319,
+      "activated": 0,
+      "new_city_candidates": 291
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2631,
+      "cities_with_both_directions": 2037,
+      "directed_candidate_corridors": 4757,
+      "largest_component": 1138,
+      "activated": 0,
+      "new_city_candidates": 11
+    }
+  },
+  "baseline_pack_count": 497,
+  "total_pack_count": 524,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 493,
+  "total_directed_corridors": 10936,
+  "newly_replayed_directions_including_duplicate": 493,
+  "duplicate_alternatives_held": 0,
+  "new_complete_source_count": 12,
+  "new_source_count_prepared": 12,
+  "raw_source_bytes": 4472253400,
+  "source_selection": [
+    {
+      "world": "eu",
+      "source_id": "volga-fed-district",
+      "country": "RU",
+      "region": "Volga Fed District",
+      "url": "https://download.geofabrik.de/russia/volga-fed-district/volga-fed-district-latest.osm.pbf",
+      "source_bytes": 782743928,
+      "target_cities": 139,
+      "other_country_targets_held": 0,
+      "bounds": [
+        41.52402,
+        50.373490000000004,
+        59.31667,
+        60.31686
+      ],
+      "file_stem": "volga-fed-district"
+    },
+    {
+      "world": "na",
+      "source_id": "newfoundland-and-labrador",
+      "country": "CA",
+      "region": "Newfoundland And Labrador",
+      "url": "https://download.geofabrik.de/north-america/canada/newfoundland-and-labrador/newfoundland-and-labrador-latest.osm.pbf",
+      "source_bytes": 260382009,
+      "target_cities": 7,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -53.64806,
+        46.84989,
+        -52.03922,
+        48.24214
+      ],
+      "file_stem": "newfoundland-and-labrador"
+    },
+    {
+      "world": "eu",
+      "source_id": "sachsen",
+      "country": "DE",
+      "region": "Sachsen",
+      "url": "https://download.geofabrik.de/europe/germany/sachsen/sachsen-latest.osm.pbf",
+      "source_bytes": 271481633,
+      "target_cities": 33,
+      "other_country_targets_held": 1,
+      "bounds": [
+        11.48782,
+        49.847300000000004,
+        15.638530000000001,
+        52.17546
+      ],
+      "file_stem": "sachsen"
+    },
+    {
+      "world": "na",
+      "source_id": "us/west-virginia",
+      "country": "US",
+      "region": "West Virginia",
+      "url": "https://download.geofabrik.de/north-america/us/west-virginia/west-virginia-latest.osm.pbf",
+      "source_bytes": 100237117,
+      "target_cities": 2,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -82.28262000000001,
+        37.69982,
+        -79.3059,
+        40.27953
+      ],
+      "file_stem": "us-west-virginia"
+    },
+    {
+      "world": "eu",
+      "source_id": "belarus",
+      "country": "BY",
+      "region": "Belarus",
+      "url": "https://download.geofabrik.de/europe/belarus/belarus-latest.osm.pbf",
+      "source_bytes": 354155762,
+      "target_cities": 40,
+      "other_country_targets_held": 0,
+      "bounds": [
+        23.067490000000003,
+        51.39162,
+        32.36356,
+        56.176179999999995
+      ],
+      "file_stem": "belarus"
+    },
+    {
+      "world": "eu",
+      "source_id": "denmark",
+      "country": "DK",
+      "region": "Denmark",
+      "url": "https://download.geofabrik.de/europe/denmark/denmark-latest.osm.pbf",
+      "source_bytes": 500198246,
+      "target_cities": 50,
+      "other_country_targets_held": 0,
+      "bounds": [
+        7.801869999999999,
+        54.25896,
+        13.2636,
+        58.11417
+      ],
+      "file_stem": "denmark"
+    },
+    {
+      "world": "eu",
+      "source_id": "nord-est",
+      "country": "IT",
+      "region": "Nord Est",
+      "url": "https://download.geofabrik.de/europe/italy/nord-est/nord-est-latest.osm.pbf",
+      "source_bytes": 629447159,
+      "target_cities": 59,
+      "other_country_targets_held": 0,
+      "bounds": [
+        9.04342,
+        43.34942,
+        14.42678,
+        47.31817
+      ],
+      "file_stem": "nord-est"
+    },
+    {
+      "world": "eu",
+      "source_id": "finland",
+      "country": "FI",
+      "region": "Finland",
+      "url": "https://download.geofabrik.de/europe/finland/finland-latest.osm.pbf",
+      "source_bytes": 782537584,
+      "target_cities": 70,
+      "other_country_targets_held": 0,
+      "bounds": [
+        20.86127,
+        59.32735,
+        30.413159999999998,
+        67.14897
+      ],
+      "file_stem": "finland"
+    },
+    {
+      "world": "eu",
+      "source_id": "switzerland",
+      "country": "CH",
+      "region": "Switzerland",
+      "url": "https://download.geofabrik.de/europe/switzerland/switzerland-latest.osm.pbf",
+      "source_bytes": 554625014,
+      "target_cities": 52,
+      "other_country_targets_held": 0,
+      "bounds": [
+        5.43497,
+        45.36008,
+        10.182870000000001,
+        48.347319999999996
+      ],
+      "file_stem": "switzerland"
+    },
+    {
+      "world": "eu",
+      "source_id": "navarra",
+      "country": "ES",
+      "region": "Navarra",
+      "url": "https://download.geofabrik.de/europe/spain/navarra/navarra-latest.osm.pbf",
+      "source_bytes": 37940863,
+      "target_cities": 6,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.32731,
+        41.411660000000005,
+        -0.9545199999999999,
+        43.46687
+      ],
+      "file_stem": "navarra"
+    },
+    {
+      "world": "eu",
+      "source_id": "freiburg-regbez",
+      "country": "DE",
+      "region": "Freiburg Regbez",
+      "url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/freiburg-regbez/freiburg-regbez-latest.osm.pbf",
+      "source_bytes": 161614195,
+      "target_cities": 19,
+      "other_country_targets_held": 1,
+      "bounds": [
+        6.97082,
+        46.91013,
+        9.82582,
+        49.28115
+      ],
+      "file_stem": "freiburg-regbez"
+    },
+    {
+      "world": "eu",
+      "source_id": "flevoland",
+      "country": "NL",
+      "region": "Flevoland",
+      "url": "https://download.geofabrik.de/europe/netherlands/flevoland/flevoland-latest.osm.pbf",
+      "source_bytes": 36889890,
+      "target_cities": 5,
+      "other_country_targets_held": 0,
+      "bounds": [
+        4.56413,
+        51.72025,
+        6.398610000000001,
+        53.36083
+      ],
+      "file_stem": "flevoland"
+    }
+  ],
+  "seam_reviews": [
+    {
+      "shared_junctions": 1123,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "freiburg-regbez",
+        "switzerland"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 297,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "sachsen",
+        "sachsen-anhalt"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 170,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "sachsen",
+        "thueringen"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 89,
+      "attempted_pairs": 1,
+      "directed_candidates": 2,
+      "reason": "candidate-only",
+      "pair": [
+        "flevoland",
+        "overijssel"
+      ],
+      "new_directed_candidates": 2
+    },
+    {
+      "shared_junctions": 61,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "us-pennsylvania",
+        "us-west-virginia"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 53,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "belarus",
+        "lithuania"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 35,
+      "attempted_pairs": 2,
+      "directed_candidates": 2,
+      "reason": "candidate-only",
+      "pair": [
+        "flevoland",
+        "gelderland"
+      ],
+      "new_directed_candidates": 2
+    },
+    {
+      "shared_junctions": 26,
+      "attempted_pairs": 2,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "us-virginia",
+        "us-west-virginia"
+      ],
+      "new_directed_candidates": 0
+    }
+  ],
+  "cache_review": {
+    "regions": 9,
+    "targets": 110,
+    "linked": 2,
+    "directions": 2
+  },
+  "selected_rest_fuel_records": 4658,
+  "offline_tests_passed": 56,
+  "remaining_city_gaps": 3018,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "73e9e303f78bb1b0848fb84d066a68e24566050c52bc8b062d3ef94c295b4d02",
+  "profile_candidates_changed": false,
+  "activation": 0,
+  "source_completeness_audit": {
+    "sources_passed": 12,
+    "verified_ranges": 137,
+    "all_passed": true
+  },
+  "selected_pending_city_targets": 482,
+  "network_candidate_coverage_only": true
+}

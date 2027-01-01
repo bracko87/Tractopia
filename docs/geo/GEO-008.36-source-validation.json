@@ -1,0 +1,98 @@
+[
+  {
+    "region": "volga-fed-district",
+    "bytes": 782743928,
+    "source_sha256": "34fa5b4bf00a018da9fa2a041ea58994ed4ee105615ab439d2796322de11e28a",
+    "verified_ranges": 24,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "newfoundland-and-labrador",
+    "bytes": 260382009,
+    "source_sha256": "3d4ee3d28ffb2d251ea366b19db6cb8eb3cf69f4e88f66b4a226c4bc94513fb6",
+    "verified_ranges": 8,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "sachsen",
+    "bytes": 271481633,
+    "source_sha256": "9b01119ce4e00d819a82ce77bf37489ff6ad3a0491bb0aa8bfdf8dd422f025c4",
+    "verified_ranges": 9,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "us-west-virginia",
+    "bytes": 100237117,
+    "source_sha256": "6e6b29d42d7877da1d09c7ecd557917c8318a92c2ff80cd20dc3da14161203c8",
+    "verified_ranges": 3,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "belarus",
+    "bytes": 354155762,
+    "source_sha256": "bbabfa54923a9f20b387331b1acdec4985d6194a448ef02cccc8e99205cd7627",
+    "verified_ranges": 11,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "denmark",
+    "bytes": 500198246,
+    "source_sha256": "decd9618e0aacfd24c10d08cc484fb5f103b8e8642fcaef82e5024a8cb2e5ca4",
+    "verified_ranges": 15,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "nord-est",
+    "bytes": 629447159,
+    "source_sha256": "bb09b0ca6b9d46fb74140df29ec8476144cd7575caac2eb40c1124fe959ea2d8",
+    "verified_ranges": 19,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "finland",
+    "bytes": 782537584,
+    "source_sha256": "bbe5397cb4df4343f993528bff9121e2d895a9449e6e615445a335b61e7e64a5",
+    "verified_ranges": 24,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "switzerland",
+    "bytes": 554625014,
+    "source_sha256": "8be5bdd0755573fa7a217288c2627c441be782248379dbc53656a46cdca7adec",
+    "verified_ranges": 17,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "navarra",
+    "bytes": 37940863,
+    "source_sha256": "abcc59af7807ef74d1b1f55343997b3a4b1938daa9d165253fc50ca033a03af4",
+    "verified_ranges": 0,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "freiburg-regbez",
+    "bytes": 161614195,
+    "source_sha256": "17e61a1ec603fdcb3395d247ab302e68a06ad1e8ce61788998e6df363cf8dec3",
+    "verified_ranges": 5,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "flevoland",
+    "bytes": 36889890,
+    "source_sha256": "120dc8ffe8ca97f9dba3825f4e87109429461f54f2070a1e06b5cdf8ef6e5044",
+    "verified_ranges": 2,
+    "graph_prepared": true,
+    "pass": true
+  }
+]

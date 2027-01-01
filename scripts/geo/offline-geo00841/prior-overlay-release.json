@@ -1,0 +1,29 @@
+[
+  {
+    "released_path": "geo00839/graphs/geo39-access-central-fed-district-candidates.json",
+    "bytes": 65299697,
+    "sha256": "6d16525af0423dd0ca4b2d0c23a61a5041fc7528b1b71bdbbf32ec398def9e03",
+    "saved_package": "Tractopia-GEO-008.39-Compact-Road-Expansion.zip",
+    "library_file_id": "libfile_fcc6fb37699081919a7ab94908b3d713",
+    "archive_sha256": "482e6a645085f21ef63d3327f6cc0b4dade46946003d23b305869901437f6c93",
+    "archive_member": "prepared-graphs/geo39-access-central-fed-district-candidates.json"
+  },
+  {
+    "released_path": "geo00839/graphs/geo39-access-ukraine-candidates.json",
+    "bytes": 63911686,
+    "sha256": "3beb0c90da6055e44faf04f3dbf381be85be004d3848ed16cf34e47e207ebaeb",
+    "saved_package": "Tractopia-GEO-008.39-Compact-Road-Expansion.zip",
+    "library_file_id": "libfile_fcc6fb37699081919a7ab94908b3d713",
+    "archive_sha256": "482e6a645085f21ef63d3327f6cc0b4dade46946003d23b305869901437f6c93",
+    "archive_member": "prepared-graphs/geo39-access-ukraine-candidates.json"
+  },
+  {
+    "released_path": "geo00840/graphs/geo40-access-rhone-alpes-candidates.json",
+    "bytes": 59386959,
+    "sha256": "3570756037f62a6217b11d9f409b7045197d1261dd0eda2f7fc4eb19ff843b0f",
+    "saved_package": "Tractopia-GEO-008.40-Partial-Road-Checkpoint.zip",
+    "library_file_id": "libfile_580c8ddb05d48191a1f34e088bc4aa17",
+    "archive_sha256": "80eaf10c55638645081473af889531f8c141a024fb42cb9a637323878631bf25",
+    "archive_member": "prepared-graphs/geo40-access-rhone-alpes-candidates.json"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "source": "sweden",
+    "pass": true,
+    "bytes": 1124691145,
+    "sha256": "70c3a0a032e5c2761ec24df078084fb7b6e2583b4a7fa3ec4f5c5c5ea557ad7c",
+    "verified_ranges": 34
+  },
+  {
+    "source": "austria",
+    "pass": true,
+    "bytes": 819298628,
+    "sha256": "0e54e63b33979808552585c73e93d7296c62949f300a3a693e462b57e05eaab7",
+    "verified_ranges": 25
+  }
+]

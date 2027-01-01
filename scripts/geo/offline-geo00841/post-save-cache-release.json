@@ -1,0 +1,10 @@
+{
+  "released_source": "austria",
+  "raw_bytes": 819298628,
+  "raw_sha256": "0e54e63b33979808552585c73e93d7296c62949f300a3a693e462b57e05eaab7",
+  "saved_package": "Tractopia-GEO-008.41-Compact-Road-Expansion.zip",
+  "package_sha256": "d8464c7f32101f047eb48e288bb93e31906378ca9ceb08411421e10ad67cedb7",
+  "library_file_id": "libfile_b7e80a582a8c8191844fa5d97b8ff888",
+  "retained_source": "sweden",
+  "reason": "Austria graph and source receipt byte-verified in saved cumulative package; Sweden raw retained for remaining restricted-road review"
+}

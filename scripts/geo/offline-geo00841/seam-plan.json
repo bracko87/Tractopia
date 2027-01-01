@@ -1,0 +1,18 @@
+[
+  {
+    "pair": [
+      "sweden-north",
+      "sweden-south"
+    ],
+    "shared_junction_ids": 5291,
+    "status": "seam-review-only"
+  },
+  {
+    "pair": [
+      "austria",
+      "switzerland"
+    ],
+    "shared_junction_ids": 206,
+    "status": "seam-review-only"
+  }
+]

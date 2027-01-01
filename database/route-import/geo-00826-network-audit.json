@@ -1,0 +1,5971 @@
+{
+  "version": 1,
+  "status": "candidate-only",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "worlds": {
+    "eu": {
+      "cities_with_any_candidate": 3009,
+      "cities_with_both_directions": 2304,
+      "weak_components": 3527,
+      "largest_component": 319,
+      "roundtrip_at_largest_anchor": 83,
+      "catalogue_cities": 6326,
+      "total": 6326,
+      "active": 0,
+      "verified": 0,
+      "excluded_or_pending": 0,
+      "examined_in_source_extent": 3973,
+      "nearby_road_anchors": 3629,
+      "directed_candidate_corridors": 4962,
+      "overlap_directions_held": 0,
+      "unexamined_cities": 2353,
+      "confirmed_city_connections": 0,
+      "activated": 0,
+      "regions": {
+        "AD.07": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "AL.40": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 1
+        },
+        "AL.41": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "AL.42": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "AL.43": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "AL.44": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 3
+        },
+        "AL.45": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "AL.46": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "AL.47": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "AL.49": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "AL.50": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 1
+        },
+        "AL.51": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "AT.02": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "AT.03": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "AT.04": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "AT.05": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "AT.06": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "AT.07": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "AT.08": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "AT.09": {
+          "cities": 22,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "BA.01": {
+          "cities": 10,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "BA.02": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "BA.BRC": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "BE.BRU": {
+          "cities": 18,
+          "examined": 18,
+          "linked_candidates": 17
+        },
+        "BE.VLG": {
+          "cities": 91,
+          "examined": 91,
+          "linked_candidates": 88
+        },
+        "BE.WAL": {
+          "cities": 39,
+          "examined": 39,
+          "linked_candidates": 39
+        },
+        "BG.38": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 3
+        },
+        "BG.39": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 1
+        },
+        "BG.40": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "BG.41": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 1
+        },
+        "BG.42": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "BG.43": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 1
+        },
+        "BG.44": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "BG.45": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 1
+        },
+        "BG.46": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "BG.47": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "BG.48": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "BG.49": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "BG.50": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "BG.51": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 1
+        },
+        "BG.52": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "BG.53": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "BG.54": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "BG.55": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "BG.56": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "BG.57": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "BG.58": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 1
+        },
+        "BG.59": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "BG.60": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "BG.61": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "BG.62": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 1
+        },
+        "BG.63": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "BG.64": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "BG.65": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "BY.01": {
+          "cities": 7,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "BY.02": {
+          "cities": 7,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "BY.03": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "BY.04": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "BY.05": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "BY.06": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "BY.07": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.AG": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.BE": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.BS": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.FR": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.GE": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.GR": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.LU": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.NE": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.SG": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.SH": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.TG": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.TI": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.VD": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.VS": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.ZG": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CH.ZH": {
+          "cities": 20,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CY.01": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 2
+        },
+        "CY.02": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "CY.03": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "CY.04": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 0
+        },
+        "CY.05": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "CY.06": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "CZ.52": {
+          "cities": 23,
+          "examined": 23,
+          "linked_candidates": 0
+        },
+        "CZ.78": {
+          "cities": 9,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CZ.79": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CZ.80": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CZ.81": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CZ.82": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CZ.83": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CZ.84": {
+          "cities": 4,
+          "examined": 3,
+          "linked_candidates": 0
+        },
+        "CZ.85": {
+          "cities": 13,
+          "examined": 13,
+          "linked_candidates": 11
+        },
+        "CZ.86": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CZ.87": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CZ.88": {
+          "cities": 8,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "CZ.89": {
+          "cities": 7,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CZ.90": {
+          "cities": 5,
+          "examined": 3,
+          "linked_candidates": 0
+        },
+        "DE.01": {
+          "cities": 103,
+          "examined": 80,
+          "linked_candidates": 20
+        },
+        "DE.02": {
+          "cities": 67,
+          "examined": 8,
+          "linked_candidates": 1
+        },
+        "DE.03": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 2
+        },
+        "DE.04": {
+          "cities": 38,
+          "examined": 38,
+          "linked_candidates": 28
+        },
+        "DE.05": {
+          "cities": 64,
+          "examined": 14,
+          "linked_candidates": 0
+        },
+        "DE.06": {
+          "cities": 90,
+          "examined": 38,
+          "linked_candidates": 1
+        },
+        "DE.07": {
+          "cities": 248,
+          "examined": 248,
+          "linked_candidates": 167
+        },
+        "DE.08": {
+          "cities": 23,
+          "examined": 14,
+          "linked_candidates": 1
+        },
+        "DE.09": {
+          "cities": 12,
+          "examined": 12,
+          "linked_candidates": 8
+        },
+        "DE.10": {
+          "cities": 19,
+          "examined": 9,
+          "linked_candidates": 1
+        },
+        "DE.11": {
+          "cities": 27,
+          "examined": 16,
+          "linked_candidates": 0
+        },
+        "DE.12": {
+          "cities": 9,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "DE.13": {
+          "cities": 33,
+          "examined": 14,
+          "linked_candidates": 0
+        },
+        "DE.14": {
+          "cities": 27,
+          "examined": 27,
+          "linked_candidates": 21
+        },
+        "DE.15": {
+          "cities": 22,
+          "examined": 22,
+          "linked_candidates": 1
+        },
+        "DE.16": {
+          "cities": 57,
+          "examined": 57,
+          "linked_candidates": 46
+        },
+        "DK.17": {
+          "cities": 20,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "DK.18": {
+          "cities": 10,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "DK.19": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "DK.20": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "DK.21": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "EE.01": {
+          "cities": 8,
+          "examined": 8,
+          "linked_candidates": 6
+        },
+        "EE.03": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "EE.11": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "EE.18": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "ES.07": {
+          "cities": 11,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "ES.27": {
+          "cities": 2,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "ES.29": {
+          "cities": 134,
+          "examined": 134,
+          "linked_candidates": 132
+        },
+        "ES.31": {
+          "cities": 18,
+          "examined": 18,
+          "linked_candidates": 18
+        },
+        "ES.32": {
+          "cities": 6,
+          "examined": 5,
+          "linked_candidates": 0
+        },
+        "ES.34": {
+          "cities": 7,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "ES.39": {
+          "cities": 4,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "ES.51": {
+          "cities": 82,
+          "examined": 82,
+          "linked_candidates": 53
+        },
+        "ES.52": {
+          "cities": 8,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "ES.53": {
+          "cities": 31,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "ES.54": {
+          "cities": 15,
+          "examined": 15,
+          "linked_candidates": 13
+        },
+        "ES.55": {
+          "cities": 16,
+          "examined": 4,
+          "linked_candidates": 0
+        },
+        "ES.56": {
+          "cities": 113,
+          "examined": 113,
+          "linked_candidates": 93
+        },
+        "ES.57": {
+          "cities": 7,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "ES.58": {
+          "cities": 22,
+          "examined": 22,
+          "linked_candidates": 20
+        },
+        "ES.59": {
+          "cities": 21,
+          "examined": 21,
+          "linked_candidates": 12
+        },
+        "ES.60": {
+          "cities": 64,
+          "examined": 64,
+          "linked_candidates": 61
+        },
+        "ES.CE": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "ES.ML": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.01": {
+          "cities": 29,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.02": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.04": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.05": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.06": {
+          "cities": 9,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.07": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.08": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.09": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.10": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.11": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.12": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.13": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.14": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.15": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.16": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.17": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.18": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FI.19": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FR.11": {
+          "cities": 199,
+          "examined": 199,
+          "linked_candidates": 182
+        },
+        "FR.24": {
+          "cities": 11,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "FR.27": {
+          "cities": 16,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "FR.28": {
+          "cities": 17,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "FR.32": {
+          "cities": 40,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "FR.44": {
+          "cities": 26,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FR.52": {
+          "cities": 13,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FR.53": {
+          "cities": 12,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FR.75": {
+          "cities": 35,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FR.76": {
+          "cities": 24,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FR.84": {
+          "cities": 52,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FR.93": {
+          "cities": 54,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "FR.94": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "GB.ENG": {
+          "cities": 569,
+          "examined": 464,
+          "linked_candidates": 337
+        },
+        "GB.NIR": {
+          "cities": 15,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "GB.SCT": {
+          "cities": 39,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "GB.WLS": {
+          "cities": 31,
+          "examined": 31,
+          "linked_candidates": 31
+        },
+        "GR.ESYE11": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 2
+        },
+        "GR.ESYE12": {
+          "cities": 17,
+          "examined": 17,
+          "linked_candidates": 11
+        },
+        "GR.ESYE13": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 1
+        },
+        "GR.ESYE14": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 2
+        },
+        "GR.ESYE21": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "GR.ESYE22": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "GR.ESYE23": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 3
+        },
+        "GR.ESYE24": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 2
+        },
+        "GR.ESYE25": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 2
+        },
+        "GR.ESYE31": {
+          "cities": 50,
+          "examined": 50,
+          "linked_candidates": 29
+        },
+        "GR.ESYE41": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "GR.ESYE42": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "GR.ESYE43": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 2
+        },
+        "HR.01": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.02": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.03": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.04": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.05": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.06": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.10": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.12": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.13": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.14": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.15": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.16": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.18": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.19": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.20": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HR.21": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "HU.01": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "HU.02": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "HU.03": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "HU.04": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "HU.05": {
+          "cities": 43,
+          "examined": 43,
+          "linked_candidates": 39
+        },
+        "HU.06": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "HU.08": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 1
+        },
+        "HU.09": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "HU.10": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "HU.11": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "HU.12": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "HU.14": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "HU.16": {
+          "cities": 19,
+          "examined": 19,
+          "linked_candidates": 14
+        },
+        "HU.17": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "HU.18": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "HU.20": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "HU.21": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "HU.22": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "HU.23": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "HU.24": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "IE.C": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "IE.L": {
+          "cities": 21,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "IE.M": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "IE.U": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "IS.39": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "IT.01": {
+          "cities": 12,
+          "examined": 12,
+          "linked_candidates": 5
+        },
+        "IT.02": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "IT.03": {
+          "cities": 10,
+          "examined": 10,
+          "linked_candidates": 8
+        },
+        "IT.04": {
+          "cities": 81,
+          "examined": 81,
+          "linked_candidates": 76
+        },
+        "IT.05": {
+          "cities": 23,
+          "examined": 22,
+          "linked_candidates": 0
+        },
+        "IT.06": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "IT.07": {
+          "cities": 48,
+          "examined": 48,
+          "linked_candidates": 44
+        },
+        "IT.08": {
+          "cities": 9,
+          "examined": 9,
+          "linked_candidates": 5
+        },
+        "IT.09": {
+          "cities": 85,
+          "examined": 85,
+          "linked_candidates": 76
+        },
+        "IT.10": {
+          "cities": 12,
+          "examined": 12,
+          "linked_candidates": 8
+        },
+        "IT.11": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "IT.12": {
+          "cities": 58,
+          "examined": 58,
+          "linked_candidates": 58
+        },
+        "IT.13": {
+          "cities": 45,
+          "examined": 45,
+          "linked_candidates": 45
+        },
+        "IT.14": {
+          "cities": 14,
+          "examined": 14,
+          "linked_candidates": 13
+        },
+        "IT.15": {
+          "cities": 48,
+          "examined": 48,
+          "linked_candidates": 43
+        },
+        "IT.16": {
+          "cities": 28,
+          "examined": 28,
+          "linked_candidates": 26
+        },
+        "IT.17": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 0
+        },
+        "IT.18": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "IT.19": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "IT.20": {
+          "cities": 27,
+          "examined": 8,
+          "linked_candidates": 0
+        },
+        "LI.11": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "LT.56": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "LT.57": {
+          "cities": 7,
+          "examined": 7,
+          "linked_candidates": 7
+        },
+        "LT.58": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "LT.59": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "LT.60": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "LT.61": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "LT.62": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "LT.63": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "LT.64": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "LT.65": {
+          "cities": 14,
+          "examined": 14,
+          "linked_candidates": 12
+        },
+        "LU.ES": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "LU.LU": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "LV.06": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "LV.10": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "LV.11": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "LV.13": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "LV.16": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "LV.21": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "LV.23": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "LV.25": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "LV.31": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "LV.32": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "MC.00": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "MD.51": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "MD.57": {
+          "cities": 7,
+          "examined": 7,
+          "linked_candidates": 7
+        },
+        "MD.58": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "MD.60": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MD.62": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MD.64": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MD.67": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MD.73": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MD.82": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MD.87": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MD.92": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "ME.12": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "ME.16": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "MK.06": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.18": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.33": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.43": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.46": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.52": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "MK.59": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.84": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.98": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.A5": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.C3": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.D4": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.D6": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.D7": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.E2": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.E3": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.E6": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.E7": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.E8": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.F1": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "MK.F6": {
+          "cities": 7,
+          "examined": 7,
+          "linked_candidates": 6
+        },
+        "MT.EST": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "MT.NOR": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "MT.PRT": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "NL.01": {
+          "cities": 4,
+          "examined": 3,
+          "linked_candidates": 0
+        },
+        "NL.02": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NL.03": {
+          "cities": 24,
+          "examined": 18,
+          "linked_candidates": 0
+        },
+        "NL.04": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NL.05": {
+          "cities": 12,
+          "examined": 12,
+          "linked_candidates": 10
+        },
+        "NL.06": {
+          "cities": 26,
+          "examined": 15,
+          "linked_candidates": 0
+        },
+        "NL.07": {
+          "cities": 35,
+          "examined": 35,
+          "linked_candidates": 31
+        },
+        "NL.09": {
+          "cities": 15,
+          "examined": 15,
+          "linked_candidates": 10
+        },
+        "NL.10": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NL.11": {
+          "cities": 39,
+          "examined": 39,
+          "linked_candidates": 28
+        },
+        "NL.15": {
+          "cities": 17,
+          "examined": 17,
+          "linked_candidates": 16
+        },
+        "NL.16": {
+          "cities": 5,
+          "examined": 3,
+          "linked_candidates": 0
+        },
+        "NO.01": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.04": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.08": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.09": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.12": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.13": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.14": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.17": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.18": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.20": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.21": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.34": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.42": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "NO.46": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "PL.72": {
+          "cities": 35,
+          "examined": 35,
+          "linked_candidates": 14
+        },
+        "PL.73": {
+          "cities": 9,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "PL.74": {
+          "cities": 16,
+          "examined": 16,
+          "linked_candidates": 0
+        },
+        "PL.75": {
+          "cities": 12,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "PL.76": {
+          "cities": 6,
+          "examined": 3,
+          "linked_candidates": 0
+        },
+        "PL.77": {
+          "cities": 14,
+          "examined": 5,
+          "linked_candidates": 0
+        },
+        "PL.78": {
+          "cities": 41,
+          "examined": 4,
+          "linked_candidates": 0
+        },
+        "PL.79": {
+          "cities": 7,
+          "examined": 7,
+          "linked_candidates": 0
+        },
+        "PL.80": {
+          "cities": 10,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "PL.81": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "PL.82": {
+          "cities": 22,
+          "examined": 22,
+          "linked_candidates": 8
+        },
+        "PL.83": {
+          "cities": 36,
+          "examined": 36,
+          "linked_candidates": 16
+        },
+        "PL.84": {
+          "cities": 6,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "PL.85": {
+          "cities": 12,
+          "examined": 2,
+          "linked_candidates": 0
+        },
+        "PL.86": {
+          "cities": 20,
+          "examined": 9,
+          "linked_candidates": 0
+        },
+        "PL.87": {
+          "cities": 12,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "PT.02": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 4
+        },
+        "PT.03": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "PT.04": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "PT.05": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "PT.06": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "PT.07": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "PT.08": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "PT.09": {
+          "cities": 7,
+          "examined": 7,
+          "linked_candidates": 3
+        },
+        "PT.10": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 4
+        },
+        "PT.11": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "PT.13": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "PT.14": {
+          "cities": 43,
+          "examined": 43,
+          "linked_candidates": 41
+        },
+        "PT.16": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "PT.17": {
+          "cities": 28,
+          "examined": 28,
+          "linked_candidates": 24
+        },
+        "PT.18": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "PT.19": {
+          "cities": 14,
+          "examined": 14,
+          "linked_candidates": 14
+        },
+        "PT.20": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "PT.22": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "PT.23": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RO.01": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "RO.02": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RO.03": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "RO.04": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "RO.05": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RO.06": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RO.07": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.08": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RO.09": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "RO.10": {
+          "cities": 7,
+          "examined": 7,
+          "linked_candidates": 7
+        },
+        "RO.11": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.12": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.13": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 4
+        },
+        "RO.14": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "RO.15": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.16": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.17": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RO.18": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.19": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.20": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.21": {
+          "cities": 6,
+          "examined": 6,
+          "linked_candidates": 6
+        },
+        "RO.22": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "RO.23": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.25": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "RO.26": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RO.27": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "RO.28": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "RO.29": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "RO.30": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 1
+        },
+        "RO.31": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RO.32": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.33": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.34": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "RO.35": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "RO.36": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.37": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RO.38": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "RO.39": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RO.40": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RO.41": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RO.42": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RO.43": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RS.SE": {
+          "cities": 29,
+          "examined": 29,
+          "linked_candidates": 28
+        },
+        "RS.VO": {
+          "cities": 15,
+          "examined": 15,
+          "linked_candidates": 15
+        },
+        "RU.01": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "RU.06": {
+          "cities": 11,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.07": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "RU.08": {
+          "cities": 20,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.09": {
+          "cities": 8,
+          "examined": 8,
+          "linked_candidates": 0
+        },
+        "RU.10": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.12": {
+          "cities": 6,
+          "examined": 6,
+          "linked_candidates": 6
+        },
+        "RU.13": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.16": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.17": {
+          "cities": 9,
+          "examined": 9,
+          "linked_candidates": 9
+        },
+        "RU.19": {
+          "cities": 7,
+          "examined": 7,
+          "linked_candidates": 6
+        },
+        "RU.21": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.22": {
+          "cities": 7,
+          "examined": 7,
+          "linked_candidates": 7
+        },
+        "RU.23": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.24": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "RU.25": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.27": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "RU.28": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.33": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.34": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.37": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.38": {
+          "cities": 45,
+          "examined": 45,
+          "linked_candidates": 42
+        },
+        "RU.41": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.42": {
+          "cities": 27,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.43": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.45": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.46": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.47": {
+          "cities": 81,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.48": {
+          "cities": 91,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.49": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.50": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.51": {
+          "cities": 17,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.52": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.55": {
+          "cities": 11,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.56": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.57": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.60": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.61": {
+          "cities": 20,
+          "examined": 20,
+          "linked_candidates": 20
+        },
+        "RU.62": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.65": {
+          "cities": 11,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.66": {
+          "cities": 30,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.67": {
+          "cities": 13,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "RU.68": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "RU.69": {
+          "cities": 7,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.70": {
+          "cities": 23,
+          "examined": 23,
+          "linked_candidates": 21
+        },
+        "RU.71": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.72": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.73": {
+          "cities": 15,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.76": {
+          "cities": 11,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.77": {
+          "cities": 10,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.80": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.81": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.83": {
+          "cities": 9,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.84": {
+          "cities": 9,
+          "examined": 9,
+          "linked_candidates": 9
+        },
+        "RU.85": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.86": {
+          "cities": 13,
+          "examined": 8,
+          "linked_candidates": 0
+        },
+        "RU.88": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "RU.90": {
+          "cities": 16,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.02": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.03": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.05": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.06": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.07": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.08": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.09": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.10": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.12": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.14": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.15": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.16": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.18": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.21": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.22": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.23": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.24": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.25": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.26": {
+          "cities": 25,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.27": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SE.28": {
+          "cities": 14,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SI.11": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SI.50": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SI.52": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SI.61": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SI.D7": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SI.J2": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SI.J7": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SK.01": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SK.02": {
+          "cities": 10,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SK.03": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SK.04": {
+          "cities": 7,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SK.05": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SK.06": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SK.07": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SK.08": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "SM.07": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "TR.02": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "TR.03": {
+          "cities": 6,
+          "examined": 6,
+          "linked_candidates": 6
+        },
+        "TR.04": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "TR.05": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "TR.07": {
+          "cities": 11,
+          "examined": 11,
+          "linked_candidates": 11
+        },
+        "TR.08": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.09": {
+          "cities": 6,
+          "examined": 6,
+          "linked_candidates": 5
+        },
+        "TR.10": {
+          "cities": 8,
+          "examined": 8,
+          "linked_candidates": 8
+        },
+        "TR.11": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.12": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.13": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "TR.14": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.15": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.16": {
+          "cities": 13,
+          "examined": 13,
+          "linked_candidates": 13
+        },
+        "TR.17": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "TR.19": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "TR.20": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.21": {
+          "cities": 6,
+          "examined": 6,
+          "linked_candidates": 6
+        },
+        "TR.22": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "TR.23": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "TR.24": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.25": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "TR.26": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.28": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "TR.31": {
+          "cities": 10,
+          "examined": 10,
+          "linked_candidates": 10
+        },
+        "TR.32": {
+          "cities": 7,
+          "examined": 7,
+          "linked_candidates": 7
+        },
+        "TR.33": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "TR.34": {
+          "cities": 33,
+          "examined": 33,
+          "linked_candidates": 32
+        },
+        "TR.35": {
+          "cities": 23,
+          "examined": 23,
+          "linked_candidates": 22
+        },
+        "TR.37": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.38": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "TR.39": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "TR.40": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.41": {
+          "cities": 6,
+          "examined": 6,
+          "linked_candidates": 6
+        },
+        "TR.43": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "TR.44": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "TR.45": {
+          "cities": 9,
+          "examined": 9,
+          "linked_candidates": 9
+        },
+        "TR.46": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "TR.48": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 3
+        },
+        "TR.49": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "TR.50": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.52": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "TR.53": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "TR.54": {
+          "cities": 8,
+          "examined": 8,
+          "linked_candidates": 8
+        },
+        "TR.55": {
+          "cities": 6,
+          "examined": 6,
+          "linked_candidates": 6
+        },
+        "TR.57": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.58": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "TR.59": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "TR.60": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "TR.61": {
+          "cities": 7,
+          "examined": 7,
+          "linked_candidates": 7
+        },
+        "TR.62": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.63": {
+          "cities": 8,
+          "examined": 8,
+          "linked_candidates": 8
+        },
+        "TR.64": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.65": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.66": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "TR.68": {
+          "cities": 13,
+          "examined": 13,
+          "linked_candidates": 12
+        },
+        "TR.69": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.70": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.71": {
+          "cities": 10,
+          "examined": 10,
+          "linked_candidates": 10
+        },
+        "TR.72": {
+          "cities": 6,
+          "examined": 6,
+          "linked_candidates": 6
+        },
+        "TR.73": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.74": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.75": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.76": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.77": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.78": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.79": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.80": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 3
+        },
+        "TR.81": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "TR.82": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.83": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.84": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "TR.85": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 5
+        },
+        "TR.86": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.87": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.88": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.89": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.90": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.91": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "TR.92": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "TR.93": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "UA.01": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.02": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.03": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.04": {
+          "cities": 19,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.05": {
+          "cities": 49,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.06": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.07": {
+          "cities": 16,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.08": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.09": {
+          "cities": 7,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.10": {
+          "cities": 7,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.11": {
+          "cities": 13,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.12": {
+          "cities": 52,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.13": {
+          "cities": 15,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.14": {
+          "cities": 22,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.15": {
+          "cities": 15,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.16": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.17": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.18": {
+          "cities": 11,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.19": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.20": {
+          "cities": 2,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.21": {
+          "cities": 10,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.22": {
+          "cities": 3,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.23": {
+          "cities": 7,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.24": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.25": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.26": {
+          "cities": 6,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "UA.27": {
+          "cities": 8,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "VA.city-state": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "XK.10096138": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "XK.10096859": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "XK.10097357": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "XK.10097358": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "XK.10097359": {
+          "cities": 2,
+          "examined": 2,
+          "linked_candidates": 2
+        },
+        "XK.10097360": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        },
+        "XK.10097361": {
+          "cities": 3,
+          "examined": 3,
+          "linked_candidates": 3
+        }
+      }
+    },
+    "na": {
+      "cities_with_any_candidate": 2165,
+      "cities_with_both_directions": 1647,
+      "weak_components": 970,
+      "largest_component": 833,
+      "roundtrip_at_largest_anchor": 208,
+      "catalogue_cities": 3078,
+      "total": 3078,
+      "active": 0,
+      "verified": 0,
+      "excluded_or_pending": 0,
+      "examined_in_source_extent": 2489,
+      "nearby_road_anchors": 2336,
+      "directed_candidate_corridors": 3887,
+      "overlap_directions_held": 0,
+      "unexamined_cities": 589,
+      "confirmed_city_connections": 0,
+      "activated": 0,
+      "regions": {
+        "CA.01": {
+          "cities": 22,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CA.02": {
+          "cities": 85,
+          "examined": 70,
+          "linked_candidates": 57
+        },
+        "CA.03": {
+          "cities": 14,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CA.04": {
+          "cities": 6,
+          "examined": 6,
+          "linked_candidates": 6
+        },
+        "CA.05": {
+          "cities": 7,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CA.07": {
+          "cities": 8,
+          "examined": 8,
+          "linked_candidates": 0
+        },
+        "CA.08": {
+          "cities": 147,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CA.09": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 0
+        },
+        "CA.10": {
+          "cities": 95,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CA.11": {
+          "cities": 11,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CA.12": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "CA.13": {
+          "cities": 1,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "MX.02": {
+          "cities": 10,
+          "examined": 10,
+          "linked_candidates": 9
+        },
+        "MX.06": {
+          "cities": 11,
+          "examined": 11,
+          "linked_candidates": 11
+        },
+        "MX.07": {
+          "cities": 19,
+          "examined": 19,
+          "linked_candidates": 18
+        },
+        "MX.19": {
+          "cities": 18,
+          "examined": 18,
+          "linked_candidates": 17
+        },
+        "MX.26": {
+          "cities": 15,
+          "examined": 15,
+          "linked_candidates": 15
+        },
+        "MX.28": {
+          "cities": 12,
+          "examined": 12,
+          "linked_candidates": 12
+        },
+        "US.AK": {
+          "cities": 4,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "US.AL": {
+          "cities": 32,
+          "examined": 32,
+          "linked_candidates": 32
+        },
+        "US.AR": {
+          "cities": 22,
+          "examined": 22,
+          "linked_candidates": 22
+        },
+        "US.AZ": {
+          "cities": 49,
+          "examined": 3,
+          "linked_candidates": 1
+        },
+        "US.CA": {
+          "cities": 392,
+          "examined": 392,
+          "linked_candidates": 361
+        },
+        "US.CO": {
+          "cities": 39,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "US.CT": {
+          "cities": 48,
+          "examined": 48,
+          "linked_candidates": 44
+        },
+        "US.DC": {
+          "cities": 12,
+          "examined": 12,
+          "linked_candidates": 12
+        },
+        "US.DE": {
+          "cities": 4,
+          "examined": 4,
+          "linked_candidates": 4
+        },
+        "US.FL": {
+          "cities": 203,
+          "examined": 203,
+          "linked_candidates": 185
+        },
+        "US.GA": {
+          "cities": 54,
+          "examined": 13,
+          "linked_candidates": 2
+        },
+        "US.IA": {
+          "cities": 24,
+          "examined": 24,
+          "linked_candidates": 24
+        },
+        "US.ID": {
+          "cities": 16,
+          "examined": 4,
+          "linked_candidates": 1
+        },
+        "US.IL": {
+          "cities": 164,
+          "examined": 164,
+          "linked_candidates": 163
+        },
+        "US.IN": {
+          "cities": 46,
+          "examined": 46,
+          "linked_candidates": 46
+        },
+        "US.KS": {
+          "cities": 23,
+          "examined": 23,
+          "linked_candidates": 23
+        },
+        "US.KY": {
+          "cities": 22,
+          "examined": 18,
+          "linked_candidates": 3
+        },
+        "US.LA": {
+          "cities": 23,
+          "examined": 23,
+          "linked_candidates": 22
+        },
+        "US.MA": {
+          "cities": 100,
+          "examined": 100,
+          "linked_candidates": 99
+        },
+        "US.MD": {
+          "cities": 73,
+          "examined": 73,
+          "linked_candidates": 72
+        },
+        "US.ME": {
+          "cities": 9,
+          "examined": 9,
+          "linked_candidates": 9
+        },
+        "US.MI": {
+          "cities": 67,
+          "examined": 67,
+          "linked_candidates": 66
+        },
+        "US.MN": {
+          "cities": 58,
+          "examined": 58,
+          "linked_candidates": 58
+        },
+        "US.MO": {
+          "cities": 39,
+          "examined": 39,
+          "linked_candidates": 39
+        },
+        "US.MS": {
+          "cities": 21,
+          "examined": 21,
+          "linked_candidates": 21
+        },
+        "US.MT": {
+          "cities": 7,
+          "examined": 0,
+          "linked_candidates": 0
+        },
+        "US.NC": {
+          "cities": 48,
+          "examined": 11,
+          "linked_candidates": 0
+        },
+        "US.ND": {
+          "cities": 8,
+          "examined": 2,
+          "linked_candidates": 1
+        },
+        "US.NE": {
+          "cities": 10,
+          "examined": 10,
+          "linked_candidates": 10
+        },
+        "US.NH": {
+          "cities": 13,
+          "examined": 13,
+          "linked_candidates": 13
+        },
+        "US.NJ": {
+          "cities": 94,
+          "examined": 94,
+          "linked_candidates": 61
+        },
+        "US.NM": {
+          "cities": 13,
+          "examined": 13,
+          "linked_candidates": 12
+        },
+        "US.NV": {
+          "cities": 15,
+          "examined": 15,
+          "linked_candidates": 14
+        },
+        "US.NY": {
+          "cities": 183,
+          "examined": 183,
+          "linked_candidates": 164
+        },
+        "US.OH": {
+          "cities": 90,
+          "examined": 90,
+          "linked_candidates": 90
+        },
+        "US.OK": {
+          "cities": 23,
+          "examined": 23,
+          "linked_candidates": 18
+        },
+        "US.OR": {
+          "cities": 31,
+          "examined": 9,
+          "linked_candidates": 0
+        },
+        "US.PA": {
+          "cities": 63,
+          "examined": 49,
+          "linked_candidates": 1
+        },
+        "US.RI": {
+          "cities": 17,
+          "examined": 17,
+          "linked_candidates": 17
+        },
+        "US.SC": {
+          "cities": 27,
+          "examined": 27,
+          "linked_candidates": 24
+        },
+        "US.SD": {
+          "cities": 5,
+          "examined": 5,
+          "linked_candidates": 4
+        },
+        "US.TN": {
+          "cities": 37,
+          "examined": 37,
+          "linked_candidates": 37
+        },
+        "US.TX": {
+          "cities": 149,
+          "examined": 149,
+          "linked_candidates": 139
+        },
+        "US.UT": {
+          "cities": 43,
+          "examined": 43,
+          "linked_candidates": 43
+        },
+        "US.VA": {
+          "cities": 58,
+          "examined": 33,
+          "linked_candidates": 0
+        },
+        "US.VT": {
+          "cities": 1,
+          "examined": 1,
+          "linked_candidates": 1
+        },
+        "US.WA": {
+          "cities": 67,
+          "examined": 67,
+          "linked_candidates": 57
+        },
+        "US.WI": {
+          "cities": 39,
+          "examined": 26,
+          "linked_candidates": 2
+        },
+        "US.WV": {
+          "cities": 5,
+          "examined": 4,
+          "linked_candidates": 3
+        },
+        "US.WY": {
+          "cities": 5,
+          "examined": 0,
+          "linked_candidates": 0
+        }
+      }
+    }
+  },
+  "baseline_directed_corridors": 8809,
+  "new_directed_corridors": 40,
+  "total_directed_corridors": 8849,
+  "replayed_candidate_corridors": 40,
+  "baseline_replay_evidence_count": 9332,
+  "total_replay_evidence_count": 9372,
+  "baseline_package_sha256": "79fa9db4f6e0a8a7b0717495e14ba689abb7097879ee98c47f8a3e687c689891",
+  "alternative_directions_held": 0,
+  "regional_graphs_prepared": 7,
+  "regional_graphs_processed": 7,
+  "held_regional_graphs": [],
+  "seam_checks": [],
+  "published_scope_held": 10,
+  "regions_processed": [
+    {
+      "world": "eu",
+      "region": "Albania",
+      "cities": 21,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Bremen",
+      "cities": 11,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Connecticut",
+      "cities": 60,
+      "corridors": 63,
+      "facilities": 22
+    },
+    {
+      "world": "na",
+      "region": "Delaware",
+      "cities": 19,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Hamburg",
+      "cities": 50,
+      "corridors": 11,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Kosovo",
+      "cities": 17,
+      "corridors": 10,
+      "facilities": 10
+    },
+    {
+      "world": "eu",
+      "region": "Liechtenstein",
+      "cities": 1,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Luxembourg",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Montenegro",
+      "cities": 2,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "New-Brunswick",
+      "cities": 6,
+      "corridors": 2,
+      "facilities": 5
+    },
+    {
+      "world": "na",
+      "region": "New-Jersey",
+      "cities": 223,
+      "corridors": 66,
+      "facilities": 11
+    },
+    {
+      "world": "eu",
+      "region": "North-Macedonia",
+      "cities": 27,
+      "corridors": 7,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "Nova-Scotia",
+      "cities": 13,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Prince-Edward-Island",
+      "cities": 1,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Rhode-Island",
+      "cities": 23,
+      "corridors": 19,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Saarland",
+      "cities": 14,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Slaskie",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Albania",
+      "cities": 21,
+      "corridors": 16,
+      "facilities": 19
+    },
+    {
+      "world": "eu",
+      "region": "Andalucia",
+      "cities": 89,
+      "corridors": 70,
+      "facilities": 28
+    },
+    {
+      "world": "eu",
+      "region": "Arnsberg Regbez",
+      "cities": 123,
+      "corridors": 26,
+      "facilities": 6
+    },
+    {
+      "world": "eu",
+      "region": "Basque-Country",
+      "cities": 29,
+      "corridors": 12,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Belgium",
+      "cities": 111,
+      "corridors": 171,
+      "facilities": 18
+    },
+    {
+      "world": "eu",
+      "region": "Belgium",
+      "cities": 114,
+      "corridors": 83,
+      "facilities": 15
+    },
+    {
+      "world": "eu",
+      "region": "Berlin",
+      "cities": 67,
+      "corridors": 34,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Bremen",
+      "cities": 11,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Bulgaria",
+      "cities": 45,
+      "corridors": 20,
+      "facilities": 22
+    },
+    {
+      "world": "eu",
+      "region": "Cataluna",
+      "cities": 114,
+      "corridors": 127,
+      "facilities": 11
+    },
+    {
+      "world": "eu",
+      "region": "Centro",
+      "cities": 115,
+      "corridors": 120,
+      "facilities": 60
+    },
+    {
+      "world": "eu",
+      "region": "Cyprus",
+      "cities": 14,
+      "corridors": 4,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "Delaware",
+      "cities": 24,
+      "corridors": 4,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Derbyshire",
+      "cities": 56,
+      "corridors": 16,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Detmold Regbez",
+      "cities": 56,
+      "corridors": 8,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Dolnoslaskie",
+      "cities": 46,
+      "corridors": 7,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Duesseldorf",
+      "cities": 119,
+      "corridors": 34,
+      "facilities": 4
+    },
+    {
+      "world": "eu",
+      "region": "Durham",
+      "cities": 28,
+      "corridors": 15,
+      "facilities": 5
+    },
+    {
+      "world": "eu",
+      "region": "Essex",
+      "cities": 72,
+      "corridors": 42,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Galicia",
+      "cities": 22,
+      "corridors": 30,
+      "facilities": 18
+    },
+    {
+      "world": "eu",
+      "region": "Belgium",
+      "cities": 20,
+      "corridors": 13,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Belgium",
+      "cities": 6,
+      "corridors": 5,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Cataluna",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Centro",
+      "cities": 17,
+      "corridors": 17,
+      "facilities": 6
+    },
+    {
+      "world": "eu",
+      "region": "Detmold Regbez",
+      "cities": 3,
+      "corridors": 2,
+      "facilities": 4
+    },
+    {
+      "world": "eu",
+      "region": "Greater London",
+      "cities": 28,
+      "corridors": 22,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Greater Manchester",
+      "cities": 8,
+      "corridors": 7,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Hamburg",
+      "cities": 15,
+      "corridors": 9,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Hungary",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Isole",
+      "cities": 12,
+      "corridors": 12,
+      "facilities": 12
+    },
+    {
+      "world": "eu",
+      "region": "Karlsruhe Regbez",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Kosovo",
+      "cities": 8,
+      "corridors": 7,
+      "facilities": 4
+    },
+    {
+      "world": "eu",
+      "region": "Madrid",
+      "cities": 18,
+      "corridors": 9,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Muenster Regbez",
+      "cities": 10,
+      "corridors": 11,
+      "facilities": 8
+    },
+    {
+      "world": "eu",
+      "region": "Murcia",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 6
+    },
+    {
+      "world": "eu",
+      "region": "Nord Ovest",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 6
+    },
+    {
+      "world": "eu",
+      "region": "Nord Ovest",
+      "cities": 32,
+      "corridors": 23,
+      "facilities": 14
+    },
+    {
+      "world": "eu",
+      "region": "Basque-Country",
+      "cities": 7,
+      "corridors": 6,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Romania",
+      "cities": 10,
+      "corridors": 7,
+      "facilities": 3
+    },
+    {
+      "world": "eu",
+      "region": "Saarland",
+      "cities": 6,
+      "corridors": 5,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Serbia",
+      "cities": 7,
+      "corridors": 7,
+      "facilities": 8
+    },
+    {
+      "world": "eu",
+      "region": "South Fed District",
+      "cities": 7,
+      "corridors": 7,
+      "facilities": 11
+    },
+    {
+      "world": "eu",
+      "region": "Stuttgart Regbez",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Sud",
+      "cities": 25,
+      "corridors": 19,
+      "facilities": 14
+    },
+    {
+      "world": "eu",
+      "region": "Turkey East",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Turkey West",
+      "cities": 20,
+      "corridors": 11,
+      "facilities": 3
+    },
+    {
+      "world": "eu",
+      "region": "Valencia",
+      "cities": 7,
+      "corridors": 7,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Wales",
+      "cities": 8,
+      "corridors": 7,
+      "facilities": 6
+    },
+    {
+      "world": "na",
+      "region": "Mexico border states",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "California",
+      "cities": 48,
+      "corridors": 32,
+      "facilities": 5
+    },
+    {
+      "world": "na",
+      "region": "California",
+      "cities": 8,
+      "corridors": 5,
+      "facilities": 3
+    },
+    {
+      "world": "na",
+      "region": "British Columbia",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "California",
+      "cities": 10,
+      "corridors": 6,
+      "facilities": 5
+    },
+    {
+      "world": "na",
+      "region": "California",
+      "cities": 5,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "California",
+      "cities": 86,
+      "corridors": 62,
+      "facilities": 6
+    },
+    {
+      "world": "na",
+      "region": "British Columbia",
+      "cities": 33,
+      "corridors": 28,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "Alabama",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Arkansas",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 4
+    },
+    {
+      "world": "na",
+      "region": "Connecticut",
+      "cities": 9,
+      "corridors": 6,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "District Of Columbia",
+      "cities": 5,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Florida",
+      "cities": 27,
+      "corridors": 16,
+      "facilities": 1
+    },
+    {
+      "world": "na",
+      "region": "Florida",
+      "cities": 42,
+      "corridors": 28,
+      "facilities": 3
+    },
+    {
+      "world": "na",
+      "region": "Illinois",
+      "cities": 28,
+      "corridors": 19,
+      "facilities": 1
+    },
+    {
+      "world": "na",
+      "region": "Indiana",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Kansas",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 1
+    },
+    {
+      "world": "na",
+      "region": "Maryland",
+      "cities": 25,
+      "corridors": 16,
+      "facilities": 3
+    },
+    {
+      "world": "na",
+      "region": "Massachusetts",
+      "cities": 7,
+      "corridors": 5,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Michigan",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "Minnesota",
+      "cities": 6,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Missouri",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Nevada",
+      "cities": 4,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "New-Mexico",
+      "cities": 3,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "New York",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Ohio",
+      "cities": 8,
+      "corridors": 7,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Tennessee",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Texas",
+      "cities": 6,
+      "corridors": 4,
+      "facilities": 1
+    },
+    {
+      "world": "na",
+      "region": "Texas",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Texas",
+      "cities": 14,
+      "corridors": 9,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "Texas",
+      "cities": 4,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Washington",
+      "cities": 10,
+      "corridors": 6,
+      "facilities": 7
+    },
+    {
+      "world": "eu",
+      "region": "Galicia",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 4
+    },
+    {
+      "world": "eu",
+      "region": "Kent",
+      "cities": 7,
+      "corridors": 4,
+      "facilities": 8
+    },
+    {
+      "world": "eu",
+      "region": "Merseyside",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Noord Holland",
+      "cities": 11,
+      "corridors": 9,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Pomorskie",
+      "cities": 7,
+      "corridors": 6,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Tyne And Wear",
+      "cities": 3,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Louisiana",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "West Midlands",
+      "cities": 6,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Durham",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Essex",
+      "cities": 6,
+      "corridors": 6,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Hertfordshire",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Surrey",
+      "cities": 6,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "West Yorkshire",
+      "cities": 10,
+      "corridors": 8,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Moravskoslezky",
+      "cities": 5,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Overijssel",
+      "cities": 6,
+      "corridors": 4,
+      "facilities": 1
+    },
+    {
+      "world": "na",
+      "region": "Oklahoma",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Utrecht",
+      "cities": 5,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Derbyshire",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Hampshire",
+      "cities": 7,
+      "corridors": 5,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Lithuania",
+      "cities": 13,
+      "corridors": 10,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Sachsen Anhalt",
+      "cities": 11,
+      "corridors": 10,
+      "facilities": 6
+    },
+    {
+      "world": "eu",
+      "region": "Greater London",
+      "cities": 125,
+      "corridors": 121,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Greater Manchester",
+      "cities": 63,
+      "corridors": 68,
+      "facilities": 4
+    },
+    {
+      "world": "eu",
+      "region": "Greece",
+      "cities": 100,
+      "corridors": 31,
+      "facilities": 20
+    },
+    {
+      "world": "eu",
+      "region": "Hamburg",
+      "cities": 52,
+      "corridors": 10,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Hampshire",
+      "cities": 38,
+      "corridors": 14,
+      "facilities": 5
+    },
+    {
+      "world": "eu",
+      "region": "Hertfordshire",
+      "cities": 85,
+      "corridors": 10,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Hungary",
+      "cities": 112,
+      "corridors": 137,
+      "facilities": 71
+    },
+    {
+      "world": "eu",
+      "region": "Ile De France",
+      "cities": 204,
+      "corridors": 276,
+      "facilities": 6
+    },
+    {
+      "world": "eu",
+      "region": "Isole",
+      "cities": 146,
+      "corridors": 81,
+      "facilities": 44
+    },
+    {
+      "world": "eu",
+      "region": "Karlsruhe Regbez",
+      "cities": 83,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Kent",
+      "cities": 52,
+      "corridors": 16,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Koeln",
+      "cities": 114,
+      "corridors": 58,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Kosovo",
+      "cities": 17,
+      "corridors": 17,
+      "facilities": 14
+    },
+    {
+      "world": "eu",
+      "region": "Lancashire",
+      "cities": 70,
+      "corridors": 40,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Lithuania",
+      "cities": 30,
+      "corridors": 30,
+      "facilities": 17
+    },
+    {
+      "world": "eu",
+      "region": "Luxembourg",
+      "cities": 2,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Madrid",
+      "cities": 139,
+      "corridors": 218,
+      "facilities": 15
+    },
+    {
+      "world": "na",
+      "region": "Maine",
+      "cities": 12,
+      "corridors": 15,
+      "facilities": 9
+    },
+    {
+      "world": "eu",
+      "region": "Malta",
+      "cities": 5,
+      "corridors": 7,
+      "facilities": 4
+    },
+    {
+      "world": "na",
+      "region": "Maryland",
+      "cities": 148,
+      "corridors": 108,
+      "facilities": 14
+    },
+    {
+      "world": "eu",
+      "region": "Merseyside",
+      "cities": 40,
+      "corridors": 35,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Mexico border states",
+      "cities": 85,
+      "corridors": 151,
+      "facilities": 153
+    },
+    {
+      "world": "eu",
+      "region": "Moldova",
+      "cities": 20,
+      "corridors": 38,
+      "facilities": 27
+    },
+    {
+      "world": "eu",
+      "region": "Montenegro",
+      "cities": 2,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Moravskoslezky",
+      "cities": 19,
+      "corridors": 9,
+      "facilities": 4
+    },
+    {
+      "world": "eu",
+      "region": "Muenster Regbez",
+      "cities": 100,
+      "corridors": 28,
+      "facilities": 10
+    },
+    {
+      "world": "eu",
+      "region": "Murcia",
+      "cities": 32,
+      "corridors": 31,
+      "facilities": 4
+    },
+    {
+      "world": "na",
+      "region": "Nevada",
+      "cities": 39,
+      "corridors": 21,
+      "facilities": 6
+    },
+    {
+      "world": "na",
+      "region": "New-Brunswick",
+      "cities": 9,
+      "corridors": 7,
+      "facilities": 6
+    },
+    {
+      "world": "na",
+      "region": "New-Hampshire",
+      "cities": 27,
+      "corridors": 25,
+      "facilities": 3
+    },
+    {
+      "world": "na",
+      "region": "New-Mexico",
+      "cities": 16,
+      "corridors": 16,
+      "facilities": 19
+    },
+    {
+      "world": "eu",
+      "region": "Noord Holland",
+      "cities": 56,
+      "corridors": 31,
+      "facilities": 6
+    },
+    {
+      "world": "na",
+      "region": "California",
+      "cities": 115,
+      "corridors": 87,
+      "facilities": 40
+    },
+    {
+      "world": "na",
+      "region": "California",
+      "cities": 105,
+      "corridors": 56,
+      "facilities": 16
+    },
+    {
+      "world": "eu",
+      "region": "Nord Ovest",
+      "cities": 121,
+      "corridors": 99,
+      "facilities": 13
+    },
+    {
+      "world": "eu",
+      "region": "Nord Ovest",
+      "cities": 138,
+      "corridors": 81,
+      "facilities": 35
+    },
+    {
+      "world": "eu",
+      "region": "North Caucasus Fed District",
+      "cities": 65,
+      "corridors": 108,
+      "facilities": 76
+    },
+    {
+      "world": "eu",
+      "region": "North-Macedonia",
+      "cities": 27,
+      "corridors": 39,
+      "facilities": 19
+    },
+    {
+      "world": "na",
+      "region": "Nova-Scotia",
+      "cities": 13,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "British Columbia",
+      "cities": 6,
+      "corridors": 2,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Overijssel",
+      "cities": 26,
+      "corridors": 20,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "Prince-Edward-Island",
+      "cities": 1,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Pomorskie",
+      "cities": 27,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Portugal",
+      "cities": 125,
+      "corridors": 171,
+      "facilities": 80
+    },
+    {
+      "world": "eu",
+      "region": "Praha",
+      "cities": 24,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Andalucia",
+      "cities": 6,
+      "corridors": 3,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Arnsberg Regbez",
+      "cities": 20,
+      "corridors": 20,
+      "facilities": 4
+    },
+    {
+      "world": "eu",
+      "region": "Berlin",
+      "cities": 33,
+      "corridors": 20,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Bulgaria",
+      "cities": 12,
+      "corridors": 8,
+      "facilities": 8
+    },
+    {
+      "world": "eu",
+      "region": "Cataluna",
+      "cities": 14,
+      "corridors": 7,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Dolnoslaskie",
+      "cities": 10,
+      "corridors": 11,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Duesseldorf",
+      "cities": 30,
+      "corridors": 29,
+      "facilities": 7
+    },
+    {
+      "world": "eu",
+      "region": "Greece",
+      "cities": 27,
+      "corridors": 20,
+      "facilities": 4
+    },
+    {
+      "world": "eu",
+      "region": "Hungary",
+      "cities": 29,
+      "corridors": 19,
+      "facilities": 10
+    },
+    {
+      "world": "eu",
+      "region": "Ile De France",
+      "cities": 47,
+      "corridors": 37,
+      "facilities": 3
+    },
+    {
+      "world": "eu",
+      "region": "Koeln",
+      "cities": 26,
+      "corridors": 19,
+      "facilities": 5
+    },
+    {
+      "world": "na",
+      "region": "New-Jersey",
+      "cities": 27,
+      "corridors": 17,
+      "facilities": 6
+    },
+    {
+      "world": "eu",
+      "region": "Portugal",
+      "cities": 25,
+      "corridors": 20,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Slaskie",
+      "cities": 6,
+      "corridors": 5,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Stuttgart Regbez",
+      "cities": 7,
+      "corridors": 6,
+      "facilities": 9
+    },
+    {
+      "world": "na",
+      "region": "New York",
+      "cities": 72,
+      "corridors": 58,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Zuid Holland",
+      "cities": 15,
+      "corridors": 10,
+      "facilities": 4
+    },
+    {
+      "world": "na",
+      "region": "Rhode-Island",
+      "cities": 24,
+      "corridors": 22,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Romania",
+      "cities": 105,
+      "corridors": 183,
+      "facilities": 166
+    },
+    {
+      "world": "eu",
+      "region": "Saarland",
+      "cities": 14,
+      "corridors": 7,
+      "facilities": 5
+    },
+    {
+      "world": "eu",
+      "region": "Sachsen Anhalt",
+      "cities": 84,
+      "corridors": 25,
+      "facilities": 13
+    },
+    {
+      "world": "eu",
+      "region": "Serbia",
+      "cities": 44,
+      "corridors": 66,
+      "facilities": 99
+    },
+    {
+      "world": "eu",
+      "region": "Slaskie",
+      "cities": 46,
+      "corridors": 8,
+      "facilities": 1
+    },
+    {
+      "world": "na",
+      "region": "California",
+      "cities": 187,
+      "corridors": 75,
+      "facilities": 24
+    },
+    {
+      "world": "na",
+      "region": "California",
+      "cities": 103,
+      "corridors": 49,
+      "facilities": 4
+    },
+    {
+      "world": "na",
+      "region": "California",
+      "cities": 183,
+      "corridors": 201,
+      "facilities": 14
+    },
+    {
+      "world": "na",
+      "region": "South-Dakota",
+      "cities": 6,
+      "corridors": 6,
+      "facilities": 13
+    },
+    {
+      "world": "eu",
+      "region": "South Fed District",
+      "cities": 141,
+      "corridors": 141,
+      "facilities": 128
+    },
+    {
+      "world": "na",
+      "region": "British Columbia",
+      "cities": 64,
+      "corridors": 40,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Stuttgart Regbez",
+      "cities": 66,
+      "corridors": 14,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Sud",
+      "cities": 171,
+      "corridors": 224,
+      "facilities": 56
+    },
+    {
+      "world": "eu",
+      "region": "Surrey",
+      "cities": 106,
+      "corridors": 17,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Texas",
+      "cities": 60,
+      "corridors": 74,
+      "facilities": 17
+    },
+    {
+      "world": "na",
+      "region": "Texas",
+      "cities": 39,
+      "corridors": 60,
+      "facilities": 26
+    },
+    {
+      "world": "na",
+      "region": "Texas",
+      "cities": 85,
+      "corridors": 52,
+      "facilities": 37
+    },
+    {
+      "world": "na",
+      "region": "Texas",
+      "cities": 41,
+      "corridors": 57,
+      "facilities": 23
+    },
+    {
+      "world": "eu",
+      "region": "Thueringen",
+      "cities": 53,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Turkey East",
+      "cities": 191,
+      "corridors": 354,
+      "facilities": 358
+    },
+    {
+      "world": "eu",
+      "region": "Turkey West",
+      "cities": 196,
+      "corridors": 298,
+      "facilities": 174
+    },
+    {
+      "world": "eu",
+      "region": "Tyne And Wear",
+      "cities": 24,
+      "corridors": 17,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Alabama",
+      "cities": 59,
+      "corridors": 60,
+      "facilities": 38
+    },
+    {
+      "world": "na",
+      "region": "Arkansas",
+      "cities": 34,
+      "corridors": 40,
+      "facilities": 22
+    },
+    {
+      "world": "na",
+      "region": "District Of Columbia",
+      "cities": 40,
+      "corridors": 18,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Florida",
+      "cities": 112,
+      "corridors": 141,
+      "facilities": 59
+    },
+    {
+      "world": "na",
+      "region": "Florida",
+      "cities": 147,
+      "corridors": 97,
+      "facilities": 26
+    },
+    {
+      "world": "na",
+      "region": "Illinois",
+      "cities": 206,
+      "corridors": 297,
+      "facilities": 25
+    },
+    {
+      "world": "na",
+      "region": "Indiana",
+      "cities": 146,
+      "corridors": 85,
+      "facilities": 31
+    },
+    {
+      "world": "na",
+      "region": "Iowa",
+      "cities": 26,
+      "corridors": 40,
+      "facilities": 25
+    },
+    {
+      "world": "na",
+      "region": "Kansas",
+      "cities": 30,
+      "corridors": 44,
+      "facilities": 29
+    },
+    {
+      "world": "na",
+      "region": "Louisiana",
+      "cities": 34,
+      "corridors": 40,
+      "facilities": 36
+    },
+    {
+      "world": "na",
+      "region": "Massachusetts",
+      "cities": 166,
+      "corridors": 191,
+      "facilities": 12
+    },
+    {
+      "world": "na",
+      "region": "Michigan",
+      "cities": 205,
+      "corridors": 129,
+      "facilities": 39
+    },
+    {
+      "world": "na",
+      "region": "Minnesota",
+      "cities": 67,
+      "corridors": 105,
+      "facilities": 37
+    },
+    {
+      "world": "na",
+      "region": "Mississippi",
+      "cities": 33,
+      "corridors": 37,
+      "facilities": 39
+    },
+    {
+      "world": "na",
+      "region": "Missouri",
+      "cities": 61,
+      "corridors": 76,
+      "facilities": 26
+    },
+    {
+      "world": "na",
+      "region": "Nebraska",
+      "cities": 12,
+      "corridors": 20,
+      "facilities": 35
+    },
+    {
+      "world": "na",
+      "region": "New York",
+      "cities": 322,
+      "corridors": 185,
+      "facilities": 59
+    },
+    {
+      "world": "na",
+      "region": "Ohio",
+      "cities": 103,
+      "corridors": 181,
+      "facilities": 29
+    },
+    {
+      "world": "na",
+      "region": "Oklahoma",
+      "cities": 27,
+      "corridors": 32,
+      "facilities": 30
+    },
+    {
+      "world": "na",
+      "region": "South Carolina",
+      "cities": 44,
+      "corridors": 46,
+      "facilities": 37
+    },
+    {
+      "world": "na",
+      "region": "Tennessee",
+      "cities": 59,
+      "corridors": 73,
+      "facilities": 22
+    },
+    {
+      "world": "na",
+      "region": "Utah",
+      "cities": 43,
+      "corridors": 82,
+      "facilities": 11
+    },
+    {
+      "world": "na",
+      "region": "Washington",
+      "cities": 80,
+      "corridors": 92,
+      "facilities": 30
+    },
+    {
+      "world": "eu",
+      "region": "Utrecht",
+      "cities": 46,
+      "corridors": 9,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Valencia",
+      "cities": 80,
+      "corridors": 88,
+      "facilities": 5
+    },
+    {
+      "world": "na",
+      "region": "Vermont",
+      "cities": 12,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Wales",
+      "cities": 63,
+      "corridors": 51,
+      "facilities": 4
+    },
+    {
+      "world": "eu",
+      "region": "West Midlands",
+      "cities": 41,
+      "corridors": 32,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "West Sussex",
+      "cities": 24,
+      "corridors": 18,
+      "facilities": 5
+    },
+    {
+      "world": "eu",
+      "region": "West Yorkshire",
+      "cities": 47,
+      "corridors": 24,
+      "facilities": 8
+    },
+    {
+      "world": "eu",
+      "region": "Zuid Holland",
+      "cities": 71,
+      "corridors": 13,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Albania / Greece",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Albania / Kosovo",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Albania / Montenegro",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Albania / North-Macedonia",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Andalucia / Murcia",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Andalucia / Portugal",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Arnsberg Regbez / Detmold Regbez",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Arnsberg Regbez / Duesseldorf",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Arnsberg Regbez / Koeln",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 4
+    },
+    {
+      "world": "eu",
+      "region": "Arnsberg Regbez / Muenster Regbez",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Belgium / Belgium",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 10
+    },
+    {
+      "world": "eu",
+      "region": "Belgium / Koeln",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Bulgaria / Greece",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Bulgaria / Romania",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Cataluna / Valencia",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Centro / Nord Ovest",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Centro / Sud",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 8
+    },
+    {
+      "world": "na",
+      "region": "Connecticut / New York",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 6
+    },
+    {
+      "world": "na",
+      "region": "Delaware / Maryland",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Derbyshire / Greater Manchester",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Derbyshire / West Yorkshire",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Detmold Regbez / Muenster Regbez",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Duesseldorf / Koeln",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Duesseldorf / Muenster Regbez",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Durham / Tyne And Wear",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Essex / Greater London",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 5
+    },
+    {
+      "world": "eu",
+      "region": "Essex / Hertfordshire",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Galicia / Portugal",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 3
+    },
+    {
+      "world": "eu",
+      "region": "Greater London / Hertfordshire",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Greater London / Kent",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Greater London / Surrey",
+      "cities": 3,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Greater Manchester / Lancashire",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Greater Manchester / Merseyside",
+      "cities": 3,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Greater Manchester / West Yorkshire",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Greece / North-Macedonia",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Hampshire / Surrey",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Hampshire / West Sussex",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Hungary / Romania",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Hungary / Serbia",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Karlsruhe Regbez / Stuttgart Regbez",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Kent / Surrey",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Kosovo / North-Macedonia",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Kosovo / Serbia",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Lancashire / Merseyside",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Lancashire / West Yorkshire",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Maryland / District Of Columbia",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Montenegro / Serbia",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Moravskoslezky / Slaskie",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Muenster Regbez / Overijssel",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Nevada / California",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Nevada / Utah",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "New-Brunswick / Nova-Scotia",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "New-Hampshire / Maine",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "New-Hampshire / Massachusetts",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "New-Jersey / Delaware",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "New-Jersey / New York",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "New-Mexico / Mexico border states",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Noord Holland / Utrecht",
+      "cities": 4,
+      "corridors": 2,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Noord Holland / Zuid Holland",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "California / California",
+      "cities": 3,
+      "corridors": 3,
+      "facilities": 6
+    },
+    {
+      "world": "na",
+      "region": "California / California",
+      "cities": 3,
+      "corridors": 3,
+      "facilities": 3
+    },
+    {
+      "world": "eu",
+      "region": "Nord Ovest / Nord Ovest",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "North Caucasus Fed District / South Fed District",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 8
+    },
+    {
+      "world": "eu",
+      "region": "North-Macedonia / Serbia",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "British Columbia / Washington",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Rhode-Island / Connecticut",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 4
+    },
+    {
+      "world": "na",
+      "region": "Rhode-Island / Massachusetts",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Romania / Serbia",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Saarland / Luxembourg",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Sachsen Anhalt / Thueringen",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "California / California",
+      "cities": 4,
+      "corridors": 2,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "California / California",
+      "cities": 3,
+      "corridors": 3,
+      "facilities": 4
+    },
+    {
+      "world": "na",
+      "region": "California / California",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 1
+    },
+    {
+      "world": "na",
+      "region": "South-Dakota / Iowa",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 17
+    },
+    {
+      "world": "na",
+      "region": "South-Dakota / Minnesota",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 7
+    },
+    {
+      "world": "na",
+      "region": "British Columbia / Washington",
+      "cities": 0,
+      "corridors": 0,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Surrey / West Sussex",
+      "cities": 3,
+      "corridors": 3,
+      "facilities": 5
+    },
+    {
+      "world": "na",
+      "region": "Texas / Texas",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 7
+    },
+    {
+      "world": "na",
+      "region": "Texas / Texas",
+      "cities": 4,
+      "corridors": 2,
+      "facilities": 3
+    },
+    {
+      "world": "na",
+      "region": "Texas / Arkansas",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 25
+    },
+    {
+      "world": "na",
+      "region": "Texas / Oklahoma",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "Texas / Texas",
+      "cities": 3,
+      "corridors": 2,
+      "facilities": 4
+    },
+    {
+      "world": "na",
+      "region": "Texas / Texas",
+      "cities": 3,
+      "corridors": 2,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "Texas / Louisiana",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 4
+    },
+    {
+      "world": "na",
+      "region": "Texas / Texas",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 4
+    },
+    {
+      "world": "na",
+      "region": "Texas / Oklahoma",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 4
+    },
+    {
+      "world": "eu",
+      "region": "Turkey East / Turkey West",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 15
+    },
+    {
+      "world": "na",
+      "region": "Alabama / Florida",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 6
+    },
+    {
+      "world": "na",
+      "region": "Alabama / Mississippi",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 4
+    },
+    {
+      "world": "na",
+      "region": "Alabama / Tennessee",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 7
+    },
+    {
+      "world": "na",
+      "region": "Arkansas / Missouri",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 6
+    },
+    {
+      "world": "na",
+      "region": "Arkansas / Tennessee",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Florida / Florida",
+      "cities": 2,
+      "corridors": 2,
+      "facilities": 10
+    },
+    {
+      "world": "na",
+      "region": "Illinois / Indiana",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Indiana / Michigan",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 10
+    },
+    {
+      "world": "na",
+      "region": "Indiana / Ohio",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 11
+    },
+    {
+      "world": "na",
+      "region": "Iowa / Minnesota",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 7
+    },
+    {
+      "world": "na",
+      "region": "Iowa / Nebraska",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 8
+    },
+    {
+      "world": "na",
+      "region": "Kansas / Missouri",
+      "cities": 3,
+      "corridors": 3,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "Kansas / Nebraska",
+      "cities": 4,
+      "corridors": 3,
+      "facilities": 10
+    },
+    {
+      "world": "na",
+      "region": "Louisiana / Mississippi",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 5
+    },
+    {
+      "world": "na",
+      "region": "Michigan / Ohio",
+      "cities": 3,
+      "corridors": 2,
+      "facilities": 2
+    },
+    {
+      "world": "na",
+      "region": "Mississippi / Tennessee",
+      "cities": 3,
+      "corridors": 4,
+      "facilities": 1
+    },
+    {
+      "world": "eu",
+      "region": "Utrecht / Zuid Holland",
+      "cities": 4,
+      "corridors": 1,
+      "facilities": 2
+    },
+    {
+      "world": "eu",
+      "region": "Valencia / Murcia",
+      "cities": 4,
+      "corridors": 4,
+      "facilities": 0
+    },
+    {
+      "world": "na",
+      "region": "Vermont / New-Hampshire",
+      "cities": 3,
+      "corridors": 3,
+      "facilities": 15
+    },
+    {
+      "world": "eu",
+      "region": "Castilla La Mancha",
+      "cities": 171,
+      "corridors": 17,
+      "facilities": 17
+    },
+    {
+      "world": "eu",
+      "region": "Estonia",
+      "cities": 12,
+      "corridors": 6,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Castilla La Mancha",
+      "cities": 6,
+      "corridors": 5,
+      "facilities": 8
+    },
+    {
+      "world": "eu",
+      "region": "Estonia",
+      "cities": 2,
+      "corridors": 1,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Limburg",
+      "cities": 6,
+      "corridors": 5,
+      "facilities": 0
+    },
+    {
+      "world": "eu",
+      "region": "Limburg",
+      "cities": 23,
+      "corridors": 6,
+      "facilities": 10
+    },
+    {
+      "world": "eu",
+      "region": "Lodzkie",
+      "cities": 28,
+      "corridors": 0,
+      "facilities": 0
+    }
+  ],
+  "notes": "Complete catalogue audited; regional source coverage is incomplete. No city/road activation or runtime DB writes.",
+  "unique_city_gap_count": 4230,
+  "selected_facility_records": 3463
+}

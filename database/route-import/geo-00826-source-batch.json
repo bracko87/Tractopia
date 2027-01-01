@@ -1,0 +1,406 @@
+{
+  "status": "offline-compact-expansion",
+  "prior_pack_count": 340,
+  "new_download_budget_bytes": 576716800,
+  "planned_new_download_bytes": 469646808,
+  "max_source_bytes": 188743680,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "limburg",
+      "country": "NL",
+      "region": "Limburg",
+      "url": "https://download.geofabrik.de/europe/netherlands/limburg/limburg-latest.osm.pbf",
+      "source_bytes": 101290755,
+      "target_cities": 12,
+      "other_country_targets_held": 0,
+      "bounds": [
+        5.038889999999999,
+        50.19833,
+        6.81806,
+        52.175
+      ],
+      "file_stem": "limburg",
+      "tiles": [
+        {
+          "name": "limburg",
+          "bounds": [
+            5.038889999999999,
+            50.19833,
+            6.81806,
+            52.175
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "limburg",
+        "target_cities": 12,
+        "url": "https://download.geofabrik.de/europe/netherlands/limburg/limburg-latest.osm.pbf",
+        "bytes": 101290755,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"6099303-663f6e3ccf952\"",
+        "last_modified": "Fri, 01 Jan 2027 00:04:55 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "lodzkie",
+      "country": "PL",
+      "region": "Lodzkie",
+      "url": "https://download.geofabrik.de/europe/poland/lodzkie/lodzkie-latest.osm.pbf",
+      "source_bytes": 134330645,
+      "target_cities": 16,
+      "other_country_targets_held": 0,
+      "bounds": [
+        17.91964,
+        50.41713,
+        20.928269999999998,
+        52.88064
+      ],
+      "file_stem": "lodzkie",
+      "tiles": [
+        {
+          "name": "lodzkie",
+          "bounds": [
+            17.91964,
+            50.41713,
+            20.928269999999998,
+            52.88064
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "lodzkie",
+        "target_cities": 16,
+        "url": "https://download.geofabrik.de/europe/poland/lodzkie/lodzkie-latest.osm.pbf",
+        "bytes": 134330645,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"801b915-663f752958c96\"",
+        "last_modified": "Fri, 01 Jan 2027 00:35:53 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "estonia",
+      "country": "EE",
+      "region": "Estonia",
+      "url": "https://download.geofabrik.de/europe/estonia/estonia-latest.osm.pbf",
+      "source_bytes": 125755822,
+      "target_cities": 12,
+      "other_country_targets_held": 0,
+      "bounds": [
+        23.84711,
+        57.73062,
+        28.84028,
+        60.09901
+      ],
+      "file_stem": "estonia",
+      "tiles": [
+        {
+          "name": "estonia",
+          "bounds": [
+            23.84711,
+            57.73062,
+            28.84028,
+            60.09901
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "estonia",
+        "target_cities": 12,
+        "url": "https://download.geofabrik.de/europe/estonia/estonia-latest.osm.pbf",
+        "bytes": 125755822,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"77ee1ae-663f75a31fa36\"",
+        "last_modified": "Fri, 01 Jan 2027 00:38:01 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "castilla-la-mancha",
+      "country": "ES",
+      "region": "Castilla La Mancha",
+      "url": "https://download.geofabrik.de/europe/spain/castilla-la-mancha/castilla-la-mancha-latest.osm.pbf",
+      "source_bytes": 108269586,
+      "target_cities": 14,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -5.48076,
+        37.8606,
+        -0.4471299999999999,
+        41.27862
+      ],
+      "file_stem": "castilla-la-mancha",
+      "tiles": [
+        {
+          "name": "castilla-la-mancha",
+          "bounds": [
+            -5.48076,
+            37.8606,
+            -0.4471299999999999,
+            41.27862
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "castilla-la-mancha",
+        "target_cities": 14,
+        "url": "https://download.geofabrik.de/europe/spain/castilla-la-mancha/castilla-la-mancha-latest.osm.pbf",
+        "bytes": 108269586,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"6741012-663f76e0d8114\"",
+        "last_modified": "Fri, 01 Jan 2027 00:43:34 GMT",
+        "probe_status": "complete"
+      }
+    }
+  ],
+  "source_size_probes": 4,
+  "selection_note": "Four continental European regions in Netherlands, Poland, Estonia and Spain; fresh HEAD validation. Raw extracts temporarily retained separately; persistent graphs and evidence unchanged.",
+  "storage_free_bytes_before": 16729464832,
+  "target_recovery": [
+    {
+      "world": "eu",
+      "source_id": "limburg",
+      "targets": 6,
+      "linked": 4,
+      "held": 2,
+      "audit": {
+        "target_cities": 6,
+        "attempted_pairs": 10,
+        "newly_linked_targets": 4,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "lodzkie",
+      "targets": 16,
+      "linked": 0,
+      "held": 16,
+      "audit": {
+        "target_cities": 16,
+        "attempted_pairs": 0,
+        "newly_linked_targets": 0,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "estonia",
+      "targets": 7,
+      "linked": 1,
+      "held": 6,
+      "audit": {
+        "target_cities": 7,
+        "attempted_pairs": 10,
+        "newly_linked_targets": 1,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "castilla-la-mancha",
+      "targets": 5,
+      "linked": 3,
+      "held": 2,
+      "audit": {
+        "target_cities": 5,
+        "attempted_pairs": 3,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    }
+  ],
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "limburg",
+      "target_cities": 12,
+      "parts": [
+        {
+          "name": "limburg",
+          "bounds": [
+            5.038889999999999,
+            50.19833,
+            6.81806,
+            52.175
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/netherlands/limburg/limburg-latest.osm.pbf",
+            "sha256": "f97c01f0e64fb041b3c78866d5b5719a1b229779ffbf527747066eaf0b50b301",
+            "bytes": 101290755,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T08:47:33.957357+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/netherlands/limburg/limburg-latest.osm.pbf",
+        "planned_bytes": 101290755,
+        "received_bytes": 101290755,
+        "get_content_length": 101290755,
+        "etag": "\"6099303-663f6e3ccf952\"",
+        "last_modified": "Fri, 01 Jan 2027 00:04:55 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/netherlands/limburg/updates",
+        "sha256": "f97c01f0e64fb041b3c78866d5b5719a1b229779ffbf527747066eaf0b50b301",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "lodzkie",
+      "target_cities": 16,
+      "parts": [
+        {
+          "name": "lodzkie",
+          "bounds": [
+            17.91964,
+            50.41713,
+            20.928269999999998,
+            52.88064
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/poland/lodzkie/lodzkie-latest.osm.pbf",
+            "sha256": "0331a691501a5e18cc205078f65105bad8aad89db787eaff45d596f18b3cd301",
+            "bytes": 134330645,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T08:47:53.120110+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/poland/lodzkie/lodzkie-latest.osm.pbf",
+        "planned_bytes": 134330645,
+        "received_bytes": 134330645,
+        "get_content_length": 134330645,
+        "etag": "\"801b915-663f752958c96\"",
+        "last_modified": "Fri, 01 Jan 2027 00:35:53 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/poland/lodzkie/updates",
+        "sha256": "0331a691501a5e18cc205078f65105bad8aad89db787eaff45d596f18b3cd301",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "estonia",
+      "target_cities": 12,
+      "parts": [
+        {
+          "name": "estonia",
+          "bounds": [
+            23.84711,
+            57.73062,
+            28.84028,
+            60.09901
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/estonia/estonia-latest.osm.pbf",
+            "sha256": "3575f03e951630adc9a79b632c12e77d7a91469bea1703bcaaab9743fc18461a",
+            "bytes": 125755822,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T08:47:47.134465+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/estonia/estonia-latest.osm.pbf",
+        "planned_bytes": 125755822,
+        "received_bytes": 125755822,
+        "get_content_length": 125755822,
+        "etag": "\"77ee1ae-663f7c1703a23\"",
+        "last_modified": "Fri, 01 Jan 2027 01:06:53 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/estonia/updates",
+        "sha256": "3575f03e951630adc9a79b632c12e77d7a91469bea1703bcaaab9743fc18461a",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "castilla-la-mancha",
+      "target_cities": 14,
+      "parts": [
+        {
+          "name": "castilla-la-mancha",
+          "bounds": [
+            -5.48076,
+            37.8606,
+            -0.4471299999999999,
+            41.27862
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/spain/castilla-la-mancha/castilla-la-mancha-latest.osm.pbf",
+            "sha256": "0e3bd1e6930b128b6c34767889109a86e29d59ef75ca133396c4fee509ac4687",
+            "bytes": 108269586,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T08:47:24.606029+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/spain/castilla-la-mancha/castilla-la-mancha-latest.osm.pbf",
+        "planned_bytes": 108269586,
+        "received_bytes": 108269586,
+        "get_content_length": 108269586,
+        "etag": "\"6741012-663f76e0d8114\"",
+        "last_modified": "Fri, 01 Jan 2027 00:43:34 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/spain/castilla-la-mancha/updates",
+        "sha256": "0e3bd1e6930b128b6c34767889109a86e29d59ef75ca133396c4fee509ac4687",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [],
+  "actual_new_source_bytes": 469646808
+}

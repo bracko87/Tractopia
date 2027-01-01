@@ -1,0 +1,28 @@
+{
+  "status": "restored-cache-partial",
+  "reclaimed_bytes": 0,
+  "raw_cache_scope": "temporary working storage; no guarantee of long-term raw retention",
+  "downloaded": [
+    {
+      "file_stem": "lodzkie.osm.pbf",
+      "bytes": 134330645
+    },
+    {
+      "file_stem": "castilla-la-mancha.osm.pbf",
+      "bytes": 108269586
+    },
+    {
+      "file_stem": "limburg.osm.pbf",
+      "bytes": 101290755
+    },
+    {
+      "file_stem": "estonia.osm.pbf",
+      "bytes": 125755822
+    }
+  ],
+  "old_cache_deleted": false,
+  "restored_prior_graphs": 17,
+  "older_raw_extracts_unavailable_after_workspace_reset": true,
+  "available_persistent_bytes": 16185544704,
+  "available_workspace_bytes_at_packaging": 16185303040
+}

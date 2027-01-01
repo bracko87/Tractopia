@@ -1,0 +1,275 @@
+{
+  "status": "private-offline-candidate-only",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 3189,
+      "cities_with_both_directions": 2450,
+      "directed_candidate_corridors": 5271,
+      "largest_component": 319,
+      "activated": 0,
+      "new_city_candidates": 42
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2262,
+      "cities_with_both_directions": 1735,
+      "directed_candidate_corridors": 4072,
+      "largest_component": 893,
+      "activated": 0,
+      "new_city_candidates": 21
+    }
+  },
+  "baseline_pack_count": 380,
+  "total_pack_count": 402,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 125,
+  "total_directed_corridors": 9343,
+  "newly_replayed_directions_including_duplicate": 129,
+  "duplicate_alternatives_held": 4,
+  "new_complete_source_count": 8,
+  "new_source_count_prepared": 8,
+  "raw_source_bytes": 463428023,
+  "source_selection": [
+    {
+      "world": "eu",
+      "source_id": "berkshire",
+      "country": "GB",
+      "region": "Berkshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/berkshire/berkshire-latest.osm.pbf",
+      "source_bytes": 22753722,
+      "target_cities": 10,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -1.97471,
+        50.72027,
+        0.05459000000000003,
+        52.17279
+      ],
+      "file_stem": "berkshire"
+    },
+    {
+      "world": "na",
+      "source_id": "saskatchewan",
+      "country": "CA",
+      "region": "Saskatchewan",
+      "url": "https://download.geofabrik.de/north-america/canada/saskatchewan/saskatchewan-latest.osm.pbf",
+      "source_bytes": 118994512,
+      "target_cities": 11,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -107.35356,
+        49.75005,
+        -103.88601,
+        53.85008
+      ],
+      "file_stem": "saskatchewan"
+    },
+    {
+      "world": "eu",
+      "source_id": "worcestershire",
+      "country": "GB",
+      "region": "Worcestershire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/worcestershire/worcestershire-latest.osm.pbf",
+      "source_bytes": 20603681,
+      "target_cities": 8,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.9751499999999997,
+        51.442370000000004,
+        -1.29569,
+        53.03819
+      ],
+      "file_stem": "worcestershire"
+    },
+    {
+      "world": "na",
+      "source_id": "us/north-dakota",
+      "country": "US",
+      "region": "North Dakota",
+      "url": "https://download.geofabrik.de/north-america/us/north-dakota/north-dakota-latest.osm.pbf",
+      "source_bytes": 128788740,
+      "target_cities": 7,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -104.26797,
+        46.15833,
+        -96.25036,
+        48.882509999999996
+      ],
+      "file_stem": "us-north-dakota"
+    },
+    {
+      "world": "eu",
+      "source_id": "staffordshire",
+      "country": "GB",
+      "region": "Staffordshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/staffordshire/staffordshire-latest.osm.pbf",
+      "source_bytes": 31360090,
+      "target_cities": 11,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.8877699999999997,
+        51.98399,
+        -0.99263,
+        53.73691
+      ],
+      "file_stem": "staffordshire"
+    },
+    {
+      "world": "na",
+      "source_id": "us/wyoming",
+      "country": "US",
+      "region": "Wyoming",
+      "url": "https://download.geofabrik.de/north-america/us/wyoming/wyoming-latest.osm.pbf",
+      "source_bytes": 96853232,
+      "target_cities": 5,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -109.8529,
+        40.48998,
+        -104.17025,
+        44.941089999999996
+      ],
+      "file_stem": "us-wyoming"
+    },
+    {
+      "world": "eu",
+      "source_id": "leicestershire",
+      "country": "GB",
+      "region": "Leicestershire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/leicestershire/leicestershire-latest.osm.pbf",
+      "source_bytes": 21080632,
+      "target_cities": 8,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.02613,
+        51.827600000000004,
+        -0.23692999999999997,
+        53.416669999999996
+      ],
+      "file_stem": "leicestershire"
+    },
+    {
+      "world": "eu",
+      "source_id": "buckinghamshire",
+      "country": "GB",
+      "region": "Buckinghamshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/buckinghamshire/buckinghamshire-latest.osm.pbf",
+      "source_bytes": 22993414,
+      "target_cities": 8,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -1.46458,
+        50.9361,
+        0.09457000000000004,
+        52.69172
+      ],
+      "file_stem": "buckinghamshire"
+    }
+  ],
+  "seam_reviews": [
+    {
+      "shared_junctions": 168,
+      "attempted_pairs": 2,
+      "directed_candidates": 3,
+      "reason": "candidate-only",
+      "pair": [
+        "berkshire",
+        "hampshire"
+      ],
+      "new_directed_candidates": 3
+    },
+    {
+      "shared_junctions": 137,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "berkshire",
+        "surrey"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 84,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "derbyshire",
+        "staffordshire"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 62,
+      "attempted_pairs": 1,
+      "directed_candidates": 2,
+      "reason": "candidate-only",
+      "pair": [
+        "berkshire",
+        "buckinghamshire"
+      ],
+      "new_directed_candidates": 2
+    },
+    {
+      "shared_junctions": 60,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "buckinghamshire",
+        "hertfordshire"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 48,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "derbyshire",
+        "leicestershire"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 5,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "staffordshire",
+        "worcestershire"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 1,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "leicestershire",
+        "staffordshire"
+      ],
+      "new_directed_candidates": 0
+    }
+  ],
+  "cache_review": {
+    "regions": 5,
+    "targets": 27,
+    "linked": 1,
+    "directions": 1
+  },
+  "selected_rest_fuel_records": 3637,
+  "offline_tests_passed": 56,
+  "remaining_city_gaps": 3953,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "10ded49f96a80c0c885770c97d75b211549164d2621de54043f3d9710ef8a7f9",
+  "profile_candidates_changed": false,
+  "activation": 0
+}

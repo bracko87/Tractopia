@@ -1,0 +1,58 @@
+[
+  {
+    "region": "tuebingen-regbez",
+    "bytes": 130441027,
+    "source_sha256": "286473aa0eda1755871cd5eedb5211e74e938dad7ac009e31fb207f72c9aded3",
+    "verified_ranges": 4,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "kootenay-admreg",
+    "bytes": 63837360,
+    "source_sha256": "51e6fbd307a0fe463b5c79c585ce8dd1a802bff4c003e315b43b1b8d3a7a644a",
+    "verified_ranges": 2,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "schleswig-holstein",
+    "bytes": 160402877,
+    "source_sha256": "96f432705b9d7db5f1ba69639e51618ff33d4b68ce502d40a4ab1051c52de7c5",
+    "verified_ranges": 5,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "interior-admreg",
+    "bytes": 162781241,
+    "source_sha256": "6e2a569130ce0e76b9562e364b30105df566a9e5765a92a0fc0a1d8cb0be7f15",
+    "verified_ranges": 5,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "zachodniopomorskie",
+    "bytes": 98694199,
+    "source_sha256": "286be93e89a505922725da23c67f9f1e68ccccd6a261c6779b338be550d24602",
+    "verified_ranges": 3,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "croatia",
+    "bytes": 203393211,
+    "source_sha256": "c2edbb3fcb3e75805ab418ac92390249078ddfab5136c10ae356f52c4e80b14a",
+    "verified_ranges": 0,
+    "graph_prepared": true,
+    "pass": true
+  },
+  {
+    "region": "northwestern-fed-district",
+    "bytes": 666829903,
+    "source_sha256": "fa184d3d161cc3141f252c226b8b723d17cc4cdbf773b4dea42829f1e44058f8",
+    "verified_ranges": 20,
+    "graph_prepared": true,
+    "pass": true
+  }
+]

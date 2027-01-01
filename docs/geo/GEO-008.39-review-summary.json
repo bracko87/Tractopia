@@ -1,0 +1,377 @@
+{
+  "status": "private-offline-road-expansion-complete",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 4487,
+      "cities_with_both_directions": 3461,
+      "directed_candidate_corridors": 7433,
+      "largest_component": 395,
+      "activated": 0,
+      "new_city_candidates": 137
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2834,
+      "cities_with_both_directions": 2168,
+      "directed_candidate_corridors": 5075,
+      "largest_component": 1138,
+      "activated": 0,
+      "new_city_candidates": 2
+    }
+  },
+  "baseline_pack_count": 543,
+  "total_pack_count": 561,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 201,
+  "total_directed_corridors": 12508,
+  "newly_replayed_directions_including_duplicate": 202,
+  "duplicate_alternatives_held": 1,
+  "new_complete_source_count": 7,
+  "new_source_count_prepared": 7,
+  "raw_source_bytes": 1486379818,
+  "source_selection": [
+    {
+      "world": "eu",
+      "source_id": "tuebingen-regbez",
+      "country": "DE",
+      "region": "Tuebingen Regbez",
+      "url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/tuebingen-regbez/tuebingen-regbez-latest.osm.pbf",
+      "source_bytes": 130441027,
+      "target_cities": 16,
+      "other_country_targets_held": 0,
+      "bounds": [
+        8.20464,
+        47.00689,
+        10.6705,
+        49.186949999999996
+      ],
+      "file_stem": "tuebingen-regbez"
+    },
+    {
+      "world": "na",
+      "source_id": "kootenay-admreg",
+      "country": "CA",
+      "region": "British Columbia",
+      "url": "https://download.geofabrik.de/north-america/canada/british-columbia/kootenay-admreg/kootenay-admreg-latest.osm.pbf",
+      "source_bytes": 63837360,
+      "target_cities": 1,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -116.41879,
+        48.84991,
+        -115.11878999999999,
+        50.14991
+      ],
+      "file_stem": "kootenay-admreg"
+    },
+    {
+      "world": "eu",
+      "source_id": "schleswig-holstein",
+      "country": "DE",
+      "region": "Schleswig Holstein",
+      "url": "https://download.geofabrik.de/europe/germany/schleswig-holstein/schleswig-holstein-latest.osm.pbf",
+      "source_bytes": 160402877,
+      "target_cities": 18,
+      "other_country_targets_held": 0,
+      "bounds": [
+        8.40239,
+        52.7866,
+        11.337290000000001,
+        55.43805
+      ],
+      "file_stem": "schleswig-holstein"
+    },
+    {
+      "world": "na",
+      "source_id": "interior-admreg",
+      "country": "CA",
+      "region": "British Columbia",
+      "url": "https://download.geofabrik.de/north-america/canada/british-columbia/interior-admreg/interior-admreg-latest.osm.pbf",
+      "source_bytes": 162781241,
+      "target_cities": 1,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -120.9692,
+        50.01648,
+        -119.66919999999999,
+        51.31648
+      ],
+      "file_stem": "interior-admreg"
+    },
+    {
+      "world": "eu",
+      "source_id": "zachodniopomorskie",
+      "country": "PL",
+      "region": "Zachodniopomorskie",
+      "url": "https://download.geofabrik.de/europe/poland/zachodniopomorskie/zachodniopomorskie-latest.osm.pbf",
+      "source_bytes": 98694199,
+      "target_cities": 12,
+      "other_country_targets_held": 0,
+      "bounds": [
+        13.59712,
+        52.60243,
+        17.349369999999997,
+        54.84438
+      ],
+      "file_stem": "zachodniopomorskie"
+    },
+    {
+      "world": "eu",
+      "source_id": "croatia",
+      "country": "HR",
+      "region": "Croatia",
+      "url": "https://download.geofabrik.de/europe/croatia/croatia-latest.osm.pbf",
+      "source_bytes": 203393211,
+      "target_cities": 20,
+      "other_country_targets_held": 0,
+      "bounds": [
+        13.19806,
+        41.99125,
+        19.65225,
+        46.95444
+      ],
+      "file_stem": "croatia"
+    },
+    {
+      "world": "eu",
+      "source_id": "northwestern-fed-district",
+      "country": "RU",
+      "region": "Northwestern Fed District",
+      "url": "https://download.geofabrik.de/russia/northwestern-fed-district/northwestern-fed-district-latest.osm.pbf",
+      "source_bytes": 666829903,
+      "target_cities": 97,
+      "other_country_targets_held": 0,
+      "bounds": [
+        27.43826,
+        55.69063,
+        54.541779999999996,
+        70.0652
+      ],
+      "file_stem": "northwestern-fed-district",
+      "envelope_held_cities": 4,
+      "target_city_ids": [
+        "5645",
+        "5679",
+        "5684",
+        "5688",
+        "5699",
+        "5700",
+        "5710",
+        "5711",
+        "5712",
+        "5722",
+        "5734",
+        "5739",
+        "5761",
+        "5763",
+        "5765",
+        "5766",
+        "5767",
+        "5772",
+        "5779",
+        "5784",
+        "5796",
+        "5797",
+        "5800",
+        "5801",
+        "5810",
+        "5815",
+        "5821",
+        "5841",
+        "5844",
+        "5851",
+        "5856",
+        "5857",
+        "5860",
+        "5861",
+        "5870",
+        "5872",
+        "5874",
+        "5881",
+        "5883",
+        "5888",
+        "5906",
+        "5910",
+        "5912",
+        "5931",
+        "5940",
+        "5946",
+        "5964",
+        "5966",
+        "5967",
+        "5976",
+        "5998",
+        "6001",
+        "6006",
+        "6009",
+        "6023",
+        "6026",
+        "6027",
+        "6029",
+        "6031",
+        "6032",
+        "6044",
+        "6045",
+        "6049",
+        "6051",
+        "6071",
+        "6102",
+        "6106",
+        "6111",
+        "6142",
+        "6147",
+        "6161",
+        "6190",
+        "6195",
+        "6198",
+        "6220",
+        "6225",
+        "6228",
+        "6235",
+        "6236",
+        "6237",
+        "6238",
+        "6239",
+        "6240",
+        "6241",
+        "6242",
+        "6243",
+        "6244",
+        "6245",
+        "6246",
+        "6247",
+        "6248",
+        "6249",
+        "6254",
+        "6264",
+        "6267",
+        "6269",
+        "6302"
+      ]
+    }
+  ],
+  "seam_reviews": [
+    {
+      "shared_junctions": 379,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "estonia",
+        "northwestern-fed-district"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 94,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "freiburg-regbez",
+        "tuebingen-regbez"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 73,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "denmark",
+        "schleswig-holstein"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 41,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "wielkopolskie",
+        "zachodniopomorskie"
+      ],
+      "new_directed_candidates": 0
+    }
+  ],
+  "cache_review": {
+    "regions": 10,
+    "targets": 235,
+    "linked": 2,
+    "directions": 2
+  },
+  "selected_rest_fuel_records": 5690,
+  "offline_tests_passed": 59,
+  "remaining_city_gaps": 2083,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "7bdbd59cde973a6b424b65855a1117a3b56aaade5f96286d52eb5fbc7e1dbe99",
+  "profile_candidates_changed": false,
+  "activation": 0,
+  "source_completeness_audit": {
+    "sources_passed": 7,
+    "verified_ranges": 39,
+    "all_passed": true
+  },
+  "selected_pending_city_targets": 165,
+  "network_candidate_coverage_only": true,
+  "held_source_targets": [],
+  "held_target_count": 0,
+  "access_review": {
+    "regions": 3,
+    "targets": 52,
+    "linked": 9,
+    "directions": 13,
+    "selected_ways": 20
+  },
+  "target_subgroup_limit": 50,
+  "prior_generic_graphs_referenced_not_duplicated": true,
+  "cache_release": [
+    {
+      "region": "ukraine",
+      "raw_bytes": 889685461,
+      "raw_sha256": "efc88810a64d3d18738ba616af6ef6be9b25fb2b3a2e1dc0c73fd13605765999",
+      "fixed_source_url": "https://download.geofabrik.de/europe/ukraine/ukraine-261231.osm.pbf",
+      "prior_graph_sha256": "ca1e00ede302dda8479fed28809645fff0493961c3eae0cb974f0a4905ee94a0",
+      "checkpoint_sha256": "1cf7e522a80765993773b8964976ae5ae9ed0b710ee58a05cf32b1ff15d846d3",
+      "checkpoint_files": {
+        "ukraine-access-selection.json": "24d910d5eef16191dcfdff43fdda6c7dfc6e8aab183a7b4ece9e453ab2c9c6fc",
+        "ukraine-receipt.json": "13fcc699646ee2aa33ac4bd9ac8f997f4403d02b1355f45fff525640d6cb6152",
+        "geo39-access-ukraine-candidates.json": "3beb0c90da6055e44faf04f3dbf381be85be004d3848ed16cf34e47e207ebaeb",
+        "geo39-access-ukraine-candidates-actual-corridors.json": "1aeeb69a4955ecffbe67eba73f69ba8376c10a4dbcbcb73d0d94cdffee5e8ef9"
+      },
+      "release_reason": "reproducible public raw download; verified prior saved graph and new access evidence checkpoint"
+    },
+    {
+      "region": "central-fed-district",
+      "raw_bytes": 896307694,
+      "raw_sha256": "6462b5ae9f84aca304de902157ff6a88e9a56a689c23d68c4607590446ca2304",
+      "fixed_source_url": "https://download.geofabrik.de/russia/central-fed-district/central-fed-district-261231.osm.pbf",
+      "prior_graph_sha256": "e65e5211c6792520b50af4ae0b73a1a7fa9ff8d4335bc6a957178efb92603910",
+      "checkpoint_sha256": "f6fd13e660d35401fc4817ea8f961ece5f29706eb8823d2cc756fbc223748204",
+      "checkpoint_files": {
+        "central-fed-district-access-selection.json": "44d4652ab5d250004257cd3fa790909441bec63d2761e032202ccaf791e1e93c",
+        "central-fed-district-receipt.json": "105ab6cf49b8b72320c983af679af23722e069f162a871a928040f69273d7966",
+        "geo39-access-central-fed-district-candidates.json": "6d16525af0423dd0ca4b2d0c23a61a5041fc7528b1b71bdbbf32ec398def9e03",
+        "geo39-access-central-fed-district-candidates-actual-corridors.json": "f3581ecc34fe40593a3d950ad8b6c4e61bf5e1b1f5c10889307c187e7fe49d0b"
+      },
+      "release_reason": "reproducible public raw download; verified prior saved graph and new access evidence checkpoint"
+    },
+    {
+      "region": "ontario",
+      "raw_bytes": 1022440700,
+      "raw_sha256": "08feca6198b269c2b6e247654642a6f7cb3a4124cce34f93543e86fc60d6ce26",
+      "fixed_source_url": "https://download.geofabrik.de/north-america/canada/ontario/ontario-261231.osm.pbf",
+      "prior_graph_sha256": "c4924706dd41e28be907398f090e28b5a8a06232461c80099b84e5f7b0f06984",
+      "checkpoint_sha256": "60b0ad831f1d86f497a2c71b42446c72ce0f2f4c64e05e60bcfc7185164f5b79",
+      "checkpoint_files": {
+        "ontario-access-selection.json": "4e9ff5f15d637fcd9227ced579749fc79dda3ca290f99ba6ee57943be82f0b82",
+        "ontario-receipt.json": "c0d632a522f81adce2ff1e64f59afa3d94379cfd1dd6ea7ea75277d16dfab48c"
+      },
+      "release_reason": "reproducible public raw download; verified prior saved graph and new access evidence checkpoint"
+    }
+  ]
+}

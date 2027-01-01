@@ -1,0 +1,72 @@
+[
+  {
+    "region": "niedersachsen",
+    "world": "eu",
+    "targeted": 43,
+    "linked": 0,
+    "directions": 0
+  },
+  {
+    "region": "belarus",
+    "world": "eu",
+    "targeted": 40,
+    "linked": 0,
+    "directions": 0
+  },
+  {
+    "region": "mazowieckie",
+    "world": "eu",
+    "targeted": 36,
+    "linked": 0,
+    "directions": 0
+  },
+  {
+    "region": "sachsen",
+    "world": "eu",
+    "targeted": 33,
+    "linked": 0,
+    "directions": 0
+  },
+  {
+    "region": "quebec",
+    "world": "na",
+    "targeted": 31,
+    "linked": 2,
+    "directions": 2
+  },
+  {
+    "region": "slovakia",
+    "world": "eu",
+    "targeted": 30,
+    "linked": 0,
+    "directions": 0
+  },
+  {
+    "region": "us-virginia",
+    "world": "na",
+    "targeted": 8,
+    "linked": 0,
+    "directions": 0
+  },
+  {
+    "region": "us-georgia",
+    "world": "na",
+    "targeted": 5,
+    "linked": 0,
+    "directions": 0
+  },
+  {
+    "region": "us-oklahoma",
+    "world": "na",
+    "targeted": 5,
+    "linked": 0,
+    "directions": 0
+  },
+  {
+    "region": "us-arizona",
+    "world": "na",
+    "targeted": 4,
+    "linked": 0,
+    "directions": 0
+  }
+]

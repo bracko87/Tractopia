@@ -1,0 +1,20 @@
+import json,pathlib,subprocess,re,concurrent.futures
+from actual_catalogue import normalize
+from batch_selection import select_batches
+r=pathlib.Path('geo00839');p=json.load(open('geo00838/final/source-plan.json'));cat,_=normalize(json.load(open('restore/Tractopia-city-full.json')))
+want={'croatia','brandenburg','rhone-alpes','schleswig-holstein','bosnia-herzegovina','malopolskie','latvia','castilla-y-leon','zachodniopomorskie','lubelskie','north-admreg','interior-admreg','kootenay-admreg','northwest-territories','northwestern-fed-district','sweden','ostlandet','tuebingen-regbez'}
+groups=[s for s in p['sources'] if not s['source_previously_prepared'] and s['source_id'] in want]
+def probe(g):
+ c=subprocess.run(['curl','-fsIL','--max-time','25','-w','\n%{url_effective}',g['source_url']],capture_output=True,text=True);h={};status=''
+ for line in c.stdout.splitlines():
+  if line.startswith('HTTP/'):status=line;h={}
+  elif ':' in line:
+   k,v=line.split(':',1);h[k.lower()]=v.strip()
+ l=h.get('content-length','');ok=c.returncode==0 and re.match(r'HTTP/\S+ 200(?: |$)',status) and l.isdigit() and int(l)>0
+ return {'world':g['world'],'source_id':g['source_id'],'target_cities':g['pending_cities'],'url':g['source_url'],'bytes':int(l) if ok else None,'http_status':status,'etag':h.get('etag'),'last_modified':h.get('last-modified'),'probe_status':'complete' if ok else 'held'}
+with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:probes=list(ex.map(probe,groups))
+(r/'sources/size-probes.json').write_text(json.dumps(probes,indent=2))
+for x in probes:print(x['world'],x['source_id'],x['target_cities'],x['bytes'],flush=True)
+rows=[[x['world'],x['source_id'],str(x['target_cities']),str(x['bytes'] or ''),x['url']] for x in probes]
+m=select_batches(cat,{'sources':groups},rows,1500*1024**2,10,480*1024**2)
+(r/'manifest.json').write_text(json.dumps(m,indent=2));print('Selected',[(x['world'],x['source_id'],x['target_cities'],x['source_bytes']) for x in m['selected']],flush=True)

@@ -1,0 +1,72 @@
+[
+  {
+    "region": "tuebingen-regbez",
+    "world": "eu",
+    "status": "prepared",
+    "standalone_candidate_cities": 4,
+    "standalone_corridors": 6,
+    "targeted_attempted": 12,
+    "targeted_recovered": 5,
+    "targeted_corridors": 8
+  },
+  {
+    "region": "kootenay-admreg",
+    "world": "na",
+    "status": "prepared",
+    "standalone_candidate_cities": 0,
+    "standalone_corridors": 0,
+    "targeted_attempted": 1,
+    "targeted_recovered": 0,
+    "targeted_corridors": 0
+  },
+  {
+    "region": "schleswig-holstein",
+    "world": "eu",
+    "status": "prepared",
+    "standalone_candidate_cities": 13,
+    "standalone_corridors": 17,
+    "targeted_attempted": 8,
+    "targeted_recovered": 5,
+    "targeted_corridors": 6
+  },
+  {
+    "region": "interior-admreg",
+    "world": "na",
+    "status": "prepared",
+    "standalone_candidate_cities": 0,
+    "standalone_corridors": 0,
+    "targeted_attempted": 1,
+    "targeted_recovered": 0,
+    "targeted_corridors": 0
+  },
+  {
+    "region": "zachodniopomorskie",
+    "world": "eu",
+    "status": "prepared",
+    "standalone_candidate_cities": 0,
+    "standalone_corridors": 0,
+    "targeted_attempted": 12,
+    "targeted_recovered": 0,
+    "targeted_corridors": 0
+  },
+  {
+    "region": "croatia",
+    "world": "eu",
+    "status": "prepared",
+    "standalone_candidate_cities": 16,
+    "standalone_corridors": 25,
+    "targeted_attempted": 4,
+    "targeted_recovered": 1,
+    "targeted_corridors": 2
+  },
+  {
+    "region": "northwestern-fed-district",
+    "world": "eu",
+    "status": "prepared",
+    "standalone_candidate_cities": 77,
+    "standalone_corridors": 108,
+    "targeted_attempted": 24,
+    "targeted_recovered": 9,
+    "targeted_corridors": 15
+  }
+]

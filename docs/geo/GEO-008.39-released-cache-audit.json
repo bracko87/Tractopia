@@ -1,0 +1,45 @@
+[
+  {
+    "region": "ukraine",
+    "raw_bytes": 889685461,
+    "raw_sha256": "efc88810a64d3d18738ba616af6ef6be9b25fb2b3a2e1dc0c73fd13605765999",
+    "fixed_source_url": "https://download.geofabrik.de/europe/ukraine/ukraine-261231.osm.pbf",
+    "prior_graph_sha256": "ca1e00ede302dda8479fed28809645fff0493961c3eae0cb974f0a4905ee94a0",
+    "checkpoint_sha256": "1cf7e522a80765993773b8964976ae5ae9ed0b710ee58a05cf32b1ff15d846d3",
+    "checkpoint_files": {
+      "ukraine-access-selection.json": "24d910d5eef16191dcfdff43fdda6c7dfc6e8aab183a7b4ece9e453ab2c9c6fc",
+      "ukraine-receipt.json": "13fcc699646ee2aa33ac4bd9ac8f997f4403d02b1355f45fff525640d6cb6152",
+      "geo39-access-ukraine-candidates.json": "3beb0c90da6055e44faf04f3dbf381be85be004d3848ed16cf34e47e207ebaeb",
+      "geo39-access-ukraine-candidates-actual-corridors.json": "1aeeb69a4955ecffbe67eba73f69ba8376c10a4dbcbcb73d0d94cdffee5e8ef9"
+    },
+    "release_reason": "reproducible public raw download; verified prior saved graph and new access evidence checkpoint"
+  },
+  {
+    "region": "central-fed-district",
+    "raw_bytes": 896307694,
+    "raw_sha256": "6462b5ae9f84aca304de902157ff6a88e9a56a689c23d68c4607590446ca2304",
+    "fixed_source_url": "https://download.geofabrik.de/russia/central-fed-district/central-fed-district-261231.osm.pbf",
+    "prior_graph_sha256": "e65e5211c6792520b50af4ae0b73a1a7fa9ff8d4335bc6a957178efb92603910",
+    "checkpoint_sha256": "f6fd13e660d35401fc4817ea8f961ece5f29706eb8823d2cc756fbc223748204",
+    "checkpoint_files": {
+      "central-fed-district-access-selection.json": "44d4652ab5d250004257cd3fa790909441bec63d2761e032202ccaf791e1e93c",
+      "central-fed-district-receipt.json": "105ab6cf49b8b72320c983af679af23722e069f162a871a928040f69273d7966",
+      "geo39-access-central-fed-district-candidates.json": "6d16525af0423dd0ca4b2d0c23a61a5041fc7528b1b71bdbbf32ec398def9e03",
+      "geo39-access-central-fed-district-candidates-actual-corridors.json": "f3581ecc34fe40593a3d950ad8b6c4e61bf5e1b1f5c10889307c187e7fe49d0b"
+    },
+    "release_reason": "reproducible public raw download; verified prior saved graph and new access evidence checkpoint"
+  },
+  {
+    "region": "ontario",
+    "raw_bytes": 1022440700,
+    "raw_sha256": "08feca6198b269c2b6e247654642a6f7cb3a4124cce34f93543e86fc60d6ce26",
+    "fixed_source_url": "https://download.geofabrik.de/north-america/canada/ontario/ontario-261231.osm.pbf",
+    "prior_graph_sha256": "c4924706dd41e28be907398f090e28b5a8a06232461c80099b84e5f7b0f06984",
+    "checkpoint_sha256": "60b0ad831f1d86f497a2c71b42446c72ce0f2f4c64e05e60bcfc7185164f5b79",
+    "checkpoint_files": {
+      "ontario-access-selection.json": "4e9ff5f15d637fcd9227ced579749fc79dda3ca290f99ba6ee57943be82f0b82",
+      "ontario-receipt.json": "c0d632a522f81adce2ff1e64f59afa3d94379cfd1dd6ea7ea75277d16dfab48c"
+    },
+    "release_reason": "reproducible public raw download; verified prior saved graph and new access evidence checkpoint"
+  }
+]

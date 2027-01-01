@@ -1,0 +1,29 @@
+[
+  {
+    "region": "ukraine",
+    "world": "eu",
+    "targets": 28,
+    "selected_ways": 9,
+    "linked": 5,
+    "directions": 8,
+    "status": "reviewed"
+  },
+  {
+    "region": "central-fed-district",
+    "world": "eu",
+    "targets": 14,
+    "selected_ways": 6,
+    "linked": 4,
+    "directions": 5,
+    "status": "reviewed"
+  },
+  {
+    "region": "ontario",
+    "world": "na",
+    "targets": 10,
+    "selected_ways": 5,
+    "linked": 0,
+    "directions": 0,
+    "status": "reviewed"
+  }
+]

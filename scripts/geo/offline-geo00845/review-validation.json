@@ -1,0 +1,10 @@
+{
+  "regions_reviewed": 6,
+  "regions_held": 0,
+  "unique_targets_checked": 118,
+  "cities_with_selected_connector": 19,
+  "new_city_candidates": 5,
+  "selected_connector_ways": 19,
+  "positive_packs": 2,
+  "passed": true
+}

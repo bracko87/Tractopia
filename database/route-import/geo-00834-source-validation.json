@@ -1,0 +1,142 @@
+[
+  {
+    "region": "crimean-fed-district",
+    "bytes": 40940720,
+    "source_sha256": "65be616b1ca851cbfb3f801623fd47b63bacded393b45209cbfbf7361bd281fb",
+    "verified_ranges": 0,
+    "pass": true
+  },
+  {
+    "region": "us-pennsylvania",
+    "bytes": 353061235,
+    "source_sha256": "ef73d265f51c433dc25a280bf7b8651ee343e77530c26366b91f6180f1ca23f6",
+    "verified_ranges": 11,
+    "pass": true
+  },
+  {
+    "region": "islas-baleares",
+    "bytes": 47173197,
+    "source_sha256": "07c0f7e83465d2e9bb7547dae02a824c77b9ec052ecefed73f7668698da9ddf6",
+    "verified_ranges": 2,
+    "pass": true
+  },
+  {
+    "region": "us-arizona",
+    "bytes": 308885328,
+    "source_sha256": "7ab08a02e5eba184c52fc6eabdf48de9c7adc0d8b1a18d0685864da70686b8fc",
+    "verified_ranges": 10,
+    "pass": true
+  },
+  {
+    "region": "lincolnshire",
+    "bytes": 43588442,
+    "source_sha256": "711e52c109d5047484d84bfec59a959eb1b6edc08d91f4ee90c73ed7ee8b358c",
+    "verified_ranges": 2,
+    "pass": true
+  },
+  {
+    "region": "us-georgia",
+    "bytes": 360123542,
+    "source_sha256": "f0f0de99d7afbf6f356653b9b69fd900af2f594c664b932de368affe4e1421a5",
+    "verified_ranges": 11,
+    "pass": true
+  },
+  {
+    "region": "east-sussex",
+    "bytes": 23179205,
+    "source_sha256": "3b76c3b65f1946576bf5ac58b3b681088c6d17479ca60fbecda4abecf16c06fb",
+    "verified_ranges": 1,
+    "pass": true
+  },
+  {
+    "region": "us-oregon",
+    "bytes": 256857267,
+    "source_sha256": "059a0e93ea5449c60cf8ce031af5e7013f4bf803d845632b5f8997ea9228bc23",
+    "verified_ranges": 8,
+    "pass": true
+  },
+  {
+    "region": "northamptonshire",
+    "bytes": 23613261,
+    "source_sha256": "74d81bb8031435922053ba8e20e170bf2d807bde9ee5ec414205aff011e199b1",
+    "verified_ranges": 1,
+    "pass": true
+  },
+  {
+    "region": "cheshire",
+    "bytes": 39257094,
+    "source_sha256": "e760a89ec85cfc020a10e42860f5e78f4bdb04d91be838a638f6d6d9f711f555",
+    "verified_ranges": 2,
+    "pass": true
+  },
+  {
+    "region": "somerset",
+    "bytes": 50562619,
+    "source_sha256": "7d8bc60915717ca382473d91db8d1b8dfa65470867a8faed70a3ddf0592b5620",
+    "verified_ranges": 0,
+    "pass": true
+  },
+  {
+    "region": "mazowieckie",
+    "bytes": 304747504,
+    "source_sha256": "e03800ce47a1dce3ab48b1bf6a22a6885443a5254401968eef0f42027d0f8ce2",
+    "verified_ranges": 10,
+    "pass": true
+  },
+  {
+    "region": "oxfordshire",
+    "bytes": 28567641,
+    "source_sha256": "cfd39cf281fb61fbc670f65588c0dc4e493c610340e8a9ca42230e67a29cf3fa",
+    "verified_ranges": 0,
+    "pass": true
+  },
+  {
+    "region": "cambridgeshire",
+    "bytes": 35471383,
+    "source_sha256": "1cde7031bb667cd8a2a2399ebd61852622283e070157ca3f0eae874131aede7b",
+    "verified_ranges": 2,
+    "pass": true
+  },
+  {
+    "region": "kaliningrad",
+    "bytes": 29581576,
+    "source_sha256": "3645dfc4e284b39124b5dfed044ad2780f98d44534002491014994d92b98245b",
+    "verified_ranges": 1,
+    "pass": true
+  },
+  {
+    "region": "asturias",
+    "bytes": 37048632,
+    "source_sha256": "3d44e87ed306014528c10a622c97b677e7376a709f737e7be3565ee2999baeb2",
+    "verified_ranges": 2,
+    "pass": true
+  },
+  {
+    "region": "warwickshire",
+    "bytes": 24631591,
+    "source_sha256": "a6b66a2285c53c538c095e6982a1a35a35083f4354e0d9c2ec5d269d42b61d30",
+    "verified_ranges": 1,
+    "pass": true
+  },
+  {
+    "region": "extremadura",
+    "bytes": 40554998,
+    "source_sha256": "cf2cefda30cb9a577c5290b68d3d4794c036474b607b38117d5b9d093245531c",
+    "verified_ranges": 0,
+    "pass": true
+  },
+  {
+    "region": "suffolk",
+    "bytes": 34045934,
+    "source_sha256": "563f9d47fdb632a07614c38004a0a9e3b469f1e6011cf6e40fbe345a80f98e95",
+    "verified_ranges": 2,
+    "pass": true
+  },
+  {
+    "region": "gloucestershire",
+    "bytes": 42453774,
+    "source_sha256": "d238b75007b9695c5d910c6540fcd405c020bff429dd19e8c834d98ffff448e5",
+    "verified_ranges": 2,
+    "pass": true
+  }
+]

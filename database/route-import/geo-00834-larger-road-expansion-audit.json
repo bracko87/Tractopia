@@ -1,0 +1,640 @@
+{
+  "status": "private-offline-candidate-only",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 3314,
+      "cities_with_both_directions": 2547,
+      "directed_candidate_corridors": 5495,
+      "largest_component": 319,
+      "activated": 0,
+      "new_city_candidates": 101
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2466,
+      "cities_with_both_directions": 1903,
+      "directed_candidate_corridors": 4454,
+      "largest_component": 962,
+      "activated": 0,
+      "new_city_candidates": 184
+    }
+  },
+  "baseline_pack_count": 419,
+  "total_pack_count": 469,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 525,
+  "total_directed_corridors": 9949,
+  "newly_replayed_directions_including_duplicate": 529,
+  "duplicate_alternatives_held": 4,
+  "new_complete_source_count": 20,
+  "new_source_count_prepared": 20,
+  "raw_source_bytes": 2124344943,
+  "source_selection": [
+    {
+      "world": "eu",
+      "source_id": "crimean-fed-district",
+      "country": "UA",
+      "region": "Crimean Fed District",
+      "url": "https://download.geofabrik.de/russia/crimean-fed-district/crimean-fed-district-latest.osm.pbf",
+      "source_bytes": 40940720,
+      "target_cities": 15,
+      "other_country_targets_held": 0,
+      "bounds": [
+        32.71655,
+        43.852180000000004,
+        37.12542,
+        46.75919
+      ],
+      "file_stem": "crimean-fed-district"
+    },
+    {
+      "world": "na",
+      "source_id": "us/pennsylvania",
+      "country": "US",
+      "region": "Pennsylvania",
+      "url": "https://download.geofabrik.de/north-america/us/pennsylvania/pennsylvania-latest.osm.pbf",
+      "source_bytes": 353061235,
+      "target_cities": 62,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -80.99701,
+        39.19753,
+        -74.17877,
+        42.779219999999995
+      ],
+      "file_stem": "us-pennsylvania"
+    },
+    {
+      "world": "eu",
+      "source_id": "islas-baleares",
+      "country": "ES",
+      "region": "Islas Baleares",
+      "url": "https://download.geofabrik.de/europe/spain/islas-baleares/islas-baleares-latest.osm.pbf",
+      "source_bytes": 47173197,
+      "target_cities": 11,
+      "other_country_targets_held": 0,
+      "bounds": [
+        0.65362,
+        38.25883,
+        4.915830000000001,
+        40.65112
+      ],
+      "file_stem": "islas-baleares"
+    },
+    {
+      "world": "na",
+      "source_id": "us/arizona",
+      "country": "US",
+      "region": "Arizona",
+      "url": "https://download.geofabrik.de/north-america/us/arizona/arizona-latest.osm.pbf",
+      "source_bytes": 308885328,
+      "target_cities": 48,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -115.43218,
+        30.69038,
+        -109.65369,
+        35.84807
+      ],
+      "file_stem": "us-arizona"
+    },
+    {
+      "world": "eu",
+      "source_id": "lincolnshire",
+      "country": "GB",
+      "region": "Lincolnshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/lincolnshire/lincolnshire-latest.osm.pbf",
+      "source_bytes": 43588442,
+      "target_cities": 10,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -1.4166699999999999,
+        52.0,
+        0.9863,
+        54.22905
+      ],
+      "file_stem": "lincolnshire"
+    },
+    {
+      "world": "na",
+      "source_id": "us/georgia",
+      "country": "US",
+      "region": "Georgia",
+      "url": "https://download.geofabrik.de/north-america/us/georgia/georgia-latest.osm.pbf",
+      "source_bytes": 360123542,
+      "target_cities": 52,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -85.81467,
+        30.18334,
+        -80.44982999999999,
+        35.419799999999995
+      ],
+      "file_stem": "us-georgia"
+    },
+    {
+      "world": "eu",
+      "source_id": "east-sussex",
+      "country": "GB",
+      "region": "East Sussex",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/east-sussex/east-sussex-latest.osm.pbf",
+      "source_bytes": 23179205,
+      "target_cities": 6,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -0.54732,
+        50.11871,
+        1.2300900000000001,
+        51.71098
+      ],
+      "file_stem": "east-sussex"
+    },
+    {
+      "world": "na",
+      "source_id": "us/oregon",
+      "country": "US",
+      "region": "Oregon",
+      "url": "https://download.geofabrik.de/north-america/us/oregon/oregon-latest.osm.pbf",
+      "source_bytes": 256857267,
+      "target_cities": 31,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -123.99174000000001,
+        41.54458,
+        -120.52391999999999,
+        46.205999999999996
+      ],
+      "file_stem": "us-oregon"
+    },
+    {
+      "world": "eu",
+      "source_id": "northamptonshire",
+      "country": "GB",
+      "region": "Northamptonshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/northamptonshire/northamptonshire-latest.osm.pbf",
+      "source_bytes": 23613261,
+      "target_cities": 6,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -1.81066,
+        51.6,
+        0.04815999999999998,
+        53.14637
+      ],
+      "file_stem": "northamptonshire"
+    },
+    {
+      "world": "eu",
+      "source_id": "cheshire",
+      "country": "GB",
+      "region": "Cheshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/cheshire/cheshire-latest.osm.pbf",
+      "source_bytes": 39257094,
+      "target_cities": 9,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -3.38406,
+        52.44787,
+        -1.4756400000000003,
+        54.042539999999995
+      ],
+      "file_stem": "cheshire"
+    },
+    {
+      "world": "eu",
+      "source_id": "somerset",
+      "country": "GB",
+      "region": "Somerset",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/somerset/somerset-latest.osm.pbf",
+      "source_bytes": 50562619,
+      "target_cities": 11,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -3.75293,
+        50.29159,
+        -1.67211,
+        52.13199
+      ],
+      "file_stem": "somerset"
+    },
+    {
+      "world": "eu",
+      "source_id": "mazowieckie",
+      "country": "PL",
+      "region": "Mazowieckie",
+      "url": "https://download.geofabrik.de/europe/poland/mazowieckie/mazowieckie-latest.osm.pbf",
+      "source_bytes": 304747504,
+      "target_cities": 41,
+      "other_country_targets_held": 0,
+      "bounds": [
+        19.05638,
+        50.75253,
+        22.94006,
+        53.76278
+      ],
+      "file_stem": "mazowieckie"
+    },
+    {
+      "world": "eu",
+      "source_id": "oxfordshire",
+      "country": "GB",
+      "region": "Oxfordshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/oxfordshire/oxfordshire-latest.osm.pbf",
+      "source_bytes": 28567641,
+      "target_cities": 6,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.1354,
+        50.95928,
+        -0.50357,
+        52.7132
+      ],
+      "file_stem": "oxfordshire"
+    },
+    {
+      "world": "eu",
+      "source_id": "cambridgeshire",
+      "country": "GB",
+      "region": "Cambridgeshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/cambridgeshire/cambridgeshire-latest.osm.pbf",
+      "source_bytes": 35471383,
+      "target_cities": 7,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -0.9166700000000001,
+        51.550000000000004,
+        0.9119600000000001,
+        53.31622
+      ],
+      "file_stem": "cambridgeshire"
+    },
+    {
+      "world": "eu",
+      "source_id": "kaliningrad",
+      "country": "RU",
+      "region": "Kaliningrad",
+      "url": "https://download.geofabrik.de/russia/kaliningrad/kaliningrad-latest.osm.pbf",
+      "source_bytes": 29581576,
+      "target_cities": 6,
+      "other_country_targets_held": 0,
+      "bounds": [
+        19.25929,
+        53.94222,
+        22.849719999999998,
+        55.73392
+      ],
+      "file_stem": "kaliningrad"
+    },
+    {
+      "world": "eu",
+      "source_id": "asturias",
+      "country": "ES",
+      "region": "Asturias",
+      "url": "https://download.geofabrik.de/europe/spain/asturias/asturias-latest.osm.pbf",
+      "source_bytes": 37048632,
+      "target_cities": 7,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -6.57483,
+        42.6,
+        -5.01152,
+        44.20473
+      ],
+      "file_stem": "asturias"
+    },
+    {
+      "world": "eu",
+      "source_id": "warwickshire",
+      "country": "GB",
+      "region": "Warwickshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/warwickshire/warwickshire-latest.osm.pbf",
+      "source_bytes": 24631591,
+      "target_cities": 5,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.35734,
+        51.54166,
+        -0.61417,
+        53.1291
+      ],
+      "file_stem": "warwickshire"
+    },
+    {
+      "world": "eu",
+      "source_id": "extremadura",
+      "country": "ES",
+      "region": "Extremadura",
+      "url": "https://download.geofabrik.de/europe/spain/extremadura/extremadura-latest.osm.pbf",
+      "source_bytes": 40554998,
+      "target_cities": 7,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -7.62061,
+        38.03316,
+        -5.147399999999999,
+        40.68116
+      ],
+      "file_stem": "extremadura"
+    },
+    {
+      "world": "eu",
+      "source_id": "suffolk",
+      "country": "GB",
+      "region": "Suffolk",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/suffolk/suffolk-latest.osm.pbf",
+      "source_bytes": 34045934,
+      "target_cities": 6,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -0.24582000000000004,
+        51.31375,
+        2.40167,
+        53.12523
+      ],
+      "file_stem": "suffolk"
+    },
+    {
+      "world": "eu",
+      "source_id": "gloucestershire",
+      "country": "GB",
+      "region": "Gloucestershire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/gloucestershire/gloucestershire-latest.osm.pbf",
+      "source_bytes": 42453774,
+      "target_cities": 7,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -3.15833,
+        50.80278,
+        -1.32145,
+        52.55006
+      ],
+      "file_stem": "gloucestershire"
+    }
+  ],
+  "seam_reviews": [
+    {
+      "shared_junctions": 186,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "lodzkie",
+        "mazowieckie"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 182,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "leicestershire",
+        "warwickshire"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 164,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "warwickshire",
+        "worcestershire"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 126,
+      "attempted_pairs": 1,
+      "directed_candidates": 2,
+      "reason": "candidate-only",
+      "pair": [
+        "cambridgeshire",
+        "lincolnshire"
+      ],
+      "new_directed_candidates": 2
+    },
+    {
+      "shared_junctions": 124,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "gloucestershire",
+        "worcestershire"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 95,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "cambridgeshire",
+        "hertfordshire"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 70,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "devon",
+        "somerset"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 65,
+      "attempted_pairs": 1,
+      "directed_candidates": 2,
+      "reason": "candidate-only",
+      "pair": [
+        "east-sussex",
+        "west-sussex"
+      ],
+      "new_directed_candidates": 2
+    },
+    {
+      "shared_junctions": 63,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "cheshire",
+        "staffordshire"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 56,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "cambridgeshire",
+        "suffolk"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 56,
+      "attempted_pairs": 1,
+      "directed_candidates": 2,
+      "reason": "candidate-only",
+      "pair": [
+        "kujawsko-pomorskie",
+        "mazowieckie"
+      ],
+      "new_directed_candidates": 2
+    },
+    {
+      "shared_junctions": 54,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "northamptonshire",
+        "oxfordshire"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 46,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "northamptonshire",
+        "warwickshire"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 42,
+      "attempted_pairs": 1,
+      "directed_candidates": 2,
+      "reason": "candidate-only",
+      "pair": [
+        "lincolnshire",
+        "nottinghamshire"
+      ],
+      "new_directed_candidates": 2
+    },
+    {
+      "shared_junctions": 39,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "berkshire",
+        "oxfordshire"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 27,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "kaliningrad",
+        "lithuania"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 26,
+      "attempted_pairs": 1,
+      "directed_candidates": 2,
+      "reason": "candidate-only",
+      "pair": [
+        "castilla-la-mancha",
+        "extremadura"
+      ],
+      "new_directed_candidates": 2
+    },
+    {
+      "shared_junctions": 26,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "essex",
+        "suffolk"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 22,
+      "attempted_pairs": 1,
+      "directed_candidates": 2,
+      "reason": "candidate-only",
+      "pair": [
+        "cheshire",
+        "derbyshire"
+      ],
+      "new_directed_candidates": 2
+    },
+    {
+      "shared_junctions": 22,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "gloucestershire",
+        "oxfordshire"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 14,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "gloucestershire",
+        "somerset"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 2,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "east-sussex",
+        "surrey"
+      ],
+      "new_directed_candidates": 0
+    }
+  ],
+  "cache_review": {
+    "regions": 36,
+    "targets": 166,
+    "linked": 0,
+    "directions": 0
+  },
+  "selected_rest_fuel_records": 3930,
+  "offline_tests_passed": 56,
+  "remaining_city_gaps": 3624,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "02980226e64548e2ec65e82c060c31014fd68d266381cebbf223df12dfa24d25",
+  "profile_candidates_changed": false,
+  "activation": 0,
+  "source_completeness_audit": {
+    "sources_passed": 20,
+    "verified_ranges": 68,
+    "all_passed": true
+  },
+  "selected_pending_city_targets": 353,
+  "network_candidate_coverage_only": true
+}

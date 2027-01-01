@@ -1,0 +1,439 @@
+{
+  "status": "offline-cache-first-batch",
+  "prior_pack_count": 147,
+  "prior_package_sha256": "c01962f28edc1cbf5f720e3bdae4ca57ae9d20c4d404671db7ae7770a1fb2aff",
+  "new_download_budget_bytes": 524288000,
+  "planned_new_download_bytes": 424369934,
+  "cached_source_bytes": 733417901,
+  "selected": [
+    {
+      "world": "na",
+      "source_id": "us/texas",
+      "country": "US",
+      "region": "Texas",
+      "url": "https://download.geofabrik.de/north-america/us/texas/texas-latest.osm.pbf",
+      "source_bytes": 733417901,
+      "target_cities": 149,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -107.13693,
+        25.25175,
+        -93.29232999999999,
+        35.872
+      ],
+      "file_stem": "us-texas",
+      "reuse_source": "geo00817/sources/us-texas.osm.pbf",
+      "source_sha256": "5cf75ad9657e137c1eeb6fa33f8e7f34213e7dcde5f0b2a795f22fd74901a0b1",
+      "tiles": [
+        {
+          "name": "texas-west-south",
+          "bounds": [
+            -107.13693,
+            25.25175,
+            -96.81473,
+            31.37
+          ]
+        },
+        {
+          "name": "texas-west-north",
+          "bounds": [
+            -107.13693,
+            30.87,
+            -96.81473,
+            35.872
+          ]
+        },
+        {
+          "name": "texas-east-south",
+          "bounds": [
+            -97.31473,
+            25.25175,
+            -93.29232999999999,
+            32.25
+          ]
+        },
+        {
+          "name": "texas-east-north",
+          "bounds": [
+            -97.31473,
+            31.75,
+            -93.29232999999999,
+            35.872
+          ]
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "bulgaria",
+      "country": "BG",
+      "region": "Bulgaria",
+      "url": "https://download.geofabrik.de/europe/bulgaria/bulgaria-latest.osm.pbf",
+      "source_bytes": 181357241,
+      "target_cities": 45,
+      "other_country_targets_held": 0,
+      "bounds": [
+        22.042240000000003,
+        40.74846,
+        28.56024,
+        44.7671
+      ],
+      "file_stem": "bulgaria",
+      "tiles": [
+        {
+          "name": "bulgaria",
+          "bounds": [
+            22.042240000000003,
+            40.74846,
+            28.56024,
+            44.7671
+          ]
+        }
+      ],
+      "previous_planned_source_bytes": 181357241,
+      "refreshed_source_headers": {
+        "content-length": "181373000",
+        "etag": "\"acf8848-663f6db078091\"",
+        "last-modified": "Fri, 01 Jan 2027 00:02:28 GMT"
+      },
+      "observed_newer_head_bytes": 181373000,
+      "retrieved_snapshot": "2026-12-30T21:21:26Z",
+      "download_note": "Complete returned extract matches earlier plan byte size and Geofabrik replication base URL; latest HEAD described newer snapshot. Keep older snapshot separate and validate full source scan; no range concatenation."
+    },
+    {
+      "world": "na",
+      "source_id": "us/arkansas",
+      "country": "US",
+      "region": "Arkansas",
+      "url": "https://download.geofabrik.de/north-america/us/arkansas/arkansas-latest.osm.pbf",
+      "source_bytes": 101570873,
+      "target_cities": 22,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -95.04855,
+        32.79179,
+        -89.53453999999999,
+        37.1307
+      ],
+      "file_stem": "us-arkansas",
+      "tiles": [
+        {
+          "name": "us-arkansas",
+          "bounds": [
+            -95.04855,
+            32.79179,
+            -89.53453999999999,
+            37.1307
+          ]
+        }
+      ]
+    },
+    {
+      "world": "eu",
+      "source_id": "muenster-regbez",
+      "country": "DE",
+      "region": "Muenster Regbez",
+      "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/muenster-regbez/muenster-regbez-latest.osm.pbf",
+      "source_bytes": 141441820,
+      "target_cities": 36,
+      "other_country_targets_held": 0,
+      "bounds": [
+        5.96531,
+        50.85508,
+        8.79724,
+        52.93222
+      ],
+      "file_stem": "muenster-regbez",
+      "tiles": [
+        {
+          "name": "muenster-regbez",
+          "bounds": [
+            5.96531,
+            50.85508,
+            8.79724,
+            52.93222
+          ]
+        }
+      ]
+    }
+  ],
+  "remaining_sources_held": [],
+  "preparation_status": [
+    {
+      "world": "na",
+      "source_id": "us/texas",
+      "parts": [
+        {
+          "name": "texas-west-south",
+          "bounds": [
+            -107.13693,
+            25.25175,
+            -96.81473,
+            31.37
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/texas/texas-latest.osm.pbf",
+            "sha256": "5cf75ad9657e137c1eeb6fa33f8e7f34213e7dcde5f0b2a795f22fd74901a0b1",
+            "bytes": 733417901,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:22:22.729063+00:00"
+          }
+        },
+        {
+          "name": "texas-west-north",
+          "bounds": [
+            -107.13693,
+            30.87,
+            -96.81473,
+            35.872
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/texas/texas-latest.osm.pbf",
+            "sha256": "5cf75ad9657e137c1eeb6fa33f8e7f34213e7dcde5f0b2a795f22fd74901a0b1",
+            "bytes": 733417901,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:25:42.316822+00:00"
+          }
+        },
+        {
+          "name": "texas-east-south",
+          "bounds": [
+            -97.31473,
+            25.25175,
+            -93.29232999999999,
+            32.25
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/texas/texas-latest.osm.pbf",
+            "sha256": "5cf75ad9657e137c1eeb6fa33f8e7f34213e7dcde5f0b2a795f22fd74901a0b1",
+            "bytes": 733417901,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:26:10.513874+00:00"
+          }
+        },
+        {
+          "name": "texas-east-north",
+          "bounds": [
+            -97.31473,
+            31.75,
+            -93.29232999999999,
+            35.872
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/texas/texas-latest.osm.pbf",
+            "sha256": "5cf75ad9657e137c1eeb6fa33f8e7f34213e7dcde5f0b2a795f22fd74901a0b1",
+            "bytes": 733417901,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:22:37.256370+00:00"
+          }
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "bulgaria",
+      "parts": [
+        {
+          "name": "bulgaria",
+          "bounds": [
+            22.042240000000003,
+            40.74846,
+            28.56024,
+            44.7671
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/bulgaria/bulgaria-latest.osm.pbf",
+            "sha256": "4209fafda158258722844dcc20723589ea0f910919f3efc162d6ff35150b3290",
+            "bytes": 181357241,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:22:14.388278+00:00"
+          }
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/arkansas",
+      "parts": [
+        {
+          "name": "us-arkansas",
+          "bounds": [
+            -95.04855,
+            32.79179,
+            -89.53453999999999,
+            37.1307
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/arkansas/arkansas-latest.osm.pbf",
+            "sha256": "bb31f35635815386fa9d74dae322e5f4847ef36dfff4632564dd36cdfab3777a",
+            "bytes": 101570873,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:21:05.822304+00:00"
+          }
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "muenster-regbez",
+      "parts": [
+        {
+          "name": "muenster-regbez",
+          "bounds": [
+            5.96531,
+            50.85508,
+            8.79724,
+            52.93222
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/muenster-regbez/muenster-regbez-latest.osm.pbf",
+            "sha256": "34a794ff8efa2b206940ab5c04da3bd587b3112d6b0c311ed9ca5acd0a30cec9",
+            "bytes": 141441820,
+            "snapshot": "2026-12-30T21:21:26Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:20:51.625535+00:00"
+          }
+        }
+      ],
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "texas-east-north",
+        "texas-west-north"
+      ],
+      "shared_junction_ids": 50931,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "texas-west-north",
+        "texas-west-south"
+      ],
+      "shared_junction_ids": 4956,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "texas-east-south",
+        "texas-west-south"
+      ],
+      "shared_junction_ids": 4464,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "texas-east-south",
+        "texas-west-north"
+      ],
+      "shared_junction_ids": 3651,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "texas-east-north",
+        "texas-east-south"
+      ],
+      "shared_junction_ids": 3591,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "arnsberg-regbez",
+        "muenster-regbez"
+      ],
+      "shared_junction_ids": 246,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "duesseldorf",
+        "muenster-regbez"
+      ],
+      "shared_junction_ids": 203,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "bulgaria",
+        "romania"
+      ],
+      "shared_junction_ids": 191,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "texas-east-north",
+        "us-arkansas"
+      ],
+      "shared_junction_ids": 161,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "bulgaria",
+        "greece"
+      ],
+      "shared_junction_ids": 113,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-arkansas",
+        "us-tennessee"
+      ],
+      "shared_junction_ids": 28,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_new_source_bytes": 424369934,
+  "actual_reused_source_bytes": 733417901,
+  "cache_audit": {
+    "status": "verified-cache-reuse",
+    "raw_files_removed": 0,
+    "raw_bytes_reclaimed": 0,
+    "reused_texas_bytes": 733417901,
+    "previous_candidate_packs_preserved": 147,
+    "retained_prior_graph_references": 78,
+    "available_workspace_bytes_at_packaging": 1081479168
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/karlsruhe-regbez/karlsruhe-regbez-latest.osm.pbf",
+  "fixed_source_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/karlsruhe-regbez/karlsruhe-regbez-261231.osm.pbf",
+  "received_bytes": 156276177,
+  "sha256": "a14f7a42148311c35f5d29d3c041f20305b7e96e27e14055dc5b10818a7fd328",
+  "official_md5": "9f30857e374e27f56bb9414aa00fc027",
+  "verified_md5": "9f30857e374e27f56bb9414aa00fc027",
+  "snapshot": "2026-12-31T21:24:20Z",
+  "replication_base_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/karlsruhe-regbez/updates",
+  "verified_ranges": [
+    [
+      0,
+      33554431
+    ],
+    [
+      33554432,
+      67108863
+    ],
+    [
+      67108864,
+      100663295
+    ],
+    [
+      100663296,
+      134217727
+    ],
+    [
+      134217728,
+      156276176
+    ]
+  ],
+  "status": "complete-source"
+}

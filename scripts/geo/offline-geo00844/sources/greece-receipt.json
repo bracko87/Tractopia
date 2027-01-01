@@ -1,0 +1,57 @@
+{
+  "source_url": "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf",
+  "fixed_source_url": "https://download.geofabrik.de/europe/greece/greece-261231.osm.pbf",
+  "received_bytes": 344477999,
+  "sha256": "a9505ec3573d84a6464906db3a2c70cf99356055ff9025a360409e824fd93465",
+  "official_md5": "5cbe4c6352f5339e6cb2c5349241c6a4",
+  "verified_md5": "5cbe4c6352f5339e6cb2c5349241c6a4",
+  "snapshot": "2026-12-31T21:24:20Z",
+  "replication_base_url": "https://download.geofabrik.de/europe/greece/updates",
+  "verified_ranges": [
+    [
+      0,
+      33554431
+    ],
+    [
+      33554432,
+      67108863
+    ],
+    [
+      67108864,
+      100663295
+    ],
+    [
+      100663296,
+      134217727
+    ],
+    [
+      134217728,
+      167772159
+    ],
+    [
+      167772160,
+      201326591
+    ],
+    [
+      201326592,
+      234881023
+    ],
+    [
+      234881024,
+      268435455
+    ],
+    [
+      268435456,
+      301989887
+    ],
+    [
+      301989888,
+      335544319
+    ],
+    [
+      335544320,
+      344477998
+    ]
+  ],
+  "status": "complete-source"
+}

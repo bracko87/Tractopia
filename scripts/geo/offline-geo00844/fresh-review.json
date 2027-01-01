@@ -1,0 +1,386 @@
+[
+  {
+    "source_id": "southcoast-admreg",
+    "world": "na",
+    "region": "southcoast-admreg",
+    "status": "prepared",
+    "country": "CA",
+    "target_ids": [
+      "6358",
+      "6431",
+      "6449",
+      "6472",
+      "6537",
+      "6579",
+      "6620",
+      "6626",
+      "6627",
+      "6674",
+      "6678",
+      "6699"
+    ],
+    "source_sha256": "851966f4448a34de70eb78a5524d98b881e61d3b7b98a9e9b2510b5437f5367c",
+    "graph_sha256": "8c5b2d07b82a001f6b3e0268ceb6744974491f17de6aeb71e403fef0d0013dcc",
+    "bounds": [
+      -123.83840000000001,
+      48.56392,
+      -122.28992,
+      50.34925
+    ],
+    "packs": [
+      {
+        "pack": "southcoast-admreg-candidates-actual-corridors.json",
+        "stem": "southcoast-admreg-candidates",
+        "sha256": "2214ff1199abbc014f70391bec6c1f474d0bdb706968f9ec60ac829764b5ecdc",
+        "directions": 31
+      },
+      {
+        "pack": "geo44-rebuild-southcoast-admreg-1-candidates-actual-corridors.json",
+        "stem": "geo44-rebuild-southcoast-admreg-1-candidates",
+        "sha256": "d0e4936a8da7a7b160f826745c7e4a98ac522b4c24922577d51f8ba63e79fb07",
+        "directions": 4
+      }
+    ],
+    "linked_ids": [
+      "6431",
+      "6579",
+      "6626",
+      "6627",
+      "6699"
+    ],
+    "directions": 35,
+    "target_cities_new": 5
+  },
+  {
+    "source_id": "karlsruhe-regbez",
+    "world": "eu",
+    "region": "karlsruhe-regbez",
+    "status": "prepared",
+    "country": "DE",
+    "target_ids": [
+      "510",
+      "554",
+      "619",
+      "634",
+      "721",
+      "792",
+      "802",
+      "833",
+      "843",
+      "878",
+      "925",
+      "952",
+      "958",
+      "982",
+      "1070",
+      "1163",
+      "1170",
+      "1177",
+      "1242"
+    ],
+    "source_sha256": "a14f7a42148311c35f5d29d3c041f20305b7e96e27e14055dc5b10818a7fd328",
+    "graph_sha256": "d47e1a4e04b162ce451aa1584471d54bc8b77bc6e806087a8b973b2cc8748967",
+    "bounds": [
+      7.48523,
+      47.79423,
+      9.80106,
+      50.1391
+    ],
+    "packs": [
+      {
+        "pack": "karlsruhe-regbez-candidates-actual-corridors.json",
+        "stem": "karlsruhe-regbez-candidates",
+        "sha256": "53a7bbce5e8e0c72b13c13719fe1a11b999b8de934d0c7a6966793c70d419f11",
+        "directions": 3
+      },
+      {
+        "pack": "geo44-rebuild-karlsruhe-regbez-1-candidates-actual-corridors.json",
+        "stem": "geo44-rebuild-karlsruhe-regbez-1-candidates",
+        "sha256": "c39f28aa4b7b1ba1e53b8461e63e8e6dc03d8598feba25f254464e0672620bc4",
+        "directions": 4
+      }
+    ],
+    "linked_ids": [
+      "1070",
+      "1163",
+      "510",
+      "792",
+      "878"
+    ],
+    "directions": 7,
+    "target_cities_new": 5
+  },
+  {
+    "source_id": "arnsberg-regbez",
+    "world": "eu",
+    "region": "arnsberg-regbez",
+    "status": "prepared",
+    "country": "DE",
+    "target_ids": [
+      "498",
+      "514",
+      "524",
+      "541",
+      "542",
+      "575",
+      "618",
+      "637",
+      "653",
+      "705",
+      "826",
+      "838",
+      "858",
+      "886",
+      "968",
+      "970",
+      "1040",
+      "1087",
+      "1132",
+      "1133",
+      "1187",
+      "1195"
+    ],
+    "source_sha256": "f743abf29ef420fdb6d5ce7737e811d9e8753702d6fd687b98dc2cfcc1d73800",
+    "graph_sha256": "8e5f534f316eaad3600b52e5177c6380c6250001754368aed8177a1836c8954f",
+    "bounds": [
+      6.492509999999999,
+      50.63635,
+      9.49949,
+      52.32369
+    ],
+    "packs": [
+      {
+        "pack": "arnsberg-regbez-candidates-actual-corridors.json",
+        "stem": "arnsberg-regbez-candidates",
+        "sha256": "2cbd2fd8a7601a3fe91b1cf44fafc3c218acbaf4a63abb1bff841d0b8a038ad4",
+        "directions": 26
+      },
+      {
+        "pack": "geo44-rebuild-arnsberg-regbez-1-candidates-actual-corridors.json",
+        "stem": "geo44-rebuild-arnsberg-regbez-1-candidates",
+        "sha256": "43927939a17fe60ce604d4fd41ed1e42a5a0a64dcde9dde0b50793129494a0d6",
+        "directions": 4
+      }
+    ],
+    "linked_ids": [
+      "1040",
+      "514",
+      "858",
+      "970"
+    ],
+    "directions": 30,
+    "target_cities_new": 4
+  },
+  {
+    "source_id": "andalucia",
+    "world": "eu",
+    "region": "andalucia",
+    "status": "prepared",
+    "country": "ES",
+    "target_ids": [
+      "1388",
+      "1389",
+      "1399",
+      "1413",
+      "1420",
+      "1426",
+      "1429",
+      "1451",
+      "1452",
+      "1455",
+      "1467",
+      "1480",
+      "1493",
+      "1499",
+      "1505",
+      "1512",
+      "1513",
+      "1516",
+      "1548",
+      "1556",
+      "1557",
+      "1558",
+      "1566",
+      "1569",
+      "1571",
+      "1573",
+      "1574",
+      "1582",
+      "1596"
+    ],
+    "source_sha256": "afd0fa0ed7b28d731c68b2d6bd34880bb9c67df89f95a94abd351eae90179b9b",
+    "graph_sha256": "885e39b8e7f4987a7805162069b3a366973873de4594f86ded90cbd34d5401ac",
+    "bounds": [
+      -7.966670000000001,
+      35.48326,
+      -1.5559500000000002,
+      38.68922
+    ],
+    "packs": [
+      {
+        "pack": "andalucia-candidates-actual-corridors.json",
+        "stem": "andalucia-candidates",
+        "sha256": "fb1517fc27deefa78f63dd06d3d9e4412ab58650da035be4b83ea61aabbcf1c6",
+        "directions": 70
+      },
+      {
+        "pack": "geo44-rebuild-andalucia-1-candidates-actual-corridors.json",
+        "stem": "geo44-rebuild-andalucia-1-candidates",
+        "sha256": "e176c1aef4e99a5d90f0e33f995bdf6e369cbee3731a2c811e5a569e86b3fead",
+        "directions": 1
+      }
+    ],
+    "linked_ids": [
+      "1558",
+      "1569"
+    ],
+    "directions": 71,
+    "target_cities_new": 2
+  },
+  {
+    "source_id": "greece",
+    "world": "eu",
+    "region": "greece",
+    "status": "prepared",
+    "country": "GR",
+    "target_ids": [
+      "3170",
+      "3174",
+      "3175",
+      "3176",
+      "3179",
+      "3182",
+      "3190",
+      "3191",
+      "3192",
+      "3193",
+      "3194",
+      "3196",
+      "3199",
+      "3201",
+      "3202",
+      "3203",
+      "3204",
+      "3205",
+      "3206",
+      "3207",
+      "3208",
+      "3211",
+      "3212",
+      "3216",
+      "3217",
+      "3220",
+      "3224",
+      "3226",
+      "3228",
+      "3231",
+      "3234",
+      "3235",
+      "3236",
+      "3237",
+      "3239",
+      "3240",
+      "3243",
+      "3244",
+      "3248",
+      "3252",
+      "3253",
+      "3258",
+      "3259",
+      "3260",
+      "3261",
+      "3262"
+    ],
+    "source_sha256": "a9505ec3573d84a6464906db3a2c70cf99356055ff9025a360409e824fd93465",
+    "graph_sha256": "12aa2765e6cff17f689d143f56e5dc6d1218236a3a231c9ca724f280f372a54a",
+    "bounds": [
+      19.27016,
+      34.86124,
+      28.87199,
+      41.80283
+    ],
+    "packs": [
+      {
+        "pack": "greece-candidates-actual-corridors.json",
+        "stem": "greece-candidates",
+        "sha256": "69d902110aefe5082d09597f669b5cbb23722be39bf4933e732e722c9f3325c0",
+        "directions": 31
+      },
+      {
+        "pack": "geo44-rebuild-greece-1-candidates-actual-corridors.json",
+        "stem": "geo44-rebuild-greece-1-candidates",
+        "sha256": "396ed715f99b0209ee6c91045a609caee61604b9ecfacd5d8433701c6b361aa5",
+        "directions": 4
+      }
+    ],
+    "linked_ids": [
+      "3174",
+      "3192",
+      "3201",
+      "3205",
+      "3208",
+      "3224",
+      "3261"
+    ],
+    "directions": 35,
+    "target_cities_new": 7
+  },
+  {
+    "source_id": "us/new-york",
+    "world": "na",
+    "region": "us-new-york",
+    "status": "prepared",
+    "country": "US",
+    "target_ids": [
+      "8290",
+      "8305",
+      "8309",
+      "8322",
+      "8331",
+      "8335",
+      "8336",
+      "8351",
+      "8352",
+      "8354",
+      "8363",
+      "8385",
+      "8386",
+      "8398",
+      "8401",
+      "8434",
+      "8459",
+      "9320"
+    ],
+    "source_sha256": "63db20b85001cd85a0b9b73d70a216a1a6a9347c5e6111206d882ace5631d48c",
+    "graph_sha256": "b754cfe518470a293ed74d373737936dc4bb598cb70487920d2a7a2c1168841a",
+    "bounds": [
+      -79.61254000000001,
+      39.8915,
+      -72.87513,
+      43.68311
+    ],
+    "packs": [
+      {
+        "pack": "us-new-york-candidates-actual-corridors.json",
+        "stem": "us-new-york-candidates",
+        "sha256": "7905188c279420b9455cf0fb7398c481f4866b27c017d3558586b244133e40d4",
+        "directions": 181
+      },
+      {
+        "pack": "geo44-rebuild-us-new-york-1-candidates-actual-corridors.json",
+        "stem": "geo44-rebuild-us-new-york-1-candidates",
+        "sha256": "6e9aafe626a1f50e6d9f4284be9813f3b83dc08060bc512ae189f38c6101550d",
+        "directions": 3
+      }
+    ],
+    "linked_ids": [
+      "8322",
+      "8335",
+      "8354",
+      "8434",
+      "9320"
+    ],
+    "directions": 184,
+    "target_cities_new": 5
+  }
+]

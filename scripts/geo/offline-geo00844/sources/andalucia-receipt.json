@@ -1,0 +1,37 @@
+{
+  "source_url": "https://download.geofabrik.de/europe/spain/andalucia/andalucia-latest.osm.pbf",
+  "fixed_source_url": "https://download.geofabrik.de/europe/spain/andalucia/andalucia-261231.osm.pbf",
+  "received_bytes": 201238269,
+  "sha256": "afd0fa0ed7b28d731c68b2d6bd34880bb9c67df89f95a94abd351eae90179b9b",
+  "official_md5": "db81a31289f0ba2764de654c7c2dd1ec",
+  "verified_md5": "db81a31289f0ba2764de654c7c2dd1ec",
+  "snapshot": "2026-12-31T21:24:20Z",
+  "replication_base_url": "https://download.geofabrik.de/europe/spain/andalucia/updates",
+  "verified_ranges": [
+    [
+      0,
+      33554431
+    ],
+    [
+      33554432,
+      67108863
+    ],
+    [
+      67108864,
+      100663295
+    ],
+    [
+      100663296,
+      134217727
+    ],
+    [
+      134217728,
+      167772159
+    ],
+    [
+      167772160,
+      201238268
+    ]
+  ],
+  "status": "complete-source"
+}

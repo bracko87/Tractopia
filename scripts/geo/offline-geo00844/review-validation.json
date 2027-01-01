@@ -1,0 +1,9 @@
+{
+  "fresh_sources_prepared": 6,
+  "fresh_sources_held": 0,
+  "target_cities_checked": 146,
+  "new_city_candidates_before_dedup": 28,
+  "verified_source_bytes": 1518606758,
+  "packs_verified": 12,
+  "passed": true
+}

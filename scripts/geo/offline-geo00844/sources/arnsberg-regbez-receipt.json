@@ -1,0 +1,37 @@
+{
+  "source_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/arnsberg-regbez/arnsberg-regbez-latest.osm.pbf",
+  "fixed_source_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/arnsberg-regbez/arnsberg-regbez-261231.osm.pbf",
+  "received_bytes": 195789303,
+  "sha256": "f743abf29ef420fdb6d5ce7737e811d9e8753702d6fd687b98dc2cfcc1d73800",
+  "official_md5": "3edcf742bd34c6bc4014f22136542642",
+  "verified_md5": "3edcf742bd34c6bc4014f22136542642",
+  "snapshot": "2026-12-31T21:24:20Z",
+  "replication_base_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/arnsberg-regbez/updates",
+  "verified_ranges": [
+    [
+      0,
+      33554431
+    ],
+    [
+      33554432,
+      67108863
+    ],
+    [
+      67108864,
+      100663295
+    ],
+    [
+      100663296,
+      134217727
+    ],
+    [
+      134217728,
+      167772159
+    ],
+    [
+      167772160,
+      195789302
+    ]
+  ],
+  "status": "complete-source"
+}

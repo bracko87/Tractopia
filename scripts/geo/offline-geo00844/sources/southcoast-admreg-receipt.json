@@ -1,0 +1,29 @@
+{
+  "source_url": "https://download.geofabrik.de/north-america/canada/british-columbia/southcoast-admreg/southcoast-admreg-latest.osm.pbf",
+  "fixed_source_url": "https://download.geofabrik.de/north-america/canada/british-columbia/southcoast-admreg/southcoast-admreg-261231.osm.pbf",
+  "received_bytes": 119178729,
+  "sha256": "851966f4448a34de70eb78a5524d98b881e61d3b7b98a9e9b2510b5437f5367c",
+  "official_md5": "d43db668c4faab9a77fbecdf5e998d9d",
+  "verified_md5": "d43db668c4faab9a77fbecdf5e998d9d",
+  "snapshot": "2026-12-31T21:24:20Z",
+  "replication_base_url": "https://download.geofabrik.de/north-america/canada/british-columbia/southcoast-admreg/updates",
+  "verified_ranges": [
+    [
+      0,
+      33554431
+    ],
+    [
+      33554432,
+      67108863
+    ],
+    [
+      67108864,
+      100663295
+    ],
+    [
+      100663296,
+      119178728
+    ]
+  ],
+  "status": "complete-source"
+}

@@ -1,0 +1,115 @@
+[
+  {
+    "filename": "Tractopia-GEO-008.23-Compact-Road-Expansion.zip",
+    "library_file_id": "libfile_2c9d665e9e048191ae18d80ebb8e5041",
+    "version": "0",
+    "bytes": 21241209,
+    "sha256": "0a106318114bb11bec9c882bb8e0c92fc0a4e0af0bb51a7a99c8a31f8e0e54e0",
+    "graph_members": [
+      "prepared-graphs/durham-candidates.json",
+      "prepared-graphs/essex-candidates.json",
+      "prepared-graphs/hertfordshire-candidates.json",
+      "prepared-graphs/surrey-candidates.json",
+      "prepared-graphs/us-iowa-candidates.json",
+      "prepared-graphs/west-yorkshire-candidates.json"
+    ],
+    "missing_exact_groups_found": 0
+  },
+  {
+    "filename": "Tractopia-GEO-008.24-Continental-Network-Expansion.zip",
+    "library_file_id": "libfile_522ce79d24a08191b29174b2e5090622",
+    "version": "0",
+    "bytes": 22247295,
+    "sha256": "d6ab426d030e9286c01fa1dce2fcdcb9cf20e3d85ed6c2e8de617cab8b1e26b0",
+    "graph_members": [
+      "prepared-graphs/moravskoslezky-candidates.json",
+      "prepared-graphs/overijssel-candidates.json",
+      "prepared-graphs/us-nebraska-candidates.json",
+      "prepared-graphs/us-oklahoma-candidates.json",
+      "prepared-graphs/utrecht-candidates.json"
+    ],
+    "missing_exact_groups_found": 0
+  },
+  {
+    "filename": "Tractopia-GEO-008.25-European-Network-Expansion.zip",
+    "library_file_id": "libfile_ed5e1c9a3c888191a1a93d4b088b33f8",
+    "version": "0",
+    "bytes": 28661414,
+    "sha256": "79fa9db4f6e0a8a7b0717495e14ba689abb7097879ee98c47f8a3e687c689891",
+    "graph_members": [
+      "prepared-graphs/derbyshire-candidates.json",
+      "prepared-graphs/hampshire-candidates.json",
+      "prepared-graphs/lithuania-candidates.json",
+      "prepared-graphs/sachsen-anhalt-candidates.json",
+      "prepared-graphs/thueringen-candidates.json",
+      "prepared-graphs/west-sussex-candidates.json"
+    ],
+    "missing_exact_groups_found": 0
+  },
+  {
+    "filename": "Tractopia-GEO-008.26-Continental-Access-Review.zip",
+    "library_file_id": "libfile_e0f2d6ef54c08191a512e458b169a59a",
+    "version": "0",
+    "bytes": 69327455,
+    "sha256": "2f27fcf32fcd5af7d9588424fc7eeadfda30498cf91d0c8fbc74c4dc6e44b4f9",
+    "graph_members": [
+      "restored-prior-graphs/derbyshire-candidates.json",
+      "restored-prior-graphs/durham-candidates.json",
+      "restored-prior-graphs/essex-candidates.json",
+      "restored-prior-graphs/hampshire-candidates.json",
+      "restored-prior-graphs/hertfordshire-candidates.json",
+      "restored-prior-graphs/lithuania-candidates.json",
+      "restored-prior-graphs/moravskoslezky-candidates.json",
+      "restored-prior-graphs/overijssel-candidates.json",
+      "restored-prior-graphs/sachsen-anhalt-candidates.json",
+      "restored-prior-graphs/surrey-candidates.json",
+      "restored-prior-graphs/thueringen-candidates.json",
+      "restored-prior-graphs/us-iowa-candidates.json",
+      "restored-prior-graphs/us-nebraska-candidates.json",
+      "restored-prior-graphs/us-oklahoma-candidates.json",
+      "restored-prior-graphs/utrecht-candidates.json",
+      "restored-prior-graphs/west-sussex-candidates.json",
+      "restored-prior-graphs/west-yorkshire-candidates.json",
+      "prepared-graphs/castilla-la-mancha-candidates.json",
+      "prepared-graphs/estonia-candidates.json",
+      "prepared-graphs/limburg-candidates.json",
+      "prepared-graphs/lodzkie-candidates.json"
+    ],
+    "missing_exact_groups_found": 0
+  },
+  {
+    "filename": "Tractopia-GEO-008.27-Continental-Restriction-Audit.zip",
+    "library_file_id": "libfile_8f787294acfc819195ca2592d16e510b",
+    "version": "0",
+    "bytes": 84022407,
+    "sha256": "3bc496de1fc5875122460a03f185afa15fb2be2ee01ac7c3802193811f83ec19",
+    "graph_members": [
+      "restored-prior-graphs/castilla-la-mancha-candidates.json",
+      "restored-prior-graphs/derbyshire-candidates.json",
+      "restored-prior-graphs/durham-candidates.json",
+      "restored-prior-graphs/essex-candidates.json",
+      "restored-prior-graphs/estonia-candidates.json",
+      "restored-prior-graphs/hampshire-candidates.json",
+      "restored-prior-graphs/hertfordshire-candidates.json",
+      "restored-prior-graphs/limburg-candidates.json",
+      "restored-prior-graphs/lithuania-candidates.json",
+      "restored-prior-graphs/lodzkie-candidates.json",
+      "restored-prior-graphs/moravskoslezky-candidates.json",
+      "restored-prior-graphs/overijssel-candidates.json",
+      "restored-prior-graphs/sachsen-anhalt-candidates.json",
+      "restored-prior-graphs/surrey-candidates.json",
+      "restored-prior-graphs/thueringen-candidates.json",
+      "restored-prior-graphs/us-iowa-candidates.json",
+      "restored-prior-graphs/us-nebraska-candidates.json",
+      "restored-prior-graphs/us-oklahoma-candidates.json",
+      "restored-prior-graphs/utrecht-candidates.json",
+      "restored-prior-graphs/west-sussex-candidates.json",
+      "restored-prior-graphs/west-yorkshire-candidates.json",
+      "prepared-graphs/gelderland-candidates.json",
+      "prepared-graphs/noord-brabant-candidates.json",
+      "prepared-graphs/nord-pas-de-calais-candidates.json",
+      "prepared-graphs/wielkopolskie-candidates.json"
+    ],
+    "missing_exact_groups_found": 0
+  }
+]

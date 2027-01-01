@@ -1,0 +1,347 @@
+{
+  "status": "private-offline-candidate-only",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 4782,
+      "cities_with_both_directions": 3611,
+      "directed_candidate_corridors": 7744,
+      "largest_component": 397,
+      "activated": 0,
+      "new_city_candidates": 32
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2875,
+      "cities_with_both_directions": 2212,
+      "directed_candidate_corridors": 5194,
+      "largest_component": 1143,
+      "activated": 0,
+      "new_city_candidates": 29
+    }
+  },
+  "baseline_pack_count": 613,
+  "total_pack_count": 626,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 146,
+  "total_directed_corridors": 12938,
+  "newly_replayed_directions_including_duplicate": 218,
+  "duplicate_alternatives_held": 72,
+  "validated_review": {
+    "neighbor_graphs_reviewed": 110,
+    "neighbor_graphs_held": 0,
+    "neighbor_targets_checked": 40,
+    "neighbor_targets_linked": 13,
+    "archives_verified": 6,
+    "fresh_sources_prepared": 4,
+    "fresh_sources_held": 0,
+    "packs_verified": 13,
+    "passed": true
+  },
+  "older_archives_searched": 5,
+  "missing_exact_graphs_recovered_from_older_archives": 0,
+  "fresh_review": [
+    {
+      "source_id": "praha",
+      "world": "eu",
+      "region": "praha",
+      "status": "prepared",
+      "country": "CZ",
+      "target_ids": [
+        "388",
+        "390",
+        "393",
+        "404",
+        "406",
+        "408",
+        "409",
+        "413",
+        "421",
+        "423",
+        "426",
+        "428",
+        "434",
+        "435",
+        "439",
+        "440",
+        "444",
+        "453",
+        "455",
+        "458",
+        "460",
+        "464",
+        "475"
+      ],
+      "source_sha256": "73b994fae89e532d9a3efb580261cb9617f3d3b0b5236eb975ab9508b44f6d8b",
+      "graph_sha256": "88dbb8c6f8a12226c1d6169c755790a537bec1fefb4b4d0523671ebd1ec4a91a",
+      "bounds": [
+        13.650509999999999,
+        49.36116,
+        15.22974,
+        50.78333
+      ],
+      "packs": [
+        {
+          "pack": "praha-candidates-actual-corridors.json",
+          "stem": "praha-candidates",
+          "sha256": "8d3497a62bd5fda54c88c048ff18e092128c1e8af8b8c6c6b39d6c59775c18bf",
+          "directions": 0
+        },
+        {
+          "pack": "geo43-rebuild-praha-1-candidates-actual-corridors.json",
+          "stem": "geo43-rebuild-praha-1-candidates",
+          "sha256": "aa5151ed4005b8076ecdafe5be947ce12280cc014df0a6eac223e69ded2ced4c",
+          "directions": 7
+        }
+      ],
+      "linked_ids": [
+        "388",
+        "390",
+        "393",
+        "406",
+        "421",
+        "423",
+        "434",
+        "440",
+        "444"
+      ],
+      "directions": 7,
+      "target_cities_new": 9
+    },
+    {
+      "source_id": "detmold-regbez",
+      "world": "eu",
+      "region": "detmold-regbez",
+      "status": "prepared",
+      "country": "DE",
+      "target_ids": [
+        "545",
+        "564",
+        "565",
+        "660",
+        "678",
+        "685",
+        "713",
+        "723",
+        "729",
+        "808",
+        "850",
+        "961",
+        "987",
+        "1003",
+        "1011",
+        "1092",
+        "1147",
+        "1169",
+        "1205",
+        "1232"
+      ],
+      "source_sha256": "83fef23e1ca9abd632b453c501b7e52b4b045af72616a4e93c265a39048b538b",
+      "graph_sha256": "965e24b2b790e7a4793586758d8a51196bd16ff2abd9c814a0e537e75d8d9249",
+      "bounds": [
+        7.50272,
+        50.84011,
+        9.79641,
+        53.03141
+      ],
+      "packs": [
+        {
+          "pack": "detmold-regbez-candidates-actual-corridors.json",
+          "stem": "detmold-regbez-candidates",
+          "sha256": "7501c002677588c5e7c88ea132c1353884a48b36b87e408ef93b236e5cd7f591",
+          "directions": 8
+        },
+        {
+          "pack": "geo43-rebuild-detmold-regbez-1-candidates-actual-corridors.json",
+          "stem": "geo43-rebuild-detmold-regbez-1-candidates",
+          "sha256": "b76541ce2c4001496b109a1b60e8ad53e1141ae3d57ec6f28405e7d7cb5d9077",
+          "directions": 2
+        }
+      ],
+      "linked_ids": [
+        "1147",
+        "660"
+      ],
+      "directions": 10,
+      "target_cities_new": 2
+    },
+    {
+      "source_id": "us/new-jersey",
+      "world": "na",
+      "region": "us-new-jersey",
+      "status": "prepared",
+      "country": "US",
+      "target_ids": [
+        "7377",
+        "7381",
+        "7389",
+        "8216",
+        "8221",
+        "8224",
+        "8225",
+        "8228",
+        "8229",
+        "8232",
+        "8235",
+        "8236",
+        "8237",
+        "8238",
+        "8240",
+        "8243",
+        "8245",
+        "8247",
+        "8255",
+        "8260",
+        "8263",
+        "8264",
+        "8266",
+        "8267",
+        "8268",
+        "8269",
+        "8270",
+        "8273",
+        "8276",
+        "8277",
+        "8282",
+        "8287",
+        "9360"
+      ],
+      "source_sha256": "2efc68d3ed2c584ee35e319b0a7f3b8ccb2687bfa6a78ac4449980f74612ada7",
+      "graph_sha256": "761851c99d48f24d18df847be426db1203b9997c892eab5772eef230c639f085",
+      "bounds": [
+        -75.51905000000001,
+        39.1265,
+        -73.38235999999999,
+        41.73871
+      ],
+      "packs": [
+        {
+          "pack": "us-new-jersey-candidates-actual-corridors.json",
+          "stem": "us-new-jersey-candidates",
+          "sha256": "eeca0a291cac3390a89b5b07ea9e5a50c30c6199ba1dd1f28193cd19c64a059e",
+          "directions": 147
+        },
+        {
+          "pack": "geo43-rebuild-us-new-jersey-1-candidates-actual-corridors.json",
+          "stem": "geo43-rebuild-us-new-jersey-1-candidates",
+          "sha256": "5a7b6b2c5304aa99a1d5a8b96d82596e6d05ab8a146beaa990a4044bc9fb7781",
+          "directions": 15
+        }
+      ],
+      "linked_ids": [
+        "7377",
+        "7381",
+        "7389",
+        "8224",
+        "8225",
+        "8228",
+        "8229",
+        "8232",
+        "8235",
+        "8236",
+        "8237",
+        "8238",
+        "8240",
+        "8245",
+        "8247",
+        "8255",
+        "8260",
+        "8263",
+        "8266",
+        "8267",
+        "8268",
+        "8269",
+        "8270",
+        "8273",
+        "8276",
+        "8277",
+        "8282",
+        "8287",
+        "9310"
+      ],
+      "directions": 162,
+      "target_cities_new": 28
+    },
+    {
+      "source_id": "stuttgart-regbez",
+      "world": "eu",
+      "region": "stuttgart-regbez",
+      "status": "prepared",
+      "country": "DE",
+      "target_ids": [
+        "503",
+        "519",
+        "530",
+        "553",
+        "572",
+        "592",
+        "621",
+        "646",
+        "751",
+        "798",
+        "845",
+        "872",
+        "877",
+        "902",
+        "915",
+        "967",
+        "980",
+        "1084",
+        "1085",
+        "1090",
+        "1138",
+        "1197",
+        "1229",
+        "1235",
+        "1244",
+        "1278",
+        "1279",
+        "1288",
+        "1318"
+      ],
+      "source_sha256": "9ccca0a210ad4b341380c11e6d491b88616dccae9b23c92aa0bfab0dc4f75958",
+      "graph_sha256": "735b802d73c6ba23d45d92ee8d255304410010e2c2ed9b348042040329493e39",
+      "bounds": [
+        8.216479999999999,
+        47.94523,
+        10.42361,
+        50.409
+      ],
+      "packs": [
+        {
+          "pack": "stuttgart-regbez-candidates-actual-corridors.json",
+          "stem": "stuttgart-regbez-candidates",
+          "sha256": "7d5d830e358ca25b6a0c403057a8b8d19fd64922dc1c7d807e3a28c2e3726ae6",
+          "directions": 12
+        },
+        {
+          "pack": "geo43-rebuild-stuttgart-regbez-1-candidates-actual-corridors.json",
+          "stem": "geo43-rebuild-stuttgart-regbez-1-candidates",
+          "sha256": "cacbd0d07fade8d70a06c44c2eac127f0af6028c7ee22e5ea66b4c9fe1943e3b",
+          "directions": 8
+        }
+      ],
+      "linked_ids": [
+        "1084",
+        "1085",
+        "1138",
+        "1318",
+        "553",
+        "572",
+        "798",
+        "872"
+      ],
+      "directions": 20,
+      "target_cities_new": 8
+    }
+  ],
+  "neighbor_review_held": [],
+  "selected_rest_fuel_records": 5860,
+  "offline_tests_passed": 66,
+  "remaining_city_gaps": 1747,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "e3ac844aa874bdbaa38ad21f41277063616fb8730dd35a04cdc6d9346732183c",
+  "profile_candidates_changed": false,
+  "activation": 0
+}

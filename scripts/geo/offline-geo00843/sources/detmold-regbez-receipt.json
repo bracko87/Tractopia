@@ -1,0 +1,33 @@
+{
+  "source_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/detmold-regbez/detmold-regbez-latest.osm.pbf",
+  "fixed_source_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/detmold-regbez/detmold-regbez-261231.osm.pbf",
+  "received_bytes": 137855268,
+  "sha256": "83fef23e1ca9abd632b453c501b7e52b4b045af72616a4e93c265a39048b538b",
+  "official_md5": "1d7cf1809543bc611421d0dee8e752da",
+  "verified_md5": "1d7cf1809543bc611421d0dee8e752da",
+  "snapshot": "2026-12-31T21:24:20Z",
+  "replication_base_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/detmold-regbez/updates",
+  "verified_ranges": [
+    [
+      0,
+      33554431
+    ],
+    [
+      33554432,
+      67108863
+    ],
+    [
+      67108864,
+      100663295
+    ],
+    [
+      100663296,
+      134217727
+    ],
+    [
+      134217728,
+      137855267
+    ]
+  ],
+  "status": "complete-source"
+}

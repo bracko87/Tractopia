@@ -1,0 +1,21 @@
+{
+  "source_url": "https://download.geofabrik.de/europe/czech-republic/praha/praha-latest.osm.pbf",
+  "fixed_source_url": "https://download.geofabrik.de/europe/czech-republic/praha/praha-261231.osm.pbf",
+  "received_bytes": 45398617,
+  "sha256": "73b994fae89e532d9a3efb580261cb9617f3d3b0b5236eb975ab9508b44f6d8b",
+  "official_md5": "32474318b010e5064d438c8e6bf70e14",
+  "verified_md5": "32474318b010e5064d438c8e6bf70e14",
+  "snapshot": "2026-12-31T21:24:20Z",
+  "replication_base_url": "https://download.geofabrik.de/europe/czech-republic/praha/updates",
+  "verified_ranges": [
+    [
+      0,
+      33554431
+    ],
+    [
+      33554432,
+      45398616
+    ]
+  ],
+  "status": "complete-source"
+}

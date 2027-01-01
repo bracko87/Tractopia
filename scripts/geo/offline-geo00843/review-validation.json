@@ -1,0 +1,11 @@
+{
+  "neighbor_graphs_reviewed": 110,
+  "neighbor_graphs_held": 0,
+  "neighbor_targets_checked": 40,
+  "neighbor_targets_linked": 13,
+  "archives_verified": 6,
+  "fresh_sources_prepared": 4,
+  "fresh_sources_held": 0,
+  "packs_verified": 13,
+  "passed": true
+}

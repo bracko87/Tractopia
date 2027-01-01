@@ -1,0 +1,33 @@
+{
+  "source_url": "https://download.geofabrik.de/north-america/us/new-jersey/new-jersey-latest.osm.pbf",
+  "fixed_source_url": "https://download.geofabrik.de/north-america/us/new-jersey/new-jersey-261231.osm.pbf",
+  "received_bytes": 167508425,
+  "sha256": "2efc68d3ed2c584ee35e319b0a7f3b8ccb2687bfa6a78ac4449980f74612ada7",
+  "official_md5": "337bbb1dafa8f8ecbecefc5e5c95ede0",
+  "verified_md5": "337bbb1dafa8f8ecbecefc5e5c95ede0",
+  "snapshot": "2026-12-31T21:24:20Z",
+  "replication_base_url": "https://download.geofabrik.de/north-america/us/new-jersey/updates",
+  "verified_ranges": [
+    [
+      0,
+      33554431
+    ],
+    [
+      33554432,
+      67108863
+    ],
+    [
+      67108864,
+      100663295
+    ],
+    [
+      100663296,
+      134217727
+    ],
+    [
+      134217728,
+      167508424
+    ]
+  ],
+  "status": "complete-source"
+}

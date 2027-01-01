@@ -1,0 +1,28 @@
+{
+  "target_cities": 297,
+  "region_count": 63,
+  "download_bytes": 0,
+  "small_source_workers": 2,
+  "large_source_workers": 1,
+  "max_city_offset_m": 2500,
+  "max_corridor_m": 150000,
+  "max_connector_path_m": 6000,
+  "max_connector_full_way_m": 12000,
+  "max_connector_ways": 8,
+  "split_exact_source_shape_nodes_only": true,
+  "activation": false,
+  "cache_management": "Immutable previous corridor packs with identical SHA-256 and bytes hard-linked without changing path or content; raw source files retained.",
+  "regional_tertiary_corridor_fallback": true,
+  "regional_tertiary_classes": [
+    "tertiary",
+    "tertiary_link"
+  ],
+  "tertiary_route_evidence_only": true,
+  "additional_medium_worker": "one worker only when memory reserve >=4.5GB; per-region lock prevents duplicates",
+  "independent_source_verification": "verify full source digests and each retained way/node/direction/restriction against original PBF",
+  "route_search": "conservative half-geodesic lower bound; same directed route and distance caps",
+  "primary_review_deferred_after": 43,
+  "primary_review_deferred": 20,
+  "priority_large_worker": "one additional large worker only after medium worker completes and memory available >=6.5GB",
+  "localized_retry": "15km grid cells around target cities for oversized tertiary graph; same source access and 150km complete route cap"
+}

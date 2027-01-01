@@ -1,0 +1,12 @@
+{
+  "regions_reviewed": 43,
+  "regions_held": 0,
+  "regions_deferred": 20,
+  "unique_targets_checked": 139,
+  "new_city_candidates": 10,
+  "exact_node_candidates": 7,
+  "short_connector_candidates": 3,
+  "verified_source_bytes": 3084680631,
+  "positive_packs": 8,
+  "passed": true
+}

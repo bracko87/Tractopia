@@ -1,0 +1,976 @@
+[
+  {
+    "region": "ceuta",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 637331
+  },
+  {
+    "region": "monaco",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 710375
+  },
+  {
+    "region": "melilla",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 805210
+  },
+  {
+    "region": "isle-of-wight",
+    "status": "already-covered"
+  },
+  {
+    "region": "andorra",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 3507973
+  },
+  {
+    "region": "azores",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 18005392
+  },
+  {
+    "region": "dorset",
+    "status": "verified",
+    "targets": 2,
+    "linked_ids": [
+      "2549"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-dorset-candidates-actual-corridors.json"
+    ],
+    "directions": 1,
+    "bytes": 30532956,
+    "verified_way_count": 275,
+    "verified_exact_nodes": 2578
+  },
+  {
+    "region": "karlovarsky",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [
+      "465"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-karlovarsky-candidates-actual-corridors.json"
+    ],
+    "directions": 1,
+    "bytes": 31067160,
+    "verified_way_count": 91,
+    "verified_exact_nodes": 733
+  },
+  {
+    "region": "corse",
+    "status": "verified",
+    "targets": 2,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 34608385
+  },
+  {
+    "region": "wiltshire",
+    "status": "verified",
+    "targets": 4,
+    "linked_ids": [
+      "2581",
+      "2595",
+      "2652",
+      "2987"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-wiltshire-candidates-actual-corridors.json"
+    ],
+    "directions": 4,
+    "bytes": 34991910,
+    "verified_way_count": 697,
+    "verified_exact_nodes": 6963
+  },
+  {
+    "region": "zeeland",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 44571155
+  },
+  {
+    "region": "cumbria",
+    "status": "verified",
+    "targets": 2,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 46093490
+  },
+  {
+    "region": "liberecky",
+    "status": "verified",
+    "targets": 3,
+    "linked_ids": [
+      "433",
+      "451"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-liberecky-candidates-actual-corridors.json"
+    ],
+    "directions": 1,
+    "bytes": 47296928,
+    "verified_way_count": 127,
+    "verified_exact_nodes": 1042
+  },
+  {
+    "region": "norfolk",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [
+      "2875"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-norfolk-candidates-actual-corridors.json"
+    ],
+    "directions": 1,
+    "bytes": 47664850,
+    "verified_way_count": 500,
+    "verified_exact_nodes": 2191
+  },
+  {
+    "region": "zlinsky",
+    "status": "verified",
+    "targets": 5,
+    "linked_ids": [
+      "387",
+      "392"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-zlinsky-candidates-actual-corridors.json"
+    ],
+    "directions": 2,
+    "bytes": 53284062,
+    "verified_way_count": 139,
+    "verified_exact_nodes": 1794
+  },
+  {
+    "region": "pardubicky",
+    "status": "verified",
+    "targets": 2,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 55731588
+  },
+  {
+    "region": "groningen",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [
+      "4166"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-groningen-candidates-actual-corridors.json"
+    ],
+    "directions": 1,
+    "bytes": 57025035,
+    "verified_way_count": 116,
+    "verified_exact_nodes": 709
+  },
+  {
+    "region": "kralovehradecky",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [
+      "452"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-kralovehradecky-candidates-actual-corridors.json"
+    ],
+    "directions": 2,
+    "bytes": 60684215,
+    "verified_way_count": 153,
+    "verified_exact_nodes": 1190
+  },
+  {
+    "region": "olomoucky",
+    "status": "verified",
+    "targets": 4,
+    "linked_ids": [
+      "402",
+      "410",
+      "412",
+      "420"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-olomoucky-candidates-actual-corridors.json"
+    ],
+    "directions": 3,
+    "bytes": 59126185,
+    "verified_way_count": 625,
+    "verified_exact_nodes": 5860
+  },
+  {
+    "region": "iceland",
+    "status": "verified",
+    "targets": 3,
+    "linked_ids": [
+      "3433",
+      "3434"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-iceland-candidates-actual-corridors.json"
+    ],
+    "directions": 1,
+    "bytes": 65091584,
+    "verified_way_count": 68,
+    "verified_exact_nodes": 503
+  },
+  {
+    "region": "north-yorkshire",
+    "status": "verified",
+    "targets": 3,
+    "linked_ids": [
+      "2645",
+      "2859"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-north-yorkshire-candidates-actual-corridors.json"
+    ],
+    "directions": 3,
+    "bytes": 62202344,
+    "verified_way_count": 694,
+    "verified_exact_nodes": 6339
+  },
+  {
+    "region": "plzensky",
+    "status": "verified",
+    "targets": 2,
+    "linked_ids": [
+      "414",
+      "445"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-plzensky-candidates-actual-corridors.json"
+    ],
+    "directions": 1,
+    "bytes": 72446715,
+    "verified_way_count": 255,
+    "verified_exact_nodes": 1966
+  },
+  {
+    "region": "vysocina",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [
+      "389"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-vysocina-candidates-actual-corridors.json"
+    ],
+    "directions": 2,
+    "bytes": 73916548,
+    "verified_way_count": 122,
+    "verified_exact_nodes": 1161
+  },
+  {
+    "region": "podlaskie",
+    "status": "verified",
+    "targets": 6,
+    "linked_ids": [
+      "4275",
+      "4330",
+      "4357"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-podlaskie-candidates-actual-corridors.json"
+    ],
+    "directions": 3,
+    "bytes": 78401698,
+    "verified_way_count": 494,
+    "verified_exact_nodes": 4212
+  },
+  {
+    "region": "sorlandet",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 77210079
+  },
+  {
+    "region": "swietokrzyskie",
+    "status": "verified",
+    "targets": 6,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 89822880
+  },
+  {
+    "region": "oberpfalz",
+    "status": "verified",
+    "targets": 5,
+    "linked_ids": [
+      "1259",
+      "536",
+      "641",
+      "692",
+      "780"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-oberpfalz-candidates-actual-corridors.json"
+    ],
+    "directions": 11,
+    "bytes": 86063633,
+    "verified_way_count": 1564,
+    "verified_exact_nodes": 11122
+  },
+  {
+    "region": "friesland",
+    "status": "verified",
+    "targets": 2,
+    "linked_ids": [
+      "4089",
+      "4158"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-friesland-candidates-actual-corridors.json"
+    ],
+    "directions": 4,
+    "bytes": 89866878,
+    "verified_way_count": 794,
+    "verified_exact_nodes": 4598
+  },
+  {
+    "region": "jihomoravsky",
+    "status": "verified",
+    "targets": 6,
+    "linked_ids": [
+      "386",
+      "454"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-jihomoravsky-candidates-actual-corridors.json"
+    ],
+    "directions": 2,
+    "bytes": 92509289,
+    "verified_way_count": 429,
+    "verified_exact_nodes": 2955
+  },
+  {
+    "region": "oberfranken",
+    "status": "verified",
+    "targets": 4,
+    "linked_ids": [
+      "1157",
+      "867",
+      "896",
+      "957"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-oberfranken-candidates-actual-corridors.json"
+    ],
+    "directions": 6,
+    "bytes": 95093366,
+    "verified_way_count": 1213,
+    "verified_exact_nodes": 7161
+  },
+  {
+    "region": "mittelfranken",
+    "status": "verified",
+    "targets": 3,
+    "linked_ids": [
+      "1057",
+      "1256",
+      "481"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-mittelfranken-candidates-actual-corridors.json"
+    ],
+    "directions": 4,
+    "bytes": 96966664,
+    "verified_way_count": 916,
+    "verified_exact_nodes": 5379
+  },
+  {
+    "region": "niederbayern",
+    "status": "verified",
+    "targets": 2,
+    "linked_ids": [
+      "595",
+      "725"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-niederbayern-candidates-actual-corridors.json"
+    ],
+    "directions": 4,
+    "bytes": 95972710,
+    "verified_way_count": 439,
+    "verified_exact_nodes": 3945
+  },
+  {
+    "region": "jihocesky",
+    "status": "verified",
+    "targets": 3,
+    "linked_ids": [
+      "467"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-jihocesky-candidates-actual-corridors.json"
+    ],
+    "directions": 2,
+    "bytes": 97705132,
+    "verified_way_count": 239,
+    "verified_exact_nodes": 2398
+  },
+  {
+    "region": "haute-normandie",
+    "status": "already-covered"
+  },
+  {
+    "region": "unterfranken",
+    "status": "verified",
+    "targets": 5,
+    "linked_ids": [
+      "1237",
+      "486",
+      "638",
+      "914"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-unterfranken-candidates-actual-corridors.json"
+    ],
+    "directions": 6,
+    "bytes": 104871646,
+    "verified_way_count": 926,
+    "verified_exact_nodes": 6820
+  },
+  {
+    "region": "ustecky",
+    "status": "verified",
+    "targets": 5,
+    "linked_ids": [
+      "395",
+      "425",
+      "431",
+      "461",
+      "463"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-ustecky-candidates-actual-corridors.json"
+    ],
+    "directions": 8,
+    "bytes": 112828989,
+    "verified_way_count": 918,
+    "verified_exact_nodes": 7888
+  },
+  {
+    "region": "schwaben",
+    "status": "verified",
+    "targets": 5,
+    "linked_ids": [
+      "776"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-schwaben-candidates-actual-corridors.json"
+    ],
+    "directions": 2,
+    "bytes": 129126249,
+    "verified_way_count": 77,
+    "verified_exact_nodes": 416
+  },
+  {
+    "region": "southcoast-admreg",
+    "status": "verified",
+    "targets": 6,
+    "linked_ids": [
+      "6358",
+      "6678"
+    ],
+    "world": "na",
+    "packs": [
+      "geo50-tertiary-southcoast-admreg-candidates-actual-corridors.json"
+    ],
+    "directions": 2,
+    "bytes": 119178729,
+    "verified_way_count": 242,
+    "verified_exact_nodes": 1143
+  },
+  {
+    "region": "mecklenburg-vorpommern",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 129316613
+  },
+  {
+    "region": "alsace",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [
+      "2360"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-alsace-candidates-actual-corridors.json"
+    ],
+    "directions": 2,
+    "bytes": 132984476,
+    "verified_way_count": 528,
+    "verified_exact_nodes": 2965
+  },
+  {
+    "region": "lubelskie",
+    "status": "verified",
+    "targets": 10,
+    "linked_ids": [
+      "4286",
+      "4305",
+      "4327",
+      "4329",
+      "4334",
+      "4351",
+      "4359"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-lubelskie-candidates-actual-corridors.json"
+    ],
+    "directions": 9,
+    "bytes": 140608693,
+    "verified_way_count": 1251,
+    "verified_exact_nodes": 13356
+  },
+  {
+    "region": "latvia",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 142419255
+  },
+  {
+    "region": "podkarpackie",
+    "status": "verified",
+    "targets": 7,
+    "linked_ids": [
+      "4306",
+      "4340"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-podkarpackie-candidates-actual-corridors.json"
+    ],
+    "directions": 3,
+    "bytes": 157435633,
+    "verified_way_count": 421,
+    "verified_exact_nodes": 5896
+  },
+  {
+    "region": "karlsruhe-regbez",
+    "status": "verified",
+    "targets": 14,
+    "linked_ids": [
+      "1170",
+      "1177",
+      "1242",
+      "554",
+      "619",
+      "634",
+      "721",
+      "925",
+      "952",
+      "958",
+      "982"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-karlsruhe-regbez-candidates-actual-corridors.json"
+    ],
+    "directions": 13,
+    "bytes": 156276177,
+    "verified_way_count": 2322,
+    "verified_exact_nodes": 11640
+  },
+  {
+    "region": "lorraine",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [
+      "2183"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-lorraine-candidates-actual-corridors.json"
+    ],
+    "directions": 2,
+    "bytes": 173014342,
+    "verified_way_count": 312,
+    "verified_exact_nodes": 1460
+  },
+  {
+    "region": "stredocesky",
+    "status": "verified",
+    "targets": 4,
+    "linked_ids": [
+      "411",
+      "427",
+      "429",
+      "472"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-stredocesky-candidates-actual-corridors.json"
+    ],
+    "directions": 6,
+    "bytes": 182939645,
+    "verified_way_count": 854,
+    "verified_exact_nodes": 6423
+  },
+  {
+    "region": "trondelag",
+    "status": "verified",
+    "targets": 2,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 183360266
+  },
+  {
+    "region": "arnsberg-regbez",
+    "status": "verified",
+    "targets": 18,
+    "linked_ids": [
+      "1087",
+      "1133",
+      "1187",
+      "524",
+      "618",
+      "653",
+      "705",
+      "826",
+      "838",
+      "886",
+      "968"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-arnsberg-regbez-candidates-actual-corridors.json"
+    ],
+    "directions": 12,
+    "bytes": 195789303,
+    "verified_way_count": 795,
+    "verified_exact_nodes": 4303
+  },
+  {
+    "region": "andalucia",
+    "status": "verified",
+    "targets": 27,
+    "linked_ids": [
+      "1388",
+      "1389",
+      "1399",
+      "1413",
+      "1426",
+      "1429",
+      "1452",
+      "1467",
+      "1493",
+      "1499",
+      "1505",
+      "1512",
+      "1513",
+      "1516",
+      "1556",
+      "1557",
+      "1566",
+      "1573",
+      "1574",
+      "1596"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-andalucia-candidates-actual-corridors.json"
+    ],
+    "directions": 32,
+    "bytes": 201238269,
+    "verified_way_count": 3744,
+    "verified_exact_nodes": 38334
+  },
+  {
+    "region": "bourgogne",
+    "status": "verified",
+    "targets": 3,
+    "linked_ids": [
+      "2079",
+      "2177",
+      "2435"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-bourgogne-candidates-actual-corridors.json"
+    ],
+    "directions": 6,
+    "bytes": 202207005,
+    "verified_way_count": 1061,
+    "verified_exact_nodes": 9602
+  },
+  {
+    "region": "malopolskie",
+    "status": "verified",
+    "targets": 12,
+    "linked_ids": [
+      "4319",
+      "4344",
+      "4428",
+      "4496",
+      "4510"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-malopolskie-candidates-actual-corridors.json"
+    ],
+    "directions": 6,
+    "bytes": 205279207,
+    "verified_way_count": 817,
+    "verified_exact_nodes": 9172
+  },
+  {
+    "region": "poitou-charentes",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 232026895
+  },
+  {
+    "region": "vestlandet",
+    "status": "verified",
+    "targets": 3,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 258748114
+  },
+  {
+    "region": "oberbayern",
+    "status": "verified",
+    "targets": 12,
+    "linked_ids": [
+      "1044",
+      "1072",
+      "1101",
+      "1151",
+      "534",
+      "570",
+      "574",
+      "889",
+      "939"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-oberbayern-candidates-actual-corridors.json"
+    ],
+    "directions": 14,
+    "bytes": 262418351,
+    "verified_way_count": 2084,
+    "verified_exact_nodes": 13990
+  },
+  {
+    "region": "languedoc-roussillon",
+    "status": "verified",
+    "targets": 4,
+    "linked_ids": [
+      "2180",
+      "2391",
+      "2421"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-languedoc-roussillon-candidates-actual-corridors.json"
+    ],
+    "directions": 4,
+    "bytes": 272559268,
+    "verified_way_count": 836,
+    "verified_exact_nodes": 5527
+  },
+  {
+    "region": "rheinland-pfalz",
+    "status": "verified",
+    "targets": 8,
+    "linked_ids": [
+      "1030",
+      "1233",
+      "1258",
+      "583",
+      "911"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-rheinland-pfalz-candidates-actual-corridors.json"
+    ],
+    "directions": 5,
+    "bytes": 279843582,
+    "verified_way_count": 1931,
+    "verified_exact_nodes": 16557
+  },
+  {
+    "region": "slovenia",
+    "status": "verified",
+    "targets": 4,
+    "linked_ids": [
+      "4895",
+      "4896"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-slovenia-candidates-actual-corridors.json"
+    ],
+    "directions": 3,
+    "bytes": 315702014,
+    "verified_way_count": 680,
+    "verified_exact_nodes": 9841
+  },
+  {
+    "region": "bretagne",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 332096914
+  },
+  {
+    "region": "greece",
+    "status": "held"
+  },
+  {
+    "region": "midi-pyrenees",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [
+      "2059"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-midi-pyrenees-candidates-actual-corridors.json"
+    ],
+    "directions": 1,
+    "bytes": 367117921,
+    "verified_way_count": 163,
+    "verified_exact_nodes": 906
+  },
+  {
+    "region": "pays-de-la-loire",
+    "status": "verified",
+    "targets": 2,
+    "linked_ids": [
+      "2109",
+      "2252"
+    ],
+    "world": "eu",
+    "packs": [
+      "geo50-tertiary-pays-de-la-loire-candidates-actual-corridors.json"
+    ],
+    "directions": 3,
+    "bytes": 375770389,
+    "verified_way_count": 1889,
+    "verified_exact_nodes": 13230
+  },
+  {
+    "region": "ostlandet",
+    "status": "verified",
+    "targets": 1,
+    "linked_ids": [],
+    "world": "eu",
+    "packs": [],
+    "directions": 0,
+    "bytes": 457728379
+  },
+  {
+    "region": "us-new-york",
+    "status": "verified",
+    "targets": 10,
+    "linked_ids": [
+      "8290",
+      "8305",
+      "8309",
+      "8331",
+      "8352",
+      "8386",
+      "8398"
+    ],
+    "world": "na",
+    "packs": [
+      "geo50-tertiary-us-new-york-candidates-actual-corridors.json"
+    ],
+    "directions": 9,
+    "bytes": 501646281,
+    "verified_way_count": 457,
+    "verified_exact_nodes": 2614
+  }
+]

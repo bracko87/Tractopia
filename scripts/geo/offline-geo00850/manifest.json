@@ -1,0 +1,1370 @@
+[
+  {
+    "origin": "geo00849",
+    "source_id": "ceuta",
+    "region": "ceuta",
+    "world": "eu",
+    "target_ids": [
+      "1807"
+    ],
+    "bounds": [
+      -5.970420000000001,
+      35.23919,
+      -4.67042,
+      36.53919
+    ],
+    "graph_sha256": "1b232540e12dd7783a117e482a6e64e6c562c804a28a9f959ca1ef8d7f87928a",
+    "source_sha256": "8fdd0aca7f2fe3ac8478149adddd8dff6631fb39a6b3de2fe57cacd2de8aae93",
+    "bytes": 637331
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "monaco",
+    "region": "monaco",
+    "world": "eu",
+    "target_ids": [
+      "3996"
+    ],
+    "bounds": [
+      6.77145,
+      43.087180000000004,
+      8.07145,
+      44.38718
+    ],
+    "graph_sha256": "c2f1671e1b6f03a8717387a35fdb494d9f0c1511e1f52a89a7a3d2952ace753f",
+    "source_sha256": "c2b6fde8432e6bfbee34e2012a47ef0f4bfd7ca2b239f5e17ed88ebb41dba9ce",
+    "bytes": 710375
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "melilla",
+    "region": "melilla",
+    "world": "eu",
+    "target_ids": [
+      "1464"
+    ],
+    "bounds": [
+      -3.58833,
+      34.64369,
+      -2.28833,
+      35.94369
+    ],
+    "graph_sha256": "fdb50ce759b6000d354d46052d6aaf56eb58c8d9fb50561f16afca4a7ae11ef1",
+    "source_sha256": "4a64103dd4607e6ed4657a08cb876ac02bc78dfee2d13c8d2aa27e245281b856",
+    "bytes": 805210
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "andorra",
+    "region": "andorra",
+    "world": "eu",
+    "target_ids": [
+      "2"
+    ],
+    "bounds": [
+      0.87109,
+      41.85779,
+      2.17109,
+      43.15779
+    ],
+    "graph_sha256": "81dcaa66f8081bf2eec118588d3f9691da7e8e305180ec2ca25b1ebd0b21efcf",
+    "source_sha256": "de5fd75985a2a961d38c30a4ed8d0d72e2b9684a205bd8238e6ea7401d1088e6",
+    "bytes": 3507973
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "isle-of-wight",
+    "region": "isle-of-wight",
+    "world": "eu",
+    "target_ids": [
+      "2650",
+      "2661"
+    ],
+    "bounds": [
+      -1.94781,
+      50.001580000000004,
+      -0.51103,
+      51.41252
+    ],
+    "graph_sha256": "9032f797774664ff327211415d2bbb8e6fead785c5ea02ebdc3427b53cd76d99",
+    "source_sha256": "a3fefe49c2d4c787f5d58d8dc10a17f8af6b43c8aec42fc67d15298e57409e2e",
+    "bytes": 9220886
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "azores",
+    "region": "azores",
+    "world": "eu",
+    "target_ids": [
+      "4659"
+    ],
+    "bounds": [
+      -26.31874,
+      37.08952,
+      -25.01874,
+      38.38952
+    ],
+    "graph_sha256": "81581fcf8c67c5046037a9cf9a96aea8b8880a31923d21db55bb2b216c3fe2fa",
+    "source_sha256": "d9bf6576ca1c2e68b96cebfa6e231ed5d378ace831a8d507be8de6c4d6914a9e",
+    "bytes": 18005392
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "dorset",
+    "region": "dorset",
+    "world": "eu",
+    "target_ids": [
+      "2549",
+      "2984"
+    ],
+    "bounds": [
+      -3.1099099999999997,
+      49.96448,
+      -1.13129,
+      51.38583
+    ],
+    "graph_sha256": "834baeda1257c4f34035fbab7e3340fe156a373b1448d53f1127761d38f59ffe",
+    "source_sha256": "8af3157ca5a7639c90cdef3c555e33964d08e6686102f86a247d20f93f814b05",
+    "bytes": 30532956
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "karlovarsky",
+    "region": "karlovarsky",
+    "world": "eu",
+    "target_ids": [
+      "465"
+    ],
+    "bounds": [
+      11.72392,
+      49.42963,
+      13.52117,
+      50.882709999999996
+    ],
+    "graph_sha256": "60fdb869e9687f1875906f9efc4f275503cced5c164ee078f2cdcb6a31fbf309",
+    "source_sha256": "7c10b896dbfc34ac080c53157cca546d08e76b48643a291e2ad43526955ea267",
+    "bytes": 31067160
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "corse",
+    "region": "corse",
+    "world": "eu",
+    "target_ids": [
+      "2431",
+      "2461"
+    ],
+    "bounds": [
+      8.08812,
+      41.268860000000004,
+      10.101230000000001,
+      43.35219
+    ],
+    "graph_sha256": "2aa7010c81d2d4ee95ce64173ec0ce34474dfcffe81aec5e594ec0cd06805896",
+    "source_sha256": "132469049b7733f0f36f0266a35884919c888e4c79d233bc643835e7261cc513",
+    "bytes": 34608385
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "wiltshire",
+    "region": "wiltshire",
+    "world": "eu",
+    "target_ids": [
+      "2581",
+      "2595",
+      "2652",
+      "2987"
+    ],
+    "bounds": [
+      -2.85861,
+      50.41931,
+      -1.13116,
+      52.207969999999996
+    ],
+    "graph_sha256": "b24ade79be13ec55e94cad42285455e59ba4a6c1bd728b20e27ccf1010ecb0de",
+    "source_sha256": "684211a2b09e50e2ab0be2203d9abfb68bd0944f246cda28ab0a9c66e8d7ef25",
+    "bytes": 34991910
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "zeeland",
+    "region": "zeeland",
+    "world": "eu",
+    "target_ids": [
+      "4083",
+      "4205"
+    ],
+    "bounds": [
+      2.92361,
+      50.68583,
+      4.53889,
+      52.15417
+    ],
+    "graph_sha256": "a11b21baafcd56c5f9ffd63dfae5bfd55319d1a4283fe1e8f16449732d902dec",
+    "source_sha256": "47d209912ae939167b7fc7c6d21122ee1de14b4d11e1d8d5bdbd57c7036e229c",
+    "bytes": 44571155
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "cumbria",
+    "region": "cumbria",
+    "world": "eu",
+    "target_ids": [
+      "2813",
+      "3081"
+    ],
+    "bounds": [
+      -4.23412,
+      53.46094,
+      -2.09757,
+      55.5451
+    ],
+    "graph_sha256": "afac8f058495eceb3d7528e5dde7f75341a98be4ee09d3a29f2f6fa93756f63d",
+    "source_sha256": "27b9f87e6c405370e64a3b92a489d219e2a87c993c3e7c4847e7cbe24411fe24",
+    "bytes": 46093490
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "liberecky",
+    "region": "liberecky",
+    "world": "eu",
+    "target_ids": [
+      "433",
+      "451",
+      "468"
+    ],
+    "bounds": [
+      13.88764,
+      50.03551,
+      15.82108,
+      51.41711
+    ],
+    "graph_sha256": "c2c3f46dfd34b43b1d0c20664896a0a38805de64ac3eb4fb9dd730e713bd08ea",
+    "source_sha256": "61a4d61dfa4eec04b8cb7f0010c5847c8e2065084b137e16bf1996107bca1950",
+    "bytes": 47296928
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "norfolk",
+    "region": "norfolk",
+    "world": "eu",
+    "target_ids": [
+      "2875"
+    ],
+    "bounds": [
+      -0.25484,
+      51.958310000000004,
+      2.38052,
+      53.40172
+    ],
+    "graph_sha256": "bfa5df2e49206e2401ef7a9a82df6d0d9d2cf5acbb7447c8645c443c714cfc3d",
+    "source_sha256": "fd61cd9b332fbb2bdccfc85341004f5bbdc3d791c1d2e47b053960cfd561f452",
+    "bytes": 47664850
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "zlinsky",
+    "region": "zlinsky",
+    "world": "eu",
+    "target_ids": [
+      "387",
+      "392",
+      "394",
+      "396",
+      "437"
+    ],
+    "bounds": [
+      16.74312,
+      48.41975,
+      18.646189999999997,
+      50.121809999999996
+    ],
+    "graph_sha256": "4250411ef8ba4e4754ece02f3cd00a72ce7140df977f02d25ae6873fef8b2f60",
+    "source_sha256": "f35419f4a81cd9c3ec3472b27760cff433c1b751fe15d58b13d3104c77c734f8",
+    "bytes": 53284062
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "pardubicky",
+    "region": "pardubicky",
+    "world": "eu",
+    "target_ids": [
+      "416",
+      "462"
+    ],
+    "bounds": [
+      15.12659,
+      49.30109,
+      16.44558,
+      50.69075
+    ],
+    "graph_sha256": "da9b021ea10290a7517ab4ec3ec2059f0c3897d1b269c4b16d97817870967c36",
+    "source_sha256": "e947755d9d45501c8e726ad5a6a36dc47433b3f6a65c6eb7423b273108419edb",
+    "bytes": 55731588
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "groningen",
+    "region": "groningen",
+    "world": "eu",
+    "target_ids": [
+      "4166"
+    ],
+    "bounds": [
+      5.91667,
+      52.33947,
+      7.6004000000000005,
+      53.98
+    ],
+    "graph_sha256": "f660e33343d450a8ba84e6a54e25fa7651ccf3229d8654ab05aca7679b12fbc7",
+    "source_sha256": "727fd100c89064da599085ff3e2347c9dce03b1f5d2de3bec8c98c58a0237a61",
+    "bytes": 57025035
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "olomoucky",
+    "region": "olomoucky",
+    "world": "eu",
+    "target_ids": [
+      "402",
+      "410",
+      "412",
+      "420"
+    ],
+    "bounds": [
+      16.320610000000002,
+      48.80511,
+      18.1009,
+      50.61528
+    ],
+    "graph_sha256": "0cbd151e7744450e18a1ce5cbd9b67733f00e830c91be865e147774272da95ac",
+    "source_sha256": "0c8ff0d278e7e5ad024c7cf9b5479a46c6d98eed6d83f3832c3e5861a637d4b3",
+    "bytes": 59126185
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "kralovehradecky",
+    "region": "kralovehradecky",
+    "world": "eu",
+    "target_ids": [
+      "452"
+    ],
+    "bounds": [
+      15.18277,
+      49.55923,
+      16.81289,
+      51.21101
+    ],
+    "graph_sha256": "a209649415c31f0b1a0fa8ab44c37959f5e6b3dc08398ea59d0259a9d4d00b84",
+    "source_sha256": "6f3dba2f14bf0f0888eb2d0f9b29954fbc1fe864b75e52999e2826650fca3a44",
+    "bytes": 60684215
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "north-yorkshire",
+    "region": "north-yorkshire",
+    "world": "eu",
+    "target_ids": [
+      "2516",
+      "2645",
+      "2859"
+    ],
+    "bounds": [
+      -2.1873,
+      53.13333,
+      0.24557,
+      55.26657
+    ],
+    "graph_sha256": "7e9ae2f4cd72750b5acd6a38c096db55446f2013223502913b00cec3360aac59",
+    "source_sha256": "f0c95aa45015f0cd081b98344c98cecdc745151d423e7e57035786e5babe4bd0",
+    "bytes": 62202344
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "iceland",
+    "region": "iceland",
+    "world": "eu",
+    "target_ids": [
+      "3432",
+      "3433",
+      "3434"
+    ],
+    "bounds": [
+      -22.58774,
+      63.4171,
+      -21.24541,
+      64.78548
+    ],
+    "graph_sha256": "50a5ea89a3576d495712d61780a943a082636da5421b28f86a32225f102c9524",
+    "source_sha256": "3c299ba5fc76fbad7df8d93f821479e95f953b6386a24ba4ad9d4a502088febd",
+    "bytes": 65091584
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "plzensky",
+    "region": "plzensky",
+    "world": "eu",
+    "target_ids": [
+      "414",
+      "445"
+    ],
+    "bounds": [
+      12.64505,
+      48.74552,
+      14.02759,
+      50.39747
+    ],
+    "graph_sha256": "c384af8dee319c26a4a5abdf8559710229ba4f03b4d4315fb9ff17211eebd95a",
+    "source_sha256": "a23d0904b95a4f184d2b700b30ba9b1dc7aaeae5fda0bd33d04cdc0f26101b08",
+    "bytes": 72446715
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "vysocina",
+    "region": "vysocina",
+    "world": "eu",
+    "target_ids": [
+      "389"
+    ],
+    "bounds": [
+      14.92937,
+      48.56492,
+      16.58924,
+      50.2569
+    ],
+    "graph_sha256": "ff07c4e5e3829c6097de8763a4cfba2156e8ce8a9d5712af5b2a1bd236a4cc82",
+    "source_sha256": "038f7993c4749782345b5e3b04b8ea16bde6c3e5a537a9a87f43d8bd96fc8385",
+    "bytes": 73916548
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "sorlandet",
+    "region": "sorlandet",
+    "world": "eu",
+    "target_ids": [
+      "4256"
+    ],
+    "bounds": [
+      7.345599999999999,
+      57.49671,
+      9.42253,
+      59.111509999999996
+    ],
+    "graph_sha256": "fabb3c981b30722fe16a6b6851af33d848166c83e794d772e0df2cbfb7cb1d56",
+    "source_sha256": "40b3e595dbd03b6657daa947ad19d928f2b4917dbac6962448fbcc9e7061a2b4",
+    "bytes": 77210079
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "podlaskie",
+    "region": "podlaskie",
+    "world": "eu",
+    "target_ids": [
+      "4275",
+      "4292",
+      "4330",
+      "4343",
+      "4357",
+      "4362"
+    ],
+    "bounds": [
+      21.40935,
+      52.09328,
+      24.231219999999997,
+      54.76175
+    ],
+    "graph_sha256": "614004e2efe072696c71411ce4b837fc947b240c21f107e24961591ed3b1c5c9",
+    "source_sha256": "81f6ac8a4f46a80695de2c91cc843db4c8676d82ed4a9245652d95270a5ebae5",
+    "bytes": 78401698
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "oberpfalz",
+    "region": "oberpfalz",
+    "world": "eu",
+    "target_ids": [
+      "536",
+      "641",
+      "692",
+      "780",
+      "1259"
+    ],
+    "bounds": [
+      10.81278,
+      48.36513,
+      12.80613,
+      50.32682
+    ],
+    "graph_sha256": "fc414fbd9bf6ba8d02b990550cd7c26c2a6416987b22e15bdd5e5d6bde305dc2",
+    "source_sha256": "657b89231bd76be785095f6a306324372b9fe96493a41e086bfda8c5c6890b3c",
+    "bytes": 86063633
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "swietokrzyskie",
+    "region": "swietokrzyskie",
+    "world": "eu",
+    "target_ids": [
+      "4293",
+      "4298",
+      "4301",
+      "4313",
+      "4335",
+      "4336"
+    ],
+    "bounds": [
+      19.75607,
+      50.032650000000004,
+      22.398979999999998,
+      51.84166
+    ],
+    "graph_sha256": "b61f10d0e02914f1bcac88e0ed7b1f2c66679b52a7d5a9eda436a8b4a38fd1fd",
+    "source_sha256": "d60a9a72ae8325deab817a259e80e9aa8f7a505b439900f881228ef9a3e14f7a",
+    "bytes": 89822880
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "friesland",
+    "region": "friesland",
+    "world": "eu",
+    "target_ids": [
+      "4089",
+      "4158"
+    ],
+    "bounds": [
+      5.0089,
+      52.309290000000004,
+      6.748900000000001,
+      53.85271
+    ],
+    "graph_sha256": "c2466ccc03db897fd2baa2f53884a713ff8fab1bce6a896a42d625756f4a0ddd",
+    "source_sha256": "78bc4b0663ae0d64cb71aa1f82be9b9dba80e5baea79d38f80f16c501f8a7abd",
+    "bytes": 89866878
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "jihomoravsky",
+    "region": "jihomoravsky",
+    "world": "eu",
+    "target_ids": [
+      "386",
+      "391",
+      "432",
+      "441",
+      "454",
+      "469",
+      "471"
+    ],
+    "bounds": [
+      15.3988,
+      48.10897,
+      17.782439999999998,
+      49.92747
+    ],
+    "graph_sha256": "571ba973f0d967cf6da18ffa01bae61d60ece97cd9b881d47dba1ee20258c357",
+    "source_sha256": "b052188b2baf689c146d0ddf99f82c8206fa438d56342cf5e5422d18b520906e",
+    "bytes": 92509289
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "oberfranken",
+    "region": "oberfranken",
+    "world": "eu",
+    "target_ids": [
+      "867",
+      "896",
+      "957",
+      "1157"
+    ],
+    "bounds": [
+      10.25067,
+      49.06754,
+      12.562610000000001,
+      50.96297
+    ],
+    "graph_sha256": "b7855c2ac75e71245647e57f90f03af90b9265d021a36e6c57c85aec66fced32",
+    "source_sha256": "526af305cea27fd62b98c60c04ef9dff970059d03f8edf6c54d24f91195549ff",
+    "bytes": 95093366
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "niederbayern",
+    "region": "niederbayern",
+    "world": "eu",
+    "target_ids": [
+      "595",
+      "725"
+    ],
+    "bounds": [
+      11.51179,
+      47.87961,
+      14.08122,
+      49.531259999999996
+    ],
+    "graph_sha256": "93f45ffa41b5c0b2fc55b159a34b3da1ea3c589721a3c6d5908c31bdd686a322",
+    "source_sha256": "f1b7da43642fece7dff1dfb548f9e7d323a47b21ec49ab0cb2f8b3a3dc42d9f9",
+    "bytes": 95972710
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "mittelfranken",
+    "region": "mittelfranken",
+    "world": "eu",
+    "target_ids": [
+      "481",
+      "1057",
+      "1256"
+    ],
+    "bounds": [
+      9.9431,
+      48.59762,
+      11.93247,
+      50.24099
+    ],
+    "graph_sha256": "f157d00c02633970450a45c5e1442832371d2476324daefb7a8b8f1b77969461",
+    "source_sha256": "c75b448626c2eb93559f53da03f9792987526cb792a10a609f1148ed269c2186",
+    "bytes": 96966664
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "jihocesky",
+    "region": "jihocesky",
+    "world": "eu",
+    "target_ids": [
+      "401",
+      "449",
+      "467"
+    ],
+    "bounds": [
+      13.252369999999999,
+      48.32447,
+      15.65301,
+      50.064409999999995
+    ],
+    "graph_sha256": "89edbe917223d0459f619c71647e25e00865d11d7e33b33f5a66fd5fcd3d1fa9",
+    "source_sha256": "cd2cbeb37bac4584591cea746dfe75c25f32c5a0900d5119070dfde1baedd0c4",
+    "bytes": 97705132
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "unterfranken",
+    "region": "unterfranken",
+    "world": "eu",
+    "target_ids": [
+      "486",
+      "638",
+      "914",
+      "1237",
+      "1251"
+    ],
+    "bounds": [
+      8.502139999999999,
+      49.08973,
+      10.87175,
+      50.85228
+    ],
+    "graph_sha256": "6033122c681551b4519f71c3430c3518308b6a184dfab33141df56e2edd10185",
+    "source_sha256": "5a304f8116263bdffe4e2d38af57eefd7eaaedf9ea1fea4b1825825dc30789b4",
+    "bytes": 104871646
+  },
+  {
+    "origin": "geo00847",
+    "source_id": "haute-normandie",
+    "region": "haute-normandie",
+    "world": "eu",
+    "target_ids": [
+      "2112",
+      "2340"
+    ],
+    "bounds": [
+      -0.54215,
+      48.374140000000004,
+      2.11332,
+      50.5716
+    ],
+    "graph_sha256": "e493d724854b9cdf40193363a296506cf98a6cd68f9184f6d2881402b008f557",
+    "source_sha256": "c2b4b8081c1731ea6839968de9f69f285f82c32d0ba7fce1f824fff49f7275cf",
+    "bytes": 108235198
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "ustecky",
+    "region": "ustecky",
+    "world": "eu",
+    "target_ids": [
+      "395",
+      "425",
+      "431",
+      "461",
+      "463"
+    ],
+    "bounds": [
+      12.76779,
+      49.81048,
+      14.86478,
+      51.43215
+    ],
+    "graph_sha256": "bad5829e481e1fdc179a8111b338fe66cae1c768853f2c3a442a322d542b319a",
+    "source_sha256": "2e0df96935ac4203324e12440920e1b39e7bf73c2195c1e1f5f27080708a5264",
+    "bytes": 112828989
+  },
+  {
+    "origin": "geo00844",
+    "source_id": "southcoast-admreg",
+    "region": "southcoast-admreg",
+    "world": "na",
+    "target_ids": [
+      "6358",
+      "6472",
+      "6537",
+      "6620",
+      "6674",
+      "6678"
+    ],
+    "bounds": [
+      -123.83840000000001,
+      48.56392,
+      -122.28992,
+      50.34925
+    ],
+    "graph_sha256": "8c5b2d07b82a001f6b3e0268ceb6744974491f17de6aeb71e403fef0d0013dcc",
+    "source_sha256": "851966f4448a34de70eb78a5524d98b881e61d3b7b98a9e9b2510b5437f5367c",
+    "bytes": 119178729
+  },
+  {
+    "origin": "geo00847",
+    "source_id": "schwaben",
+    "region": "schwaben",
+    "world": "eu",
+    "target_ids": [
+      "612",
+      "776",
+      "862",
+      "919",
+      "1069"
+    ],
+    "bounds": [
+      9.03431,
+      46.868210000000005,
+      11.784130000000001,
+      49.107549999999996
+    ],
+    "graph_sha256": "29aa6a36becbe80f1b5d8164b46c940fdd3bab3056fa881029d7e85d15d208c4",
+    "source_sha256": "9f2604e0bb374c00dc031e9988aca6e4eaa1ded3dc0d7b53cf966d817ebcd6cc",
+    "bytes": 129126249
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "mecklenburg-vorpommern",
+    "region": "mecklenburg-vorpommern",
+    "world": "eu",
+    "target_ids": [
+      "544",
+      "596",
+      "636",
+      "673",
+      "1023"
+    ],
+    "bounds": [
+      10.76316,
+      52.71024,
+      14.05244,
+      54.959109999999995
+    ],
+    "graph_sha256": "98c23762818aa2a36407bf927b51d57fd19c0ea827acb44678552d45a8a4f83a",
+    "source_sha256": "2e3d2b37cceb72cd24e0eeba0e83a0bb7c3c252735e2ddae45f4c418f92ca1e6",
+    "bytes": 129316613
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "alsace",
+    "region": "alsace",
+    "world": "eu",
+    "target_ids": [
+      "2360"
+    ],
+    "bounds": [
+      6.67866,
+      46.94206,
+      8.44051,
+      49.46557
+    ],
+    "graph_sha256": "e9159d73864feb15e5ead828263515f6d1404b8e2093784234b010f6290881de",
+    "source_sha256": "814de80afdfe44b1e787ad5b08292014fdcd36846ae6c6972795084c455d3d21",
+    "bytes": 132984476
+  },
+  {
+    "origin": "geo00847",
+    "source_id": "lubelskie",
+    "region": "lubelskie",
+    "world": "eu",
+    "target_ids": [
+      "4274",
+      "4286",
+      "4305",
+      "4327",
+      "4328",
+      "4329",
+      "4334",
+      "4351",
+      "4353",
+      "4359"
+    ],
+    "bounds": [
+      21.319390000000002,
+      49.797670000000004,
+      24.121599999999997,
+      52.68238
+    ],
+    "graph_sha256": "7679e91d67e2134c0986d2309b1e94f2bf934d7d84f48e0e6cf55623b11d16d3",
+    "source_sha256": "54a5a825cfa40f8c6a255b2007fb763eb7995834958f84295f299e34460c3e37",
+    "bytes": 140608693
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "latvia",
+    "region": "latvia",
+    "world": "eu",
+    "target_ids": [
+      "3988"
+    ],
+    "bounds": [
+      20.360850000000003,
+      55.23333,
+      27.99,
+      58.19108
+    ],
+    "graph_sha256": "0dd719dcae38dd0a9e839e67cdba4157431530918da753e5ad6ab57d846af66e",
+    "source_sha256": "54790317dfd3c79e3a530c4c972fd1f18bb14e9e3f6c2261f0adf398d1ec4d3c",
+    "bytes": 142419255
+  },
+  {
+    "origin": "geo00844",
+    "source_id": "karlsruhe-regbez",
+    "region": "karlsruhe-regbez",
+    "world": "eu",
+    "target_ids": [
+      "554",
+      "619",
+      "634",
+      "721",
+      "802",
+      "833",
+      "843",
+      "925",
+      "952",
+      "958",
+      "982",
+      "1170",
+      "1177",
+      "1242"
+    ],
+    "bounds": [
+      7.48523,
+      47.79423,
+      9.80106,
+      50.1391
+    ],
+    "graph_sha256": "d47e1a4e04b162ce451aa1584471d54bc8b77bc6e806087a8b973b2cc8748967",
+    "source_sha256": "a14f7a42148311c35f5d29d3c041f20305b7e96e27e14055dc5b10818a7fd328",
+    "bytes": 156276177
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "podkarpackie",
+    "region": "podkarpackie",
+    "world": "eu",
+    "target_ids": [
+      "4300",
+      "4302",
+      "4306",
+      "4333",
+      "4339",
+      "4340",
+      "4349"
+    ],
+    "bounds": [
+      20.76141,
+      48.90573,
+      23.417279999999998,
+      51.232859999999995
+    ],
+    "graph_sha256": "890d0af2a77cac2c604b626ccfadcd71d91d186bd998d50fcf62f86b8b19b53d",
+    "source_sha256": "7182f4346989952c127fede98072de87f0f6bc3a1cef79780e7fe21caf6cafe1",
+    "bytes": 157435633
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "lorraine",
+    "region": "lorraine",
+    "world": "eu",
+    "target_ids": [
+      "2183"
+    ],
+    "bounds": [
+      4.7329,
+      47.53324,
+      7.7174700000000005,
+      50.00994
+    ],
+    "graph_sha256": "70d31acf45937ff238251739b1c956d37ed4fce180b8c3b0a70f2ffe88a2bf34",
+    "source_sha256": "f18d09cfe2bb5b411f07bac928cef9774d5274e3837458454fddc95fd76db71a",
+    "bytes": 173014342
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "stredocesky",
+    "region": "stredocesky",
+    "world": "eu",
+    "target_ids": [
+      "411",
+      "427",
+      "429",
+      "472"
+    ],
+    "bounds": [
+      13.36043,
+      49.039880000000004,
+      15.91816,
+      51.06135
+    ],
+    "graph_sha256": "8fd704a4a02d475974de3e369c195ba7b1f9e3f7f19633098bec10e28ccbbad8",
+    "source_sha256": "f5bdf4fcd9558d9ebf24f3c0534432a41fa7d0af1826c5b3e06dfe5e2af1da7e",
+    "bytes": 182939645
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "trondelag",
+    "region": "trondelag",
+    "world": "eu",
+    "target_ids": [
+      "4237",
+      "4253"
+    ],
+    "bounds": [
+      9.74506,
+      62.78049,
+      11.94963,
+      64.39644
+    ],
+    "graph_sha256": "8b026eea21106dd21e2b3c1e34d9f134a51c516f6a6b656e42a3d5412280aaa7",
+    "source_sha256": "e355a31ea159fb14cb3e4f1559a9c5cedc64b401b8daa39831bb3366f6a4a976",
+    "bytes": 183360266
+  },
+  {
+    "origin": "geo00844",
+    "source_id": "arnsberg-regbez",
+    "region": "arnsberg-regbez",
+    "world": "eu",
+    "target_ids": [
+      "498",
+      "524",
+      "541",
+      "542",
+      "575",
+      "618",
+      "637",
+      "653",
+      "705",
+      "826",
+      "838",
+      "886",
+      "968",
+      "1087",
+      "1132",
+      "1133",
+      "1187",
+      "1195"
+    ],
+    "bounds": [
+      6.492509999999999,
+      50.63635,
+      9.49949,
+      52.32369
+    ],
+    "graph_sha256": "8e5f534f316eaad3600b52e5177c6380c6250001754368aed8177a1836c8954f",
+    "source_sha256": "f743abf29ef420fdb6d5ce7737e811d9e8753702d6fd687b98dc2cfcc1d73800",
+    "bytes": 195789303
+  },
+  {
+    "origin": "geo00844",
+    "source_id": "andalucia",
+    "region": "andalucia",
+    "world": "eu",
+    "target_ids": [
+      "1388",
+      "1389",
+      "1399",
+      "1413",
+      "1420",
+      "1426",
+      "1429",
+      "1451",
+      "1452",
+      "1455",
+      "1467",
+      "1480",
+      "1493",
+      "1499",
+      "1505",
+      "1512",
+      "1513",
+      "1516",
+      "1548",
+      "1556",
+      "1557",
+      "1566",
+      "1571",
+      "1573",
+      "1574",
+      "1582",
+      "1596"
+    ],
+    "bounds": [
+      -7.966670000000001,
+      35.48326,
+      -1.5559500000000002,
+      38.68922
+    ],
+    "graph_sha256": "885e39b8e7f4987a7805162069b3a366973873de4594f86ded90cbd34d5401ac",
+    "source_sha256": "afd0fa0ed7b28d731c68b2d6bd34880bb9c67df89f95a94abd351eae90179b9b",
+    "bytes": 201238269
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "bourgogne",
+    "region": "bourgogne",
+    "world": "eu",
+    "target_ids": [
+      "2079",
+      "2177",
+      "2435"
+    ],
+    "bounds": [
+      2.509,
+      45.66407,
+      5.6639100000000004,
+      48.84738
+    ],
+    "graph_sha256": "3c0a46890bb8b133e5b598d5678adc5698d962745db67d8137e3b459d23f57e6",
+    "source_sha256": "89230779ae6f82d933cb9463ba29aac77bff47777123b516e36d0efbc1718aba",
+    "bytes": 202207005
+  },
+  {
+    "origin": "geo00847",
+    "source_id": "malopolskie",
+    "region": "malopolskie",
+    "world": "eu",
+    "target_ids": [
+      "4318",
+      "4319",
+      "4344",
+      "4354",
+      "4371",
+      "4406",
+      "4428",
+      "4432",
+      "4455",
+      "4476",
+      "4496",
+      "4510"
+    ],
+    "bounds": [
+      18.560370000000002,
+      48.648990000000005,
+      21.81035,
+      50.9313
+    ],
+    "graph_sha256": "8ef878f424a4f4a0522b4d15554d6053a44d26e78adf3e6d8b20c74e8da87636",
+    "source_sha256": "1bc1f08a4777df36bfa3104111a4efce42f7fea0181c3eb170eee4f6a962039f",
+    "bytes": 205279207
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "poitou-charentes",
+    "region": "poitou-charentes",
+    "world": "eu",
+    "target_ids": [
+      "2131"
+    ],
+    "bounds": [
+      -1.8022200000000002,
+      44.999970000000005,
+      1.1951800000000001,
+      47.49158
+    ],
+    "graph_sha256": "dbcfa3bedf5b2ef3ee1f2413bf7d45aae7be17719465a863a8a6321926a58b07",
+    "source_sha256": "92f88c48319eee2558194580751e515fbf2f76e13c813fdf5b2cf722d7665580",
+    "bytes": 232026895
+  },
+  {
+    "origin": "geo00849",
+    "source_id": "vestlandet",
+    "region": "vestlandet",
+    "world": "eu",
+    "target_ids": [
+      "4258",
+      "4268",
+      "4270"
+    ],
+    "bounds": [
+      4.617999999999999,
+      58.20244,
+      8.37795,
+      63.76045
+    ],
+    "graph_sha256": "5aa431edca6fc7a686ae7f52ea6a2d235e41a4eae7ca9aca2506e9a84c2f316f",
+    "source_sha256": "8b7e223d67e759ec75fe35fca87871877e4a5746fe2f2bccbac265bcec0f4a10",
+    "bytes": 258748114
+  },
+  {
+    "origin": "geo00847",
+    "source_id": "oberbayern",
+    "region": "oberbayern",
+    "world": "eu",
+    "target_ids": [
+      "534",
+      "570",
+      "573",
+      "574",
+      "726",
+      "889",
+      "939",
+      "1044",
+      "1053",
+      "1072",
+      "1101",
+      "1151"
+    ],
+    "bounds": [
+      10.23282,
+      46.84209,
+      13.24231,
+      49.415079999999996
+    ],
+    "graph_sha256": "5d5e7c51543eb1cd57056adef7b09c988b414267259de33b45efa3109fdb7e70",
+    "source_sha256": "80a2f2d00c8a1c8304c959a6b0e960bb0d48f5314841cfba10d7d5833af4dc37",
+    "bytes": 262418351
+  },
+  {
+    "origin": "geo00847",
+    "source_id": "languedoc-roussillon",
+    "region": "languedoc-roussillon",
+    "world": "eu",
+    "target_ids": [
+      "2152",
+      "2180",
+      "2391",
+      "2421"
+    ],
+    "bounds": [
+      1.69863,
+      42.04764,
+      5.00788,
+      44.77489
+    ],
+    "graph_sha256": "78037cc64a6d2898511cecc5fcc7401361461f1767b95db17b85cc9197ada612",
+    "source_sha256": "a2b48eea0d298528dfb10e7cf731fc1e5d5fdf2948f0891b3fd0a2b6ca21a8d4",
+    "bytes": 272559268
+  },
+  {
+    "origin": "geo00847",
+    "source_id": "rheinland-pfalz",
+    "region": "rheinland-pfalz",
+    "world": "eu",
+    "target_ids": [
+      "583",
+      "611",
+      "769",
+      "834",
+      "911",
+      "1030",
+      "1233",
+      "1258"
+    ],
+    "bounds": [
+      5.98935,
+      48.54844,
+      9.08111,
+      51.19322
+    ],
+    "graph_sha256": "4f47bb17f4de06f29b002a713b2257f77d6d1800bf469a68eeb0a730fd29da0d",
+    "source_sha256": "e29f415f202482973d0f20fc941238ba25b26702c70aeb9086541a87e8d927ed",
+    "bytes": 279843582
+  },
+  {
+    "origin": "geo00848",
+    "source_id": "slovenia",
+    "region": "slovenia",
+    "world": "eu",
+    "target_ids": [
+      "4895",
+      "4896",
+      "4898",
+      "4899"
+    ],
+    "bounds": [
+      13.07963,
+      44.8982,
+      16.29593,
+      47.20583
+    ],
+    "graph_sha256": "90948bac4b66acd5b60de92e1f0cb073ef8dc36cc50df7013d0457da294c77c6",
+    "source_sha256": "39b46f285d82ac258141ba16fe1f13d6531d1e57e49385f28357450f423a4f79",
+    "bytes": 315702014
+  },
+  {
+    "origin": "geo00847",
+    "source_id": "bretagne",
+    "region": "bretagne",
+    "world": "eu",
+    "target_ids": [
+      "2138"
+    ],
+    "bounds": [
+      -5.13628,
+      47.00688,
+      -0.54961,
+      49.38264
+    ],
+    "graph_sha256": "a8b8a72d9f128da4c6d2642f86507bb13ce0df6d9bc4c5bce40dca2001a52174",
+    "source_sha256": "7d07162f96079e199248d56813789d80b39c4bd3fcc672f2ca1ee810ad958fd2",
+    "bytes": 332096914
+  },
+  {
+    "origin": "geo00844",
+    "source_id": "greece",
+    "region": "greece",
+    "world": "eu",
+    "target_ids": [
+      "3170",
+      "3175",
+      "3176",
+      "3179",
+      "3182",
+      "3190",
+      "3191",
+      "3193",
+      "3194",
+      "3196",
+      "3199",
+      "3202",
+      "3203",
+      "3204",
+      "3206",
+      "3207",
+      "3211",
+      "3212",
+      "3216",
+      "3217",
+      "3220",
+      "3226",
+      "3228",
+      "3234",
+      "3235",
+      "3236",
+      "3237",
+      "3239",
+      "3243",
+      "3244",
+      "3248",
+      "3252",
+      "3253",
+      "3258",
+      "3259",
+      "3260",
+      "3262"
+    ],
+    "bounds": [
+      19.27016,
+      34.86124,
+      28.87199,
+      41.80283
+    ],
+    "graph_sha256": "12aa2765e6cff17f689d143f56e5dc6d1218236a3a231c9ca724f280f372a54a",
+    "source_sha256": "a9505ec3573d84a6464906db3a2c70cf99356055ff9025a360409e824fd93465",
+    "bytes": 344477999
+  },
+  {
+    "origin": "geo00847",
+    "source_id": "midi-pyrenees",
+    "region": "midi-pyrenees",
+    "world": "eu",
+    "target_ids": [
+      "2059"
+    ],
+    "bounds": [
+      -0.5786100000000001,
+      42.584070000000004,
+      3.72848,
+      45.0991
+    ],
+    "graph_sha256": "c75d0bd18d65d719b781e1f37a839cd2eb36b627096ea5c7f7255dbcb79a7de7",
+    "source_sha256": "77fb55c536736ac4466e354bb2f2f67164da80f4ef98b88f727d664316f87da8",
+    "bytes": 367117921
+  },
+  {
+    "origin": "geo00847",
+    "source_id": "pays-de-la-loire",
+    "region": "pays-de-la-loire",
+    "world": "eu",
+    "target_ids": [
+      "2109",
+      "2252"
+    ],
+    "bounds": [
+      -2.8679,
+      46.01974,
+      0.85251,
+      48.72247
+    ],
+    "graph_sha256": "1c143f7b1826ed0e95cea91613bb7433b8a8b8c1d661745187371f400514e6c4",
+    "source_sha256": "3e22edcc2e08537eaac27ea13d01d22079babb3ebeda1ea6194b3ba75ef88a0a",
+    "bytes": 375770389
+  },
+  {
+    "origin": "geo00847",
+    "source_id": "ostlandet",
+    "region": "ostlandet",
+    "world": "eu",
+    "target_ids": [
+      "4247"
+    ],
+    "bounds": [
+      8.958969999999999,
+      58.40328,
+      12.03754,
+      61.765139999999995
+    ],
+    "graph_sha256": "a3061c5950004f768f9333c8ffac4aef2955afd246f32b3b9ddb2469af2a3871",
+    "source_sha256": "c5a69d0eb6d98aeff49d7d05b7ecd3ae6540a1802d359ea89a9cf54c07dc6907",
+    "bytes": 457728379
+  },
+  {
+    "origin": "geo00844",
+    "source_id": "us/new-york",
+    "region": "us-new-york",
+    "world": "na",
+    "target_ids": [
+      "8290",
+      "8305",
+      "8309",
+      "8331",
+      "8352",
+      "8385",
+      "8386",
+      "8398",
+      "8401",
+      "8459"
+    ],
+    "bounds": [
+      -79.61254000000001,
+      39.8915,
+      -72.87513,
+      43.68311
+    ],
+    "graph_sha256": "b754cfe518470a293ed74d373737936dc4bb598cb70487920d2a7a2c1168841a",
+    "source_sha256": "63db20b85001cd85a0b9b73d70a216a1a6a9347c5e6111206d882ace5631d48c",
+    "bytes": 501646281
+  }
+]

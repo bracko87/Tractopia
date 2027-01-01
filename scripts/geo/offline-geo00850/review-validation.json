@@ -1,0 +1,15 @@
+{
+  "regions_reviewed": 62,
+  "regions_held": 1,
+  "primary_regions_reviewed": 43,
+  "primary_regions_deferred": 20,
+  "tertiary_regions_reviewed": 60,
+  "tertiary_regions_held": 1,
+  "unique_targets_checked": 260,
+  "new_city_candidates": 162,
+  "exact_node_candidates": 7,
+  "short_connector_candidates": 3,
+  "tertiary_corridor_candidates": 152,
+  "positive_packs": 50,
+  "passed": true
+}

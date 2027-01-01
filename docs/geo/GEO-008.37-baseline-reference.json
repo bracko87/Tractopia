@@ -1,0 +1,8 @@
+{
+  "required_prior_graph_package": "Tractopia-GEO-008.36-Compact-Road-Expansion.zip",
+  "library_file_id": "libfile_e6494290df10819184953b1e763a38ad",
+  "file_id": "file_0000000087c891f4adea24ce959f801b",
+  "sha256": "bacf33434594c01036d389e6563748d3afcc3d93eff86c9fdbd8df70b8727274",
+  "all_cumulative_route_packs_included": true,
+  "prior_generic_graphs_referenced_not_duplicated": true
+}

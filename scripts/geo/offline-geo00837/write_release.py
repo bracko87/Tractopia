@@ -1,0 +1,25 @@
+import json,pathlib
+r=pathlib.Path('geo00837');p=r/'review-summary.json';d=json.load(p.open());v=json.load(open(r/'source-validation.json'));m=json.load(open(r/'manifest.json'))
+d['status']='private-offline-partial-checkpoint';d['source_completeness_audit']={'sources_passed':sum(x['pass'] for x in v),'verified_ranges':sum(x['verified_ranges'] for x in v),'all_passed':all(x['pass'] for x in v)};d['selected_pending_city_targets']=m['target_cities'];d['network_candidate_coverage_only']=True
+d['held_source_targets']=[{'source_id':x['source_id'],'target_cities':x['target_cities'],'bytes':x['source_bytes'],'reason':'offline memory or storage constraints; complete verified raw source retained locally'} for x in m['selected'] if x['source_id'] in {'ukraine','central-fed-district','ontario'}];d['held_target_count']=sum(x['target_cities'] for x in d['held_source_targets']);d['independent_disk_index_equivalence_passed']=True;d['prior_generic_graphs_referenced_not_duplicated']=True;p.write_text(json.dumps(d,indent=2,ensure_ascii=False))
+eu,na=(d['worlds'][w] for w in ('eu','na'));total=eu['cities_with_any_candidate']+na['cities_with_any_candidate'];count=eu['catalogue_cities']+na['catalogue_cities'];new=eu['new_city_candidates']+na['new_city_candidates']
+(r/'README.md').write_text(f"""# GEO-008.37 — Partial road expansion checkpoint (private, offline)
+
+**Partial, not a completed 877-city batch.** Six dated Geofabrik extracts targeted {m['target_cities']} city records: Ukraine, central Russia, Ontario, Quebec, Ireland and Aquitaine. All six complete source identities and {d['source_completeness_audit']['verified_ranges']} exact byte ranges passed independent completeness and SHA-256 checks; {d['raw_source_bytes']:,} raw source bytes. Three regional graphs (Aquitaine, Quebec and Ireland) completed preparation and route replay; Ukraine, central Russia and Ontario account for {d['held_target_count']} targeted cities with verified source files retained locally, but are held due to offline resource limits. No approximate or invented connections counted. Source: © OpenStreetMap contributors, ODbL 1.0.
+
+- Europe: {eu['cities_with_any_candidate']:,}/{eu['catalogue_cities']:,} (+{eu['new_city_candidates']}; {eu['cities_with_any_candidate']/eu['catalogue_cities']:.1%}).
+- North America: {na['cities_with_any_candidate']:,}/{na['catalogue_cities']:,} (+{na['new_city_candidates']}; {na['cities_with_any_candidate']/na['catalogue_cities']:.1%}).
+- Total: {total:,}/{count:,} ({total/count:.1%}); {d['remaining_city_gaps']:,} pending. {new} additional distinct candidate-covered cities.
+- {d['new_directed_corridors']:,} new unique directional candidates; {d['total_directed_corridors']:,} total. {d['selected_rest_fuel_records']:,} selected rest/fuel records. Truck access and overnight availability remain unconfirmed.
+- All {d['baseline_pack_count']} previous general packs byte-identical; {d['total_pack_count']} cumulative packs included. Prior published-scope evidence and separate truck-profile candidates unchanged.
+- {d['cache_review']['regions']} prior regions retried; {d['cache_review']['targets']} targets, {d['cache_review']['linked']} additional candidate cities. {len(d['seam_reviews'])} exact-junction seam reviews.
+- 56/56 offline regression tests and an exact normal vs disk-backed index fixture equivalence test passed. No runtime database writes, activation, infrastructure, deployment, merge to main, or Windows PostgreSQL acceptance test. Candidate-covered does not guarantee nationwide or continental reachability.
+
+## Resource-safe checkpoint
+The larger file bound was offline only; runtime road density rules and graph validation stayed unchanged. Full raw files and exact ranges were verified. Three completed raw files were released only after independent checks and matching compact graph, route replay and receipt checkpoint bytes. Previous local scratch ZIP copies were freed only after matching the saved Library IDs and checksums; Library packages were not deleted. The Ukraine temporary disk index was stopped when total free storage fell below 300 MB; no partial graph was retained or counted. Ontario and Ukraine's initial large in-memory graph jobs stopped at resource limits. Central Russia remained queued. The three pending complete raw files are retained in the current workspace, not bundled due size. If needed, use their fixed-date URL and checked ranges/receipts to re-materialize them.
+
+The ZIP contains all cumulative candidate route packs, new compact graphs, complete transfer receipts, audit and workflow scripts. To avoid duplicating unchanged source graphs, it references the exact GEO-008.36 Library package via baseline-reference.json. Restore the earlier generic graphs from that package for future seam work; the previous package has been restored and independently hash-checked for this final audit.
+
+Next: resume the three retained sources without downloading them again if the cache is available; use a bounded, sparse node-location method that avoids a full-size in-memory or disk index. Keep road and access rules unchanged; do not activate or deploy.
+""")
+print(new,total,count)

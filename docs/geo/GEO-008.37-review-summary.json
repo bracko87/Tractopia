@@ -1,0 +1,194 @@
+{
+  "status": "private-offline-partial-checkpoint",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 3811,
+      "cities_with_both_directions": 2916,
+      "directed_candidate_corridors": 6265,
+      "largest_component": 319,
+      "activated": 0,
+      "new_city_candidates": 56
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2695,
+      "cities_with_both_directions": 2063,
+      "directed_candidate_corridors": 4834,
+      "largest_component": 1138,
+      "activated": 0,
+      "new_city_candidates": 64
+    }
+  },
+  "baseline_pack_count": 524,
+  "total_pack_count": 533,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 163,
+  "total_directed_corridors": 11099,
+  "newly_replayed_directions_including_duplicate": 163,
+  "duplicate_alternatives_held": 0,
+  "new_complete_source_count": 6,
+  "new_source_count_prepared": 3,
+  "raw_source_bytes": 4699568066,
+  "source_selection": [
+    {
+      "world": "eu",
+      "source_id": "ukraine",
+      "country": "UA",
+      "region": "Ukraine",
+      "url": "https://download.geofabrik.de/europe/ukraine/ukraine-latest.osm.pbf",
+      "source_bytes": 889685461,
+      "target_cities": 298,
+      "other_country_targets_held": 0,
+      "bounds": [
+        21.6447,
+        44.70058,
+        40.383199999999995,
+        52.51434
+      ],
+      "file_stem": "ukraine"
+    },
+    {
+      "world": "eu",
+      "source_id": "central-fed-district",
+      "country": "RU",
+      "region": "Central Fed District",
+      "url": "https://download.geofabrik.de/russia/central-fed-district/central-fed-district-latest.osm.pbf",
+      "source_bytes": 896307694,
+      "target_cities": 283,
+      "other_country_targets_held": 0,
+      "bounds": [
+        31.28659,
+        49.54645,
+        46.166219999999996,
+        59.12959
+      ],
+      "file_stem": "central-fed-district"
+    },
+    {
+      "world": "na",
+      "source_id": "ontario",
+      "country": "CA",
+      "region": "Ontario",
+      "url": "https://download.geofabrik.de/north-america/canada/ontario/ontario-latest.osm.pbf",
+      "source_bytes": 1022440700,
+      "target_cities": 147,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -89.90018,
+        41.40009,
+        -74.07815,
+        49.116859999999996
+      ],
+      "file_stem": "ontario"
+    },
+    {
+      "world": "na",
+      "source_id": "quebec",
+      "country": "CA",
+      "region": "Quebec",
+      "url": "https://download.geofabrik.de/north-america/canada/quebec/quebec-latest.osm.pbf",
+      "source_bytes": 1170611287,
+      "target_cities": 95,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -79.67311000000001,
+        44.60008,
+        -65.73208,
+        50.85011
+      ],
+      "file_stem": "quebec"
+    },
+    {
+      "world": "eu",
+      "source_id": "ireland-and-northern-ireland",
+      "country": "IE",
+      "region": "Ireland And Northern Ireland",
+      "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-latest.osm.pbf",
+      "source_bytes": 422020756,
+      "target_cities": 30,
+      "other_country_targets_held": 15,
+      "bounds": [
+        -10.352640000000001,
+        51.22444,
+        -5.41306,
+        55.6
+      ],
+      "file_stem": "ireland-and-northern-ireland"
+    },
+    {
+      "world": "eu",
+      "source_id": "aquitaine",
+      "country": "FR",
+      "region": "Aquitaine",
+      "url": "https://download.geofabrik.de/europe/france/aquitaine/aquitaine-latest.osm.pbf",
+      "source_bytes": 298502168,
+      "target_cities": 24,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.20684,
+        42.66117,
+        1.36439,
+        45.836909999999996
+      ],
+      "file_stem": "aquitaine"
+    }
+  ],
+  "seam_reviews": [
+    {
+      "shared_junctions": 100,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "aquitaine",
+        "navarra"
+      ],
+      "new_directed_candidates": 0
+    }
+  ],
+  "cache_review": {
+    "regions": 10,
+    "targets": 183,
+    "linked": 4,
+    "directions": 4
+  },
+  "selected_rest_fuel_records": 4804,
+  "offline_tests_passed": 56,
+  "remaining_city_gaps": 2898,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "bacf33434594c01036d389e6563748d3afcc3d93eff86c9fdbd8df70b8727274",
+  "profile_candidates_changed": false,
+  "activation": 0,
+  "source_completeness_audit": {
+    "sources_passed": 6,
+    "verified_ranges": 142,
+    "all_passed": true
+  },
+  "selected_pending_city_targets": 877,
+  "network_candidate_coverage_only": true,
+  "held_source_targets": [
+    {
+      "source_id": "ukraine",
+      "target_cities": 298,
+      "bytes": 889685461,
+      "reason": "offline memory or storage constraints; complete verified raw source retained locally"
+    },
+    {
+      "source_id": "central-fed-district",
+      "target_cities": 283,
+      "bytes": 896307694,
+      "reason": "offline memory or storage constraints; complete verified raw source retained locally"
+    },
+    {
+      "source_id": "ontario",
+      "target_cities": 147,
+      "bytes": 1022440700,
+      "reason": "offline memory or storage constraints; complete verified raw source retained locally"
+    }
+  ],
+  "held_target_count": 728,
+  "independent_disk_index_equivalence_passed": true,
+  "prior_generic_graphs_referenced_not_duplicated": true
+}

@@ -1,0 +1,587 @@
+{
+  "status": "candidate-only-offline",
+  "prior_gap_classification": {
+    "reviewed_city_count": 1232,
+    "classifications": {
+      "anchor-without-directed-candidate": 1216,
+      "no-nearby-retained-road-node": 15,
+      "not-examined-in-retained-pack": 1
+    }
+  },
+  "anchor_recovery": [
+    {
+      "name": "andalucia",
+      "world": "eu",
+      "source_id": "andalucia",
+      "targets": 32,
+      "linked": 3,
+      "held": 29,
+      "audit": {
+        "target_cities": 32,
+        "attempted_pairs": 30,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/spain/andalucia/andalucia-latest.osm.pbf",
+        "sha256": "2d9dae9a0ee26cbffd6d0ebcb18f465367bb77edf7d55eb31e952b15f4aaa6c4",
+        "bytes": 201201628,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T23:03:32.542852+00:00"
+      }
+    },
+    {
+      "name": "arnsberg-regbez",
+      "world": "eu",
+      "source_id": "arnsberg-regbez",
+      "targets": 34,
+      "linked": 12,
+      "held": 22,
+      "audit": {
+        "target_cities": 34,
+        "attempted_pairs": 15,
+        "newly_linked_targets": 12,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/arnsberg-regbez/arnsberg-regbez-latest.osm.pbf",
+        "sha256": "2adc9800bb83f99e00a02f91368951f037b98037cf54b49b01d6540be978aba5",
+        "bytes": 195774457,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T23:46:10.188792+00:00"
+      }
+    },
+    {
+      "name": "berlin",
+      "world": "eu",
+      "source_id": "berlin",
+      "targets": 28,
+      "linked": 17,
+      "held": 11,
+      "audit": {
+        "target_cities": 28,
+        "attempted_pairs": 20,
+        "newly_linked_targets": 17,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/germany/berlin-latest.osm.pbf",
+        "sha256": "1fe542bda3de199116cf3ba7473e45f39336aeefec1fd1b649d9b92a7c714ce9",
+        "bytes": 100672978,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T22:35:55.441601+00:00"
+      }
+    },
+    {
+      "name": "bulgaria",
+      "world": "eu",
+      "source_id": "bulgaria",
+      "targets": 26,
+      "linked": 7,
+      "held": 19,
+      "audit": {
+        "target_cities": 26,
+        "attempted_pairs": 23,
+        "newly_linked_targets": 7,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/bulgaria/bulgaria-latest.osm.pbf",
+        "sha256": "4209fafda158258722844dcc20723589ea0f910919f3efc162d6ff35150b3290",
+        "bytes": 181357241,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2027-01-01T00:22:14.388278+00:00"
+      }
+    },
+    {
+      "name": "cataluna",
+      "world": "eu",
+      "source_id": "cataluna",
+      "targets": 28,
+      "linked": 7,
+      "held": 21,
+      "audit": {
+        "target_cities": 28,
+        "attempted_pairs": 69,
+        "newly_linked_targets": 7,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/spain/cataluna/cataluna-latest.osm.pbf",
+        "sha256": "7a3e7dd5cbd832bd00bf29a5f73f7fdf159f1076ac4e1e43010f5f59cf013095",
+        "bytes": 276281060,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T23:01:15.362907+00:00"
+      }
+    },
+    {
+      "name": "dolnoslaskie",
+      "world": "eu",
+      "source_id": "dolnoslaskie",
+      "targets": 26,
+      "linked": 6,
+      "held": 20,
+      "audit": {
+        "target_cities": 26,
+        "attempted_pairs": 6,
+        "newly_linked_targets": 6,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/poland/dolnoslaskie/dolnoslaskie-latest.osm.pbf",
+        "sha256": "3b7ae1460b0653a032a917ca9a1b26813100e3cd9bc247b613e978efa08d1c9a",
+        "bytes": 184070114,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2027-01-01T00:37:24.528391+00:00"
+      }
+    },
+    {
+      "name": "duesseldorf",
+      "world": "eu",
+      "source_id": "duesseldorf-regbez",
+      "targets": 28,
+      "linked": 18,
+      "held": 10,
+      "audit": {
+        "target_cities": 28,
+        "attempted_pairs": 35,
+        "newly_linked_targets": 18,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/duesseldorf-regbez-latest.osm.pbf",
+        "sha256": "4d8d33fe57bac60ad0ac878e1b554428af9a77cbf2ace232ac55fe7485191bb5",
+        "bytes": 218469130,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T22:38:03.038975+00:00"
+      }
+    },
+    {
+      "name": "greece",
+      "world": "eu",
+      "source_id": "greece",
+      "targets": 63,
+      "linked": 17,
+      "held": 46,
+      "audit": {
+        "target_cities": 63,
+        "attempted_pairs": 81,
+        "newly_linked_targets": 17,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf",
+        "sha256": "b788be17cdcb4a9127679109af41822e1bb69ca8831a830fff5a6813630bf15e",
+        "bytes": 344433952,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T23:28:37.146336+00:00"
+      }
+    },
+    {
+      "name": "hungary",
+      "world": "eu",
+      "source_id": "hungary",
+      "targets": 26,
+      "linked": 15,
+      "held": 11,
+      "audit": {
+        "target_cities": 26,
+        "attempted_pairs": 76,
+        "newly_linked_targets": 15,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/hungary/hungary-latest.osm.pbf",
+        "sha256": "89eff1abcd38c2c25ad8d5f035d491bf0e3e9384c9000e95378a6c2df3b79662",
+        "bytes": 334443598,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T23:25:40.442936+00:00"
+      }
+    },
+    {
+      "name": "ile-de-france",
+      "world": "eu",
+      "source_id": "ile-de-france",
+      "targets": 44,
+      "linked": 27,
+      "held": 17,
+      "audit": {
+        "target_cities": 44,
+        "attempted_pairs": 168,
+        "newly_linked_targets": 27,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/france/ile-de-france/ile-de-france-latest.osm.pbf",
+        "sha256": "3a23bac50d34b48bf258429a70b4f38148e2c997f6f412d27456850ed3cb7d02",
+        "bytes": 342090112,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T22:59:18.817828+00:00"
+      }
+    },
+    {
+      "name": "koeln",
+      "world": "eu",
+      "source_id": "koeln-regbez",
+      "targets": 32,
+      "linked": 16,
+      "held": 16,
+      "audit": {
+        "target_cities": 32,
+        "attempted_pairs": 58,
+        "newly_linked_targets": 16,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/koeln-regbez-latest.osm.pbf",
+        "sha256": "697fc08a88c89a59cb9bba9071604b874c8da9f98946391d1946b89abe22c274",
+        "bytes": 226112157,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T22:38:52.507900+00:00"
+      }
+    },
+    {
+      "name": "new-jersey",
+      "world": "na",
+      "source_id": "us/new-jersey",
+      "targets": 48,
+      "linked": 15,
+      "held": 33,
+      "audit": {
+        "target_cities": 48,
+        "attempted_pairs": 115,
+        "newly_linked_targets": 15,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/north-america/us/new-jersey-latest.osm.pbf",
+        "sha256": "b95a3be9242d3c4ce4e101aa756c998457ad56997f9f52fcce4b4dc4dc32ecda",
+        "bytes": 167469622,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T22:24:22.425301+00:00"
+      }
+    },
+    {
+      "name": "portugal",
+      "world": "eu",
+      "source_id": "portugal",
+      "targets": 26,
+      "linked": 14,
+      "held": 12,
+      "audit": {
+        "target_cities": 26,
+        "attempted_pairs": 85,
+        "newly_linked_targets": 14,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/portugal/portugal-latest.osm.pbf",
+        "sha256": "18f5ea0ba1cba37fa4ab09d20f0fd4cd8783950d84ce9d956a3e48ebf587acec",
+        "bytes": 432411220,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T23:44:55.295380+00:00"
+      }
+    },
+    {
+      "name": "slaskie",
+      "world": "eu",
+      "source_id": "slaskie",
+      "targets": 24,
+      "linked": 3,
+      "held": 21,
+      "audit": {
+        "target_cities": 24,
+        "attempted_pairs": 9,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/poland/slaskie/slaskie-latest.osm.pbf",
+        "sha256": "fa58345ef4767a382efd3213cdfd958c73cbb6b83eef9880915e1037cf88adc0",
+        "bytes": 188215315,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2027-01-01T00:36:07.837452+00:00"
+      }
+    },
+    {
+      "name": "stuttgart-regbez",
+      "world": "eu",
+      "source_id": "stuttgart-regbez",
+      "targets": 36,
+      "linked": 5,
+      "held": 31,
+      "audit": {
+        "target_cities": 36,
+        "attempted_pairs": 14,
+        "newly_linked_targets": 5,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/stuttgart-regbez/stuttgart-regbez-latest.osm.pbf",
+        "sha256": "816b95108c6683c587c2b7f61c4377e0186c4e90833fd522fd2b3a4ae1840228",
+        "bytes": 213675442,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2027-01-01T00:36:52.159751+00:00"
+      }
+    },
+    {
+      "name": "us-new-york",
+      "world": "na",
+      "source_id": "us/new-york",
+      "targets": 69,
+      "linked": 49,
+      "held": 20,
+      "audit": {
+        "target_cities": 69,
+        "attempted_pairs": 143,
+        "newly_linked_targets": 49,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/north-america/us/new-york/new-york-latest.osm.pbf",
+        "sha256": "9a49219c1d3865086caa501ae53aecd6d1347db85d54f596650d3305e4c062cf",
+        "bytes": 501611132,
+        "snapshot": "2026-12-30T21:21:26Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2026-12-31T23:04:06.898564+00:00"
+      }
+    },
+    {
+      "name": "zuid-holland",
+      "world": "eu",
+      "source_id": "zuid-holland",
+      "targets": 21,
+      "linked": 9,
+      "held": 12,
+      "audit": {
+        "target_cities": 21,
+        "attempted_pairs": 74,
+        "newly_linked_targets": 9,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "source": {
+        "url": "https://download.geofabrik.de/europe/netherlands/zuid-holland/zuid-holland-latest.osm.pbf",
+        "sha256": "3cd2feada2c6db1a0c15ad3ba9978b5e9d51f49dcebcffb4a50c9f1fce1358e6",
+        "bytes": 213952090,
+        "snapshot": "2026-12-31T21:24:20Z",
+        "attribution": "© OpenStreetMap contributors",
+        "licence": "ODbL 1.0",
+        "terms": "https://www.openstreetmap.org/copyright",
+        "retrieved_processing_time_utc": "2027-01-01T00:41:18.822621+00:00"
+      }
+    }
+  ],
+  "selected_access_pilots": [
+    {
+      "name": "dolnoslaskie",
+      "source_sha256": "3b7ae1460b0653a032a917ca9a1b26813100e3cd9bc247b613e978efa08d1c9a",
+      "targets": 20,
+      "selected": 16,
+      "selected_way_count": 15,
+      "covered_component_filter": false
+    },
+    {
+      "name": "slaskie",
+      "source_sha256": "fa58345ef4767a382efd3213cdfd958c73cbb6b83eef9880915e1037cf88adc0",
+      "targets": 21,
+      "selected": 1,
+      "selected_way_count": 1,
+      "covered_component_filter": true
+    },
+    {
+      "name": "stuttgart-regbez",
+      "source_sha256": "816b95108c6683c587c2b7f61c4377e0186c4e90833fd522fd2b3a4ae1840228",
+      "targets": 31,
+      "selected": 1,
+      "selected_way_count": 1,
+      "covered_component_filter": true
+    },
+    {
+      "name": "zuid-holland",
+      "source_sha256": "3cd2feada2c6db1a0c15ad3ba9978b5e9d51f49dcebcffb4a50c9f1fce1358e6",
+      "targets": 12,
+      "selected": 11,
+      "selected_way_count": 11,
+      "covered_component_filter": false
+    }
+  ],
+  "access_recovery": [
+    {
+      "name": "dolnoslaskie",
+      "world": "eu",
+      "targets": 20,
+      "selected": 16,
+      "linked": 0,
+      "held": 16,
+      "audit": {
+        "target_cities": 16,
+        "attempted_pairs": 0,
+        "newly_linked_targets": 0,
+        "required_connector_way_count": 15,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      }
+    },
+    {
+      "name": "slaskie",
+      "world": "eu",
+      "targets": 21,
+      "selected": 1,
+      "linked": 1,
+      "held": 0,
+      "audit": {
+        "target_cities": 1,
+        "attempted_pairs": 2,
+        "newly_linked_targets": 1,
+        "required_connector_way_count": 1,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      }
+    },
+    {
+      "name": "stuttgart-regbez",
+      "world": "eu",
+      "targets": 31,
+      "selected": 1,
+      "linked": 0,
+      "held": 1,
+      "audit": {
+        "target_cities": 1,
+        "attempted_pairs": 6,
+        "newly_linked_targets": 0,
+        "required_connector_way_count": 1,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      }
+    },
+    {
+      "name": "zuid-holland",
+      "world": "eu",
+      "targets": 12,
+      "selected": 11,
+      "linked": 0,
+      "held": 11,
+      "audit": {
+        "target_cities": 11,
+        "attempted_pairs": 6,
+        "newly_linked_targets": 0,
+        "required_connector_way_count": 11,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      }
+    }
+  ],
+  "new_city_counts_by_method_nonexclusive": {
+    "connector": 1,
+    "regional-and-seams": 30,
+    "anchor": 240
+  },
+  "unique_new_cities": 271,
+  "prior_packs_preserved": 179,
+  "available_workspace_bytes_at_packaging": 979668992,
+  "deleted_cached_sources": 0,
+  "offline_tests": 40,
+  "isolated_backend_tests": 21
+}

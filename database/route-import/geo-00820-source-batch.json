@@ -1,0 +1,228 @@
+{
+  "status": "offline-targeted-access-batch",
+  "prior_pack_count": 179,
+  "new_download_budget_bytes": 367001600,
+  "planned_new_download_bytes": 324488035,
+  "max_source_bytes": 188743680,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "karlsruhe-regbez",
+      "country": "DE",
+      "region": "Karlsruhe Regbez",
+      "url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/karlsruhe-regbez/karlsruhe-regbez-latest.osm.pbf",
+      "source_bytes": 156243857,
+      "target_cities": 26,
+      "other_country_targets_held": 0,
+      "bounds": [
+        7.48523,
+        47.79423,
+        9.80106,
+        50.19887
+      ],
+      "file_stem": "karlsruhe-regbez",
+      "tiles": [
+        {
+          "name": "karlsruhe-regbez",
+          "bounds": [
+            7.48523,
+            47.79423,
+            9.80106,
+            50.19887
+          ]
+        }
+      ]
+    },
+    {
+      "world": "na",
+      "source_id": "us/south-carolina",
+      "country": "US",
+      "region": "South Carolina",
+      "url": "https://download.geofabrik.de/north-america/us/south-carolina/south-carolina-latest.osm.pbf",
+      "source_bytes": 168244178,
+      "target_cities": 27,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -83.30013000000001,
+        31.543820000000004,
+        -78.23669,
+        35.59957
+      ],
+      "file_stem": "us-south-carolina",
+      "tiles": [
+        {
+          "name": "us-south-carolina",
+          "bounds": [
+            -83.30013000000001,
+            31.543820000000004,
+            -78.23669,
+            35.59957
+          ]
+        }
+      ]
+    }
+  ],
+  "access_pilots": [
+    {
+      "name": "stuttgart-regbez",
+      "world": "eu",
+      "source_id": "stuttgart-regbez",
+      "country": "DE",
+      "region": "Stuttgart Regbez",
+      "source_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/stuttgart-regbez/stuttgart-regbez-latest.osm.pbf",
+      "raw": "geo00819/sources/stuttgart-regbez.osm.pbf",
+      "graph": "geo00819/graphs/stuttgart-regbez-candidates.json",
+      "sha256": "816b95108c6683c587c2b7f61c4377e0186c4e90833fd522fd2b3a4ae1840228",
+      "bounds": [
+        8.216479999999999,
+        47.94523,
+        10.89312,
+        50.409
+      ]
+    },
+    {
+      "name": "slaskie",
+      "world": "eu",
+      "source_id": "slaskie",
+      "country": "PL",
+      "region": "Slaskie",
+      "source_url": "https://download.geofabrik.de/europe/poland/slaskie/slaskie-latest.osm.pbf",
+      "raw": "geo00819/sources/slaskie.osm.pbf",
+      "graph": "geo00819/graphs/slaskie-candidates.json",
+      "sha256": "fa58345ef4767a382efd3213cdfd958c73cbb6b83eef9880915e1037cf88adc0",
+      "bounds": [
+        17.569280000000003,
+        49.03529,
+        20.066789999999997,
+        51.44646
+      ]
+    },
+    {
+      "name": "dolnoslaskie",
+      "world": "eu",
+      "source_id": "dolnoslaskie",
+      "country": "PL",
+      "region": "Dolnoslaskie",
+      "source_url": "https://download.geofabrik.de/europe/poland/dolnoslaskie/dolnoslaskie-latest.osm.pbf",
+      "raw": "geo00819/sources/dolnoslaskie.osm.pbf",
+      "graph": "geo00819/graphs/dolnoslaskie-candidates.json",
+      "sha256": "3b7ae1460b0653a032a917ca9a1b26813100e3cd9bc247b613e978efa08d1c9a",
+      "bounds": [
+        14.63768,
+        49.78488,
+        18.039859999999997,
+        52.31361
+      ]
+    },
+    {
+      "name": "zuid-holland",
+      "world": "eu",
+      "source_id": "zuid-holland",
+      "country": "NL",
+      "region": "Zuid Holland",
+      "source_url": "https://download.geofabrik.de/europe/netherlands/zuid-holland/zuid-holland-latest.osm.pbf",
+      "raw": "geo00819/sources/zuid-holland.osm.pbf",
+      "graph": "geo00819/graphs/zuid-holland-candidates.json",
+      "sha256": "3cd2feada2c6db1a0c15ad3ba9978b5e9d51f49dcebcffb4a50c9f1fce1358e6",
+      "bounds": [
+        3.48333,
+        51.160000000000004,
+        5.6224300000000005,
+        52.91
+      ]
+    }
+  ],
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "karlsruhe-regbez",
+      "parts": [
+        {
+          "name": "karlsruhe-regbez",
+          "bounds": [
+            7.48523,
+            47.79423,
+            9.80106,
+            50.19887
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/karlsruhe-regbez/karlsruhe-regbez-latest.osm.pbf",
+            "sha256": "a14f7a42148311c35f5d29d3c041f20305b7e96e27e14055dc5b10818a7fd328",
+            "bytes": 156276177,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:49:34.496184+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/karlsruhe-regbez/karlsruhe-regbez-latest.osm.pbf",
+        "planned_bytes": 156243857,
+        "received_bytes": 156276177,
+        "get_content_length": 156276177,
+        "etag": "\"95095d1-663f7261b5836\"",
+        "last_modified": "Fri, 01 Jan 2027 00:23:27 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/karlsruhe-regbez/updates",
+        "sha256": "a14f7a42148311c35f5d29d3c041f20305b7e96e27e14055dc5b10818a7fd328",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/south-carolina",
+      "parts": [
+        {
+          "name": "us-south-carolina",
+          "bounds": [
+            -83.30013000000001,
+            31.543820000000004,
+            -78.23669,
+            35.59957
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/south-carolina/south-carolina-latest.osm.pbf",
+            "sha256": "a036538a7dd503d61d99c876ac89eae5467dc64c1b6d15ab20909af63dfd2bd1",
+            "bytes": 168284740,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T00:53:56.500862+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/north-america/us/south-carolina/south-carolina-latest.osm.pbf",
+        "planned_bytes": 168244178,
+        "received_bytes": 168284740,
+        "get_content_length": 168284740,
+        "etag": "\"a07d244-663f713c66352\"",
+        "last_modified": "Fri, 01 Jan 2027 00:18:20 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/north-america/us/south-carolina/updates",
+        "sha256": "a036538a7dd503d61d99c876ac89eae5467dc64c1b6d15ab20909af63dfd2bd1",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "karlsruhe-regbez",
+        "stuttgart-regbez"
+      ],
+      "shared_junction_ids": 458,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_new_source_bytes": 324560917
+}

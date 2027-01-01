@@ -1,0 +1,327 @@
+{
+  "status": "private-offline-candidate-only",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 3464,
+      "cities_with_both_directions": 2657,
+      "directed_candidate_corridors": 5709,
+      "largest_component": 319,
+      "activated": 0,
+      "new_city_candidates": 150
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2620,
+      "cities_with_both_directions": 2027,
+      "directed_candidate_corridors": 4734,
+      "largest_component": 962,
+      "activated": 0,
+      "new_city_candidates": 154
+    }
+  },
+  "baseline_pack_count": 469,
+  "total_pack_count": 497,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 494,
+  "total_directed_corridors": 10443,
+  "newly_replayed_directions_including_duplicate": 495,
+  "duplicate_alternatives_held": 1,
+  "new_complete_source_count": 10,
+  "new_source_count_prepared": 10,
+  "raw_source_bytes": 3323985209,
+  "source_selection": [
+    {
+      "world": "eu",
+      "source_id": "niedersachsen",
+      "country": "DE",
+      "region": "Niedersachsen",
+      "url": "https://download.geofabrik.de/europe/germany/niedersachsen/niedersachsen-latest.osm.pbf",
+      "source_bytes": 513475882,
+      "target_cities": 89,
+      "other_country_targets_held": 0,
+      "bounds": [
+        6.418329999999999,
+        50.76505,
+        11.42597,
+        54.51828
+      ],
+      "file_stem": "niedersachsen"
+    },
+    {
+      "world": "na",
+      "source_id": "us/virginia",
+      "country": "US",
+      "region": "Virginia",
+      "url": "https://download.geofabrik.de/north-america/us/virginia/virginia-latest.osm.pbf",
+      "source_bytes": 431145632,
+      "target_cities": 58,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -81.06394,
+        35.935970000000005,
+        -75.32799,
+        39.83566
+      ],
+      "file_stem": "us-virginia"
+    },
+    {
+      "world": "eu",
+      "source_id": "provence-alpes-cote-d-azur",
+      "country": "FR",
+      "region": "Provence Alpes Cote D Azur",
+      "url": "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur/provence-alpes-cote-d-azur-latest.osm.pbf",
+      "source_bytes": 394089815,
+      "target_cities": 54,
+      "other_country_targets_held": 0,
+      "bounds": [
+        3.98031,
+        42.44174,
+        8.154349999999999,
+        45.20858
+      ],
+      "file_stem": "provence-alpes-cote-d-azur"
+    },
+    {
+      "world": "na",
+      "source_id": "us/north-carolina",
+      "country": "US",
+      "region": "North Carolina",
+      "url": "https://download.geofabrik.de/north-america/us/north-carolina/north-carolina-latest.osm.pbf",
+      "source_bytes": 433167179,
+      "target_cities": 48,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -83.20402,
+        33.58556,
+        -76.25133,
+        36.76986
+      ],
+      "file_stem": "us-north-carolina"
+    },
+    {
+      "world": "eu",
+      "source_id": "slovakia",
+      "country": "SK",
+      "region": "Slovakia",
+      "url": "https://download.geofabrik.de/europe/slovakia/slovakia-latest.osm.pbf",
+      "source_bytes": 351138726,
+      "target_cities": 44,
+      "other_country_targets_held": 0,
+      "bounds": [
+        16.38521,
+        47.11356,
+        22.80099,
+        50.085029999999996
+      ],
+      "file_stem": "slovakia"
+    },
+    {
+      "world": "na",
+      "source_id": "us/colorado",
+      "country": "US",
+      "region": "Colorado",
+      "url": "https://download.geofabrik.de/north-america/us/colorado/colorado-latest.osm.pbf",
+      "source_bytes": 392763634,
+      "target_cities": 39,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -109.20065000000001,
+        37.60445,
+        -103.95913999999999,
+        41.23526
+      ],
+      "file_stem": "us-colorado"
+    },
+    {
+      "world": "eu",
+      "source_id": "scotland",
+      "country": "GB",
+      "region": "Scotland",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-latest.osm.pbf",
+      "source_bytes": 332712987,
+      "target_cities": 39,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -5.4112100000000005,
+        54.41959,
+        -1.44814,
+        58.29947
+      ],
+      "file_stem": "scotland"
+    },
+    {
+      "world": "na",
+      "source_id": "alberta",
+      "country": "CA",
+      "region": "Alberta",
+      "url": "https://download.geofabrik.de/north-america/canada/alberta/alberta-latest.osm.pbf",
+      "source_bytes": 353477614,
+      "target_cities": 22,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -119.45271000000001,
+        49.04999,
+        -109.37256,
+        57.37676
+      ],
+      "file_stem": "alberta"
+    },
+    {
+      "world": "eu",
+      "source_id": "cornwall",
+      "country": "GB",
+      "region": "Cornwall",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/cornwall/cornwall-latest.osm.pbf",
+      "source_bytes": 35954706,
+      "target_cities": 6,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -5.947310000000001,
+        49.50441,
+        -4.12442,
+        51.06557
+      ],
+      "file_stem": "cornwall"
+    },
+    {
+      "world": "eu",
+      "source_id": "warminsko-mazurskie",
+      "country": "PL",
+      "region": "Warminsko Mazurskie",
+      "url": "https://download.geofabrik.de/europe/poland/warminsko-mazurskie/warminsko-mazurskie-latest.osm.pbf",
+      "source_bytes": 86059034,
+      "target_cities": 12,
+      "other_country_targets_held": 0,
+      "bounds": [
+        18.758840000000003,
+        52.58958,
+        23.014689999999998,
+        54.90354
+      ],
+      "file_stem": "warminsko-mazurskie"
+    }
+  ],
+  "seam_reviews": [
+    {
+      "shared_junctions": 538,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "niedersachsen",
+        "sachsen-anhalt"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 334,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "hessen",
+        "niedersachsen"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 195,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "us-north-carolina",
+        "us-virginia"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 64,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "kaliningrad",
+        "warminsko-mazurskie"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 46,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "cornwall",
+        "devon"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 44,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "moravskoslezky",
+        "slovakia"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 41,
+      "attempted_pairs": 1,
+      "directed_candidates": 2,
+      "reason": "candidate-only",
+      "pair": [
+        "mazowieckie",
+        "warminsko-mazurskie"
+      ],
+      "new_directed_candidates": 2
+    },
+    {
+      "shared_junctions": 37,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "us-colorado",
+        "us-wyoming"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 4,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "us-georgia",
+        "us-north-carolina"
+      ],
+      "new_directed_candidates": 0
+    }
+  ],
+  "cache_review": {
+    "regions": 13,
+    "targets": 70,
+    "linked": 1,
+    "directions": 1
+  },
+  "selected_rest_fuel_records": 4136,
+  "offline_tests_passed": 56,
+  "remaining_city_gaps": 3320,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "d5a4aae38f9634b40c966791d29ccd0cc868965a85ce7f639991e4f79546eaa8",
+  "profile_candidates_changed": false,
+  "activation": 0,
+  "source_completeness_audit": {
+    "sources_passed": 10,
+    "verified_ranges": 103,
+    "all_passed": true
+  },
+  "selected_pending_city_targets": 411,
+  "network_candidate_coverage_only": true
+}

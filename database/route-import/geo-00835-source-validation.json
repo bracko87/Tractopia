@@ -1,0 +1,72 @@
+[
+  {
+    "region": "niedersachsen",
+    "bytes": 513475882,
+    "source_sha256": "dfe9d7464a3faef52f5711c36f879546eb106dcc0e01fbf95a18269dbfb05754",
+    "verified_ranges": 16,
+    "pass": true
+  },
+  {
+    "region": "us-virginia",
+    "bytes": 431145632,
+    "source_sha256": "428686d5a1c43babaa105b8c19f498de8277f2fbb9d5422e2772316b48bb481c",
+    "verified_ranges": 13,
+    "pass": true
+  },
+  {
+    "region": "provence-alpes-cote-d-azur",
+    "bytes": 394089815,
+    "source_sha256": "f318cee2b703ac22c98fe7ec54777bd7bd0997803d232fae863633a2fe21534d",
+    "verified_ranges": 12,
+    "pass": true
+  },
+  {
+    "region": "us-north-carolina",
+    "bytes": 433167179,
+    "source_sha256": "216b63934553617d15574bfe09c3beaafd197f038127e2034761d82b265626b8",
+    "verified_ranges": 13,
+    "pass": true
+  },
+  {
+    "region": "slovakia",
+    "bytes": 351138726,
+    "source_sha256": "89977b9e3deeff20c6bbcd841a2b7a94f5474065e4b08f87e8e7b5594d13059f",
+    "verified_ranges": 11,
+    "pass": true
+  },
+  {
+    "region": "us-colorado",
+    "bytes": 392763634,
+    "source_sha256": "185c3263e60e74052fe3269f5c5c88568a866240f37b779048f1adeddc961ce9",
+    "verified_ranges": 12,
+    "pass": true
+  },
+  {
+    "region": "scotland",
+    "bytes": 332712987,
+    "source_sha256": "9871bea0fe64c6fe53ba8c838e7990adb4e6f4b4d45b5ed77313146296512435",
+    "verified_ranges": 10,
+    "pass": true
+  },
+  {
+    "region": "alberta",
+    "bytes": 353477614,
+    "source_sha256": "26a1204014ba08afd8ec6b1b1e31aac09f835640dfc4b59963b3fdb87dc18cba",
+    "verified_ranges": 11,
+    "pass": true
+  },
+  {
+    "region": "cornwall",
+    "bytes": 35954706,
+    "source_sha256": "c308b510419f56769a22a72f3a0e881341c121a98860993e31512c87feda8d7e",
+    "verified_ranges": 2,
+    "pass": true
+  },
+  {
+    "region": "warminsko-mazurskie",
+    "bytes": 86059034,
+    "source_sha256": "4e589b88fd1a6c9d2e1224b08a4ef879eb49532f1d28ae77e71851d4d69209ad",
+    "verified_ranges": 3,
+    "pass": true
+  }
+]

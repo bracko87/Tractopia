@@ -1,0 +1,230 @@
+{
+  "status": "private-offline-candidate-only",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 3213,
+      "cities_with_both_directions": 2467,
+      "directed_candidate_corridors": 5323,
+      "largest_component": 319,
+      "activated": 0,
+      "new_city_candidates": 24
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2282,
+      "cities_with_both_directions": 1745,
+      "directed_candidate_corridors": 4101,
+      "largest_component": 893,
+      "activated": 0,
+      "new_city_candidates": 20
+    }
+  },
+  "baseline_pack_count": 402,
+  "total_pack_count": 419,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 81,
+  "total_directed_corridors": 9424,
+  "newly_replayed_directions_including_duplicate": 82,
+  "duplicate_alternatives_held": 1,
+  "new_complete_source_count": 6,
+  "new_source_count_prepared": 6,
+  "raw_source_bytes": 542023903,
+  "source_selection": [
+    {
+      "world": "eu",
+      "source_id": "bedfordshire",
+      "country": "GB",
+      "region": "Bedfordshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/bedfordshire/bedfordshire-latest.osm.pbf",
+      "source_bytes": 15387163,
+      "target_cities": 6,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -1.30802,
+        51.22967,
+        0.23252,
+        52.78459
+      ],
+      "file_stem": "bedfordshire"
+    },
+    {
+      "world": "na",
+      "source_id": "manitoba",
+      "country": "CA",
+      "region": "Manitoba",
+      "url": "https://download.geofabrik.de/north-america/canada/manitoba/manitoba-latest.osm.pbf",
+      "source_bytes": 209183261,
+      "target_cities": 14,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -100.60306,
+        49.16341,
+        -96.35593,
+        50.6044
+      ],
+      "file_stem": "manitoba"
+    },
+    {
+      "world": "eu",
+      "source_id": "nottinghamshire",
+      "country": "GB",
+      "region": "Nottinghamshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/nottinghamshire/nottinghamshire-latest.osm.pbf",
+      "source_bytes": 39057613,
+      "target_cities": 10,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -1.91135,
+        52.27979,
+        -0.16666999999999998,
+        53.97213
+      ],
+      "file_stem": "nottinghamshire"
+    },
+    {
+      "world": "na",
+      "source_id": "us/montana",
+      "country": "US",
+      "region": "Montana",
+      "url": "https://download.geofabrik.de/north-america/us/montana/montana-latest.osm.pbf",
+      "source_bytes": 102258885,
+      "target_cities": 7,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -114.96291000000001,
+        45.029650000000004,
+        -107.85069,
+        48.84579
+      ],
+      "file_stem": "us-montana"
+    },
+    {
+      "world": "eu",
+      "source_id": "south-yorkshire",
+      "country": "GB",
+      "region": "South Yorkshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/south-yorkshire/south-yorkshire-latest.osm.pbf",
+      "source_bytes": 31565325,
+      "target_cities": 8,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.17676,
+        52.73297,
+        -0.4811599999999999,
+        54.237049999999996
+      ],
+      "file_stem": "south-yorkshire"
+    },
+    {
+      "world": "na",
+      "source_id": "us/alaska",
+      "country": "US",
+      "region": "Alaska",
+      "url": "https://download.geofabrik.de/north-america/us/alaska/alaska-latest.osm.pbf",
+      "source_bytes": 144571656,
+      "target_cities": 4,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -150.55028000000001,
+        57.65194,
+        -133.76972,
+        65.48778
+      ],
+      "file_stem": "us-alaska"
+    }
+  ],
+  "seam_reviews": [
+    {
+      "shared_junctions": 153,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "derbyshire",
+        "nottinghamshire"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 130,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "derbyshire",
+        "south-yorkshire"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 112,
+      "attempted_pairs": 2,
+      "directed_candidates": 2,
+      "reason": "candidate-only",
+      "pair": [
+        "bedfordshire",
+        "hertfordshire"
+      ],
+      "new_directed_candidates": 2
+    },
+    {
+      "shared_junctions": 111,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "south-yorkshire",
+        "west-yorkshire"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 42,
+      "attempted_pairs": 1,
+      "directed_candidates": 1,
+      "reason": "candidate-only",
+      "pair": [
+        "bedfordshire",
+        "buckinghamshire"
+      ],
+      "new_directed_candidates": 1
+    },
+    {
+      "shared_junctions": 37,
+      "attempted_pairs": 2,
+      "directed_candidates": 3,
+      "reason": "candidate-only",
+      "pair": [
+        "nottinghamshire",
+        "south-yorkshire"
+      ],
+      "new_directed_candidates": 3
+    },
+    {
+      "shared_junctions": 16,
+      "attempted_pairs": 3,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "us-idaho",
+        "us-montana"
+      ],
+      "new_directed_candidates": 4
+    }
+  ],
+  "cache_review": {
+    "regions": 5,
+    "targets": 28,
+    "linked": 0,
+    "directions": 0
+  },
+  "selected_rest_fuel_records": 3682,
+  "offline_tests_passed": 56,
+  "remaining_city_gaps": 3909,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "b0b885f4729a3273dd65d0d644653bb4e2bf881a1c0706088cd2cd22fd0cbcf3",
+  "profile_candidates_changed": false,
+  "activation": 0
+}

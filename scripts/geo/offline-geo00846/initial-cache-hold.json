@@ -1,0 +1,26 @@
+[
+  {
+    "region": "southcoast-admreg",
+    "world": "na",
+    "source_id": "southcoast-admreg",
+    "status": "held",
+    "country": "CA",
+    "target_ids": [
+      "6358",
+      "6449",
+      "6472",
+      "6537",
+      "6620",
+      "6674",
+      "6678"
+    ],
+    "source_sha256": "851966f4448a34de70eb78a5524d98b881e61d3b7b98a9e9b2510b5437f5367c",
+    "base_graph_sha256": "8c5b2d07b82a001f6b3e0268ceb6744974491f17de6aeb71e403fef0d0013dcc",
+    "selected_ways": 0,
+    "selected_city_ids": [],
+    "linked_ids": [],
+    "directions": 0,
+    "packs": [],
+    "reason": "Local vertex limit exceeded"
+  }
+]

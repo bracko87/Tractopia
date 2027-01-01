@@ -1,0 +1,130 @@
+{
+  "status": "private-offline-candidate-only",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 3147,
+      "cities_with_both_directions": 2411,
+      "directed_candidate_corridors": 5182,
+      "largest_component": 319,
+      "activated": 0,
+      "new_city_candidates": 58
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2241,
+      "cities_with_both_directions": 1718,
+      "directed_candidate_corridors": 4036,
+      "largest_component": 886,
+      "activated": 0,
+      "new_city_candidates": 9
+    }
+  },
+  "baseline_pack_count": 372,
+  "total_pack_count": 380,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 94,
+  "total_directed_corridors": 9218,
+  "newly_replayed_directions_including_duplicate": 94,
+  "duplicate_alternatives_held": 0,
+  "new_complete_source_count": 3,
+  "new_source_count_prepared": 3,
+  "raw_source_bytes": 520746402,
+  "source_selection": [
+    {
+      "world": "eu",
+      "source_id": "hessen",
+      "country": "DE",
+      "region": "Hessen",
+      "url": "https://download.geofabrik.de/europe/germany/hessen/hessen-latest.osm.pbf",
+      "source_bytes": 350295688,
+      "target_cities": 64,
+      "other_country_targets_held": 0,
+      "bounds": [
+        7.4003,
+        48.89033,
+        10.70329,
+        51.96667
+      ],
+      "file_stem": "hessen"
+    },
+    {
+      "world": "na",
+      "source_id": "us/pennsylvania",
+      "country": "US",
+      "region": "Pennsylvania",
+      "url": "https://download.geofabrik.de/north-america/us/pennsylvania/pennsylvania-latest.osm.pbf",
+      "source_bytes": 353061235,
+      "target_cities": 62,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -80.99701,
+        39.19753,
+        -74.17877,
+        42.779219999999995
+      ],
+      "file_stem": "us-pennsylvania"
+    },
+    {
+      "world": "eu",
+      "source_id": "devon",
+      "country": "GB",
+      "region": "Devon",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/devon/devon-latest.osm.pbf",
+      "source_bytes": 59690362,
+      "target_cities": 11,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -4.85832,
+        49.709990000000005,
+        -2.75233,
+        51.730219999999996
+      ],
+      "file_stem": "devon"
+    },
+    {
+      "world": "na",
+      "source_id": "island-admreg",
+      "country": "CA",
+      "region": "British Columbia",
+      "url": "https://download.geofabrik.de/north-america/canada/british-columbia/island-admreg/island-admreg-latest.osm.pbf",
+      "source_bytes": 110760352,
+      "target_cities": 11,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -125.89459000000001,
+        47.7777,
+        -122.66667,
+        50.66634
+      ],
+      "file_stem": "island-admreg"
+    }
+  ],
+  "seam_reviews": [
+    {
+      "shared_junctions": 685,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "hessen",
+        "thueringen"
+      ],
+      "new_directed_candidates": 0
+    }
+  ],
+  "cache_review": {
+    "regions": 25,
+    "targets": 134,
+    "linked": 4,
+    "directions": 5
+  },
+  "selected_rest_fuel_records": 3604,
+  "offline_tests_passed": 56,
+  "remaining_city_gaps": 4016,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "6ea90975610b95aa82a1b4f8fff0ea54fdae5e74a72a187d88011e99a44b31f5",
+  "profile_candidates_changed": false,
+  "activation": 0
+}

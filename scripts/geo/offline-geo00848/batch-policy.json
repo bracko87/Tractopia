@@ -1,0 +1,9 @@
+{
+  "target_cities": 170,
+  "region_count": 20,
+  "source_bytes": 3043778025,
+  "download_workers": 4,
+  "graph_workers": 3,
+  "same_real_road_verification": true,
+  "activation": false
+}

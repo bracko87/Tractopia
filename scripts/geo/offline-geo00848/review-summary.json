@@ -1,0 +1,869 @@
+{
+  "status": "private-offline-candidate-only",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 5006,
+      "cities_with_both_directions": 3763,
+      "directed_candidate_corridors": 8060,
+      "largest_component": 397,
+      "activated": 0,
+      "new_city_candidates": 92
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2889,
+      "cities_with_both_directions": 2216,
+      "directed_candidate_corridors": 5207,
+      "largest_component": 1143,
+      "activated": 0,
+      "new_city_candidates": 0
+    }
+  },
+  "baseline_pack_count": 663,
+  "total_pack_count": 692,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 133,
+  "total_directed_corridors": 13267,
+  "newly_replayed_directions_including_duplicate": 133,
+  "duplicate_alternatives_held": 0,
+  "validated_review": {
+    "fresh_sources_prepared": 17,
+    "fresh_sources_held": 3,
+    "target_cities_checked": 141,
+    "new_city_candidates_before_dedup": 92,
+    "verified_source_bytes": 2424980081,
+    "packs_verified": 29,
+    "passed": true
+  },
+  "selected_target_cities": 170,
+  "fresh_review": [
+    {
+      "source_id": "podlaskie",
+      "world": "eu",
+      "region": "podlaskie",
+      "status": "prepared",
+      "country": "PL",
+      "target_ids": [
+        "4275",
+        "4292",
+        "4330",
+        "4341",
+        "4343",
+        "4355",
+        "4357",
+        "4362"
+      ],
+      "source_sha256": "81f6ac8a4f46a80695de2c91cc843db4c8676d82ed4a9245652d95270a5ebae5",
+      "graph_sha256": "614004e2efe072696c71411ce4b837fc947b240c21f107e24961591ed3b1c5c9",
+      "bounds": [
+        21.40935,
+        52.09328,
+        24.231219999999997,
+        54.76175
+      ],
+      "packs": [
+        {
+          "pack": "podlaskie-candidates-actual-corridors.json",
+          "stem": "podlaskie-candidates",
+          "sha256": "3fbe0c8269f3c00731f2323879c52f44aca1c8ce6429d3ab8d9de2ce41032779",
+          "directions": 1
+        }
+      ],
+      "linked_ids": [
+        "4341",
+        "4355"
+      ],
+      "directions": 1,
+      "target_cities_new": 2
+    },
+    {
+      "source_id": "jihomoravsky",
+      "world": "eu",
+      "region": "jihomoravsky",
+      "status": "prepared",
+      "country": "CZ",
+      "target_ids": [
+        "386",
+        "391",
+        "432",
+        "441",
+        "454",
+        "469",
+        "470",
+        "471",
+        "476"
+      ],
+      "source_sha256": "b052188b2baf689c146d0ddf99f82c8206fa438d56342cf5e5422d18b520906e",
+      "graph_sha256": "571ba973f0d967cf6da18ffa01bae61d60ece97cd9b881d47dba1ee20258c357",
+      "bounds": [
+        15.3988,
+        48.10897,
+        17.782439999999998,
+        49.92747
+      ],
+      "packs": [
+        {
+          "pack": "jihomoravsky-candidates-actual-corridors.json",
+          "stem": "jihomoravsky-candidates",
+          "sha256": "aea3ca4c3a21e88ccb2ff0fb7cf322b22a846584f1ce166318136bb4afc1c27b",
+          "directions": 2
+        }
+      ],
+      "linked_ids": [
+        "470",
+        "476"
+      ],
+      "directions": 2,
+      "target_cities_new": 2
+    },
+    {
+      "source_id": "oberfranken",
+      "world": "eu",
+      "region": "oberfranken",
+      "status": "prepared",
+      "country": "DE",
+      "target_ids": [
+        "867",
+        "896",
+        "957",
+        "1080",
+        "1157",
+        "1218",
+        "1221"
+      ],
+      "source_sha256": "526af305cea27fd62b98c60c04ef9dff970059d03f8edf6c54d24f91195549ff",
+      "graph_sha256": "b7855c2ac75e71245647e57f90f03af90b9265d021a36e6c57c85aec66fced32",
+      "bounds": [
+        10.25067,
+        49.06754,
+        12.562610000000001,
+        50.96297
+      ],
+      "packs": [
+        {
+          "pack": "oberfranken-candidates-actual-corridors.json",
+          "stem": "oberfranken-candidates",
+          "sha256": "daa409e2c088609899cce5536dbbb768924f1ae862d7526c6f31b846c188a13e",
+          "directions": 0
+        },
+        {
+          "pack": "geo48-rebuild-oberfranken-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-oberfranken-1-candidates",
+          "sha256": "de1eb0c2bf0fcbb2cebf0668330fdc463e76a08e05d4fa0ef6451404a5c6f888",
+          "directions": 4
+        }
+      ],
+      "linked_ids": [
+        "1080",
+        "1218",
+        "1221"
+      ],
+      "directions": 4,
+      "target_cities_new": 3
+    },
+    {
+      "source_id": "mittelfranken",
+      "world": "eu",
+      "region": "mittelfranken",
+      "status": "prepared",
+      "country": "DE",
+      "target_ids": [
+        "481",
+        "644",
+        "671",
+        "752",
+        "882",
+        "965",
+        "1057",
+        "1096",
+        "1256"
+      ],
+      "source_sha256": "c75b448626c2eb93559f53da03f9792987526cb792a10a609f1148ed269c2186",
+      "graph_sha256": "f157d00c02633970450a45c5e1442832371d2476324daefb7a8b8f1b77969461",
+      "bounds": [
+        9.9431,
+        48.59762,
+        11.93247,
+        50.24099
+      ],
+      "packs": [
+        {
+          "pack": "mittelfranken-candidates-actual-corridors.json",
+          "stem": "mittelfranken-candidates",
+          "sha256": "0e51c10ba157b4478c69f2acfd164b6ba4a2aa052653f550bb1bd268386db09a",
+          "directions": 1
+        },
+        {
+          "pack": "geo48-rebuild-mittelfranken-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-mittelfranken-1-candidates",
+          "sha256": "6ba865aee39856f52d4b706d4966c4cedc27f64959be86a71a0f7b6d03974292",
+          "directions": 3
+        }
+      ],
+      "linked_ids": [
+        "1096",
+        "644",
+        "671",
+        "752",
+        "882",
+        "965"
+      ],
+      "directions": 4,
+      "target_cities_new": 6
+    },
+    {
+      "source_id": "aragon",
+      "world": "eu",
+      "region": "aragon",
+      "status": "prepared",
+      "country": "ES",
+      "target_ids": [
+        "1600",
+        "1626",
+        "1728",
+        "1777",
+        "1834",
+        "1835",
+        "1836",
+        "1837"
+      ],
+      "source_sha256": "33d34dbf7937d11dff97b96cf8fd83f94ba8740de37c92e4344f9cb224f83b1f",
+      "graph_sha256": "658ac8c1317e13d3f53424d2cea2b81f08c84dfc4654f70006ce2de2ecd407c1",
+      "bounds": [
+        -2.29318,
+        39.6956,
+        0.24130000000000001,
+        42.78615
+      ],
+      "packs": [
+        {
+          "pack": "aragon-candidates-actual-corridors.json",
+          "stem": "aragon-candidates",
+          "sha256": "4829f9f8af05ed7f96991c5dd45a095385b2a42472c4a96c9b7ed285018ce620",
+          "directions": 13
+        }
+      ],
+      "linked_ids": [
+        "1600",
+        "1626",
+        "1728",
+        "1777",
+        "1834",
+        "1835",
+        "1836",
+        "1837"
+      ],
+      "directions": 13,
+      "target_cities_new": 8
+    },
+    {
+      "source_id": "champagne-ardenne",
+      "world": "eu",
+      "region": "champagne-ardenne",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2053",
+        "2080",
+        "2117",
+        "2139",
+        "2326",
+        "2371",
+        "2378",
+        "2385"
+      ],
+      "source_sha256": "fb17efe2d0e574043c48b09bc163c296fc65a0c7608ef9c952a806b383991268",
+      "graph_sha256": "35e4f474cbd8aa0655db4fbdf9a4ba818d9d594b873bdc02f8bd136e9c3d97f9",
+      "bounds": [
+        3.3092200000000003,
+        47.46121,
+        5.79134,
+        50.4185
+      ],
+      "packs": [
+        {
+          "pack": "champagne-ardenne-candidates-actual-corridors.json",
+          "stem": "champagne-ardenne-candidates",
+          "sha256": "ef14522c5de201c8a551d1a13a2bd2b74f5dbe644449277b8153022c7abbf053",
+          "directions": 14
+        }
+      ],
+      "linked_ids": [
+        "2053",
+        "2080",
+        "2117",
+        "2139",
+        "2326",
+        "2371",
+        "2378",
+        "2385"
+      ],
+      "directions": 14,
+      "target_cities_new": 8
+    },
+    {
+      "source_id": "ustecky",
+      "world": "eu",
+      "region": "ustecky",
+      "status": "prepared",
+      "country": "CZ",
+      "target_ids": [
+        "395",
+        "400",
+        "425",
+        "430",
+        "431",
+        "461",
+        "463"
+      ],
+      "source_sha256": "2e0df96935ac4203324e12440920e1b39e7bf73c2195c1e1f5f27080708a5264",
+      "graph_sha256": "bad5829e481e1fdc179a8111b338fe66cae1c768853f2c3a442a322d542b319a",
+      "bounds": [
+        12.76779,
+        49.81048,
+        14.86478,
+        51.43215
+      ],
+      "packs": [
+        {
+          "pack": "ustecky-candidates-actual-corridors.json",
+          "stem": "ustecky-candidates",
+          "sha256": "d3c09a0961ade59ea9363a72d894cd6f7821ef729153becc9abb36bcd01747ec",
+          "directions": 0
+        },
+        {
+          "pack": "geo48-rebuild-ustecky-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-ustecky-1-candidates",
+          "sha256": "fa297451ce61f026e726a668b7f8ca8a4e85e91bae69ec0050681860da5ac0a6",
+          "directions": 2
+        }
+      ],
+      "linked_ids": [
+        "400",
+        "430"
+      ],
+      "directions": 2,
+      "target_cities_new": 2
+    },
+    {
+      "source_id": "mecklenburg-vorpommern",
+      "world": "eu",
+      "region": "mecklenburg-vorpommern",
+      "status": "prepared",
+      "country": "DE",
+      "target_ids": [
+        "499",
+        "544",
+        "596",
+        "636",
+        "673",
+        "771",
+        "786",
+        "1012",
+        "1023"
+      ],
+      "source_sha256": "2e3d2b37cceb72cd24e0eeba0e83a0bb7c3c252735e2ddae45f4c418f92ca1e6",
+      "graph_sha256": "98c23762818aa2a36407bf927b51d57fd19c0ea827acb44678552d45a8a4f83a",
+      "bounds": [
+        10.76316,
+        52.71024,
+        14.05244,
+        54.959109999999995
+      ],
+      "packs": [
+        {
+          "pack": "mecklenburg-vorpommern-candidates-actual-corridors.json",
+          "stem": "mecklenburg-vorpommern-candidates",
+          "sha256": "1f2254de9b70e1685c7ca00d0c5dec454be4fd3e8ce7189c18af99473ba7970d",
+          "directions": 2
+        },
+        {
+          "pack": "geo48-rebuild-mecklenburg-vorpommern-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-mecklenburg-vorpommern-1-candidates",
+          "sha256": "a6c5b89cc4c79b11ef78ee3253fbc82432bd204cd0a5ad864a9c4bc6585e0803",
+          "directions": 2
+        }
+      ],
+      "linked_ids": [
+        "1012",
+        "499",
+        "771",
+        "786"
+      ],
+      "directions": 4,
+      "target_cities_new": 4
+    },
+    {
+      "source_id": "alsace",
+      "world": "eu",
+      "region": "alsace",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2071",
+        "2081",
+        "2105",
+        "2185",
+        "2283",
+        "2292",
+        "2360"
+      ],
+      "source_sha256": "814de80afdfe44b1e787ad5b08292014fdcd36846ae6c6972795084c455d3d21",
+      "graph_sha256": "e9159d73864feb15e5ead828263515f6d1404b8e2093784234b010f6290881de",
+      "bounds": [
+        6.67866,
+        46.94206,
+        8.44051,
+        49.46557
+      ],
+      "packs": [
+        {
+          "pack": "alsace-candidates-actual-corridors.json",
+          "stem": "alsace-candidates",
+          "sha256": "60b0509394a8406d6b1dc3d3754cfd84f7da8d4f0445adfabdd25fae29adbee6",
+          "directions": 7
+        },
+        {
+          "pack": "geo48-rebuild-alsace-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-alsace-1-candidates",
+          "sha256": "9e5b640463e463d91bda5cc36131ca112df7fe82056eca809be4c7109d7890fe",
+          "directions": 3
+        }
+      ],
+      "linked_ids": [
+        "2071",
+        "2081",
+        "2105",
+        "2185",
+        "2283",
+        "2292"
+      ],
+      "directions": 10,
+      "target_cities_new": 6
+    },
+    {
+      "source_id": "picardie",
+      "world": "eu",
+      "region": "picardie",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2074",
+        "2093",
+        "2267",
+        "2348",
+        "2355",
+        "2427",
+        "2455",
+        "2467"
+      ],
+      "source_sha256": "fdaf18776110cd45c09a6e4417299a21525439657597031d5c106104967feb71",
+      "graph_sha256": "6822006b8111452d2ef96a1a71d7dd8ab5d30fde01e4f02a5964788ebac629fd",
+      "bounds": [
+        1.18547,
+        48.60672,
+        4.27714,
+        50.75521
+      ],
+      "packs": [
+        {
+          "pack": "picardie-candidates-actual-corridors.json",
+          "stem": "picardie-candidates",
+          "sha256": "7af3ae98ab1c31d1a1c37e0cd27814a95079635f107d3225efaee3bcdaba6ee7",
+          "directions": 12
+        },
+        {
+          "pack": "geo48-rebuild-picardie-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-picardie-1-candidates",
+          "sha256": "f646f3e8e18ff4f359be7aaee4f5d544b1260b33e48b77ce2efcb60422c4464c",
+          "directions": 4
+        }
+      ],
+      "linked_ids": [
+        "2074",
+        "2093",
+        "2267",
+        "2348",
+        "2355",
+        "2427",
+        "2455",
+        "2467"
+      ],
+      "directions": 16,
+      "target_cities_new": 8
+    },
+    {
+      "source_id": "latvia",
+      "world": "eu",
+      "region": "latvia",
+      "status": "prepared",
+      "country": "LV",
+      "target_ids": [
+        "3986",
+        "3987",
+        "3988",
+        "3989",
+        "3990",
+        "3991",
+        "3992",
+        "3993",
+        "3994",
+        "3995"
+      ],
+      "source_sha256": "54790317dfd3c79e3a530c4c972fd1f18bb14e9e3f6c2261f0adf398d1ec4d3c",
+      "graph_sha256": "0dd719dcae38dd0a9e839e67cdba4157431530918da753e5ad6ab57d846af66e",
+      "bounds": [
+        20.360850000000003,
+        55.23333,
+        27.99,
+        58.19108
+      ],
+      "packs": [
+        {
+          "pack": "latvia-candidates-actual-corridors.json",
+          "stem": "latvia-candidates",
+          "sha256": "4c873901deb2e01bb18ee4f2377f547f0d61b856cb543264d5e9b840fe9d12d5",
+          "directions": 12
+        },
+        {
+          "pack": "geo48-rebuild-latvia-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-latvia-1-candidates",
+          "sha256": "65530d6d64411378401297ebb069bacee2ef0c36c0aeb03cbd3c9795fb00f03f",
+          "directions": 4
+        }
+      ],
+      "linked_ids": [
+        "3986",
+        "3987",
+        "3989",
+        "3990",
+        "3991",
+        "3992",
+        "3993",
+        "3994",
+        "3995"
+      ],
+      "directions": 16,
+      "target_cities_new": 9
+    },
+    {
+      "source_id": "basse-normandie",
+      "world": "eu",
+      "region": "basse-normandie",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2106",
+        "2237",
+        "2287",
+        "2369",
+        "2398",
+        "2459"
+      ],
+      "source_sha256": "7c369c75b5abb2f43c82a28894254a925e4bda1c23a2fcda5037a1100c91bdd9",
+      "graph_sha256": "7be2bed868dfbe43a03692327ee978bbc72598424bcc26c86b2c34667eb16720",
+      "bounds": [
+        -2.26636,
+        47.78476,
+        0.8792500000000001,
+        50.28984
+      ],
+      "packs": [
+        {
+          "pack": "basse-normandie-candidates-actual-corridors.json",
+          "stem": "basse-normandie-candidates",
+          "sha256": "e533a36cfa9bb7dcb973fccdc223594cd9575e9e4a5911c9615cdb7b534d1a89",
+          "directions": 7
+        }
+      ],
+      "linked_ids": [
+        "2106",
+        "2237",
+        "2287",
+        "2369",
+        "2398",
+        "2459"
+      ],
+      "directions": 7,
+      "target_cities_new": 6
+    },
+    {
+      "source_id": "podkarpackie",
+      "world": "eu",
+      "region": "podkarpackie",
+      "status": "prepared",
+      "country": "PL",
+      "target_ids": [
+        "4288",
+        "4294",
+        "4300",
+        "4302",
+        "4306",
+        "4325",
+        "4333",
+        "4339",
+        "4340",
+        "4349"
+      ],
+      "source_sha256": "7182f4346989952c127fede98072de87f0f6bc3a1cef79780e7fe21caf6cafe1",
+      "graph_sha256": "890d0af2a77cac2c604b626ccfadcd71d91d186bd998d50fcf62f86b8b19b53d",
+      "bounds": [
+        20.76141,
+        48.90573,
+        23.417279999999998,
+        51.232859999999995
+      ],
+      "packs": [
+        {
+          "pack": "podkarpackie-candidates-actual-corridors.json",
+          "stem": "podkarpackie-candidates",
+          "sha256": "c6247d911a70e7a6a84a371f61dfa56fdddac485b1e5e8542885dfa3e441ec11",
+          "directions": 2
+        },
+        {
+          "pack": "geo48-rebuild-podkarpackie-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-podkarpackie-1-candidates",
+          "sha256": "63b62b541203c383bef11a2b37afaf7ad517d4b32a3118f0d8add77807a2eb43",
+          "directions": 1
+        }
+      ],
+      "linked_ids": [
+        "4288",
+        "4294",
+        "4325"
+      ],
+      "directions": 3,
+      "target_cities_new": 3
+    },
+    {
+      "source_id": "auvergne",
+      "world": "eu",
+      "region": "auvergne",
+      "status": "held",
+      "reason": "Graph preparation failed"
+    },
+    {
+      "source_id": "lorraine",
+      "world": "eu",
+      "region": "lorraine",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2041",
+        "2049",
+        "2063",
+        "2087",
+        "2118",
+        "2183",
+        "2193",
+        "2208",
+        "2228",
+        "2313",
+        "2325"
+      ],
+      "source_sha256": "f18d09cfe2bb5b411f07bac928cef9774d5274e3837458454fddc95fd76db71a",
+      "graph_sha256": "70d31acf45937ff238251739b1c956d37ed4fce180b8c3b0a70f2ffe88a2bf34",
+      "bounds": [
+        4.7329,
+        47.53324,
+        7.7174700000000005,
+        50.00994
+      ],
+      "packs": [
+        {
+          "pack": "lorraine-candidates-actual-corridors.json",
+          "stem": "lorraine-candidates",
+          "sha256": "53513f2580a28f5145f6b8804ecf104f54489ed0eae23937061edd740268dafe",
+          "directions": 13
+        },
+        {
+          "pack": "geo48-rebuild-lorraine-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-lorraine-1-candidates",
+          "sha256": "93e1e317a2d6cd487531dc1380909ee9882d4e1f0f7704a7d339356ea217cf18",
+          "directions": 4
+        }
+      ],
+      "linked_ids": [
+        "2041",
+        "2049",
+        "2063",
+        "2087",
+        "2118",
+        "2193",
+        "2208",
+        "2228",
+        "2313",
+        "2325"
+      ],
+      "directions": 17,
+      "target_cities_new": 10
+    },
+    {
+      "source_id": "stredocesky",
+      "world": "eu",
+      "region": "stredocesky",
+      "status": "prepared",
+      "country": "CZ",
+      "target_ids": [
+        "411",
+        "427",
+        "429",
+        "436",
+        "443",
+        "446",
+        "472",
+        "474"
+      ],
+      "source_sha256": "f5bdf4fcd9558d9ebf24f3c0534432a41fa7d0af1826c5b3e06dfe5e2af1da7e",
+      "graph_sha256": "8fd704a4a02d475974de3e369c195ba7b1f9e3f7f19633098bec10e28ccbbad8",
+      "bounds": [
+        13.36043,
+        49.039880000000004,
+        15.91816,
+        51.06135
+      ],
+      "packs": [
+        {
+          "pack": "stredocesky-candidates-actual-corridors.json",
+          "stem": "stredocesky-candidates",
+          "sha256": "4e41d3cbb2e59d5d8e9cc0cc64722e9885fc9774df4d85c9574efb873e3e1cad",
+          "directions": 0
+        },
+        {
+          "pack": "geo48-rebuild-stredocesky-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-stredocesky-1-candidates",
+          "sha256": "a65ce50a1a510ef7c4601df7f7657b988982d04bbbc1eb4297d1d19bfe4dd4a1",
+          "directions": 4
+        }
+      ],
+      "linked_ids": [
+        "436",
+        "443",
+        "446",
+        "474"
+      ],
+      "directions": 4,
+      "target_cities_new": 4
+    },
+    {
+      "source_id": "bourgogne",
+      "world": "eu",
+      "region": "bourgogne",
+      "status": "held",
+      "reason": "Graph preparation failed"
+    },
+    {
+      "source_id": "poitou-charentes",
+      "world": "eu",
+      "region": "poitou-charentes",
+      "status": "prepared",
+      "country": "FR",
+      "target_ids": [
+        "2114",
+        "2131",
+        "2146",
+        "2174",
+        "2266",
+        "2361",
+        "2375",
+        "2408",
+        "2452"
+      ],
+      "source_sha256": "92f88c48319eee2558194580751e515fbf2f76e13c813fdf5b2cf722d7665580",
+      "graph_sha256": "dbcfa3bedf5b2ef3ee1f2413bf7d45aae7be17719465a863a8a6321926a58b07",
+      "bounds": [
+        -1.8022200000000002,
+        44.999970000000005,
+        1.1951800000000001,
+        47.49158
+      ],
+      "packs": [
+        {
+          "pack": "poitou-charentes-candidates-actual-corridors.json",
+          "stem": "poitou-charentes-candidates",
+          "sha256": "9faed7f93366609fd728efc696f11c0a2cdeb884ab424ed4d44178ae4549a549",
+          "directions": 13
+        },
+        {
+          "pack": "geo48-rebuild-poitou-charentes-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-poitou-charentes-1-candidates",
+          "sha256": "25e5e4cb5ee2d5cae9f41976a6e9bf851f204e2aa9d24c73589c7131c27b90e1",
+          "directions": 1
+        }
+      ],
+      "linked_ids": [
+        "2114",
+        "2146",
+        "2174",
+        "2266",
+        "2361",
+        "2375",
+        "2408",
+        "2452"
+      ],
+      "directions": 14,
+      "target_cities_new": 8
+    },
+    {
+      "source_id": "vestlandet",
+      "world": "eu",
+      "region": "vestlandet",
+      "status": "held",
+      "reason": "Graph preparation failed"
+    },
+    {
+      "source_id": "slovenia",
+      "world": "eu",
+      "region": "slovenia",
+      "status": "prepared",
+      "country": "SI",
+      "target_ids": [
+        "4894",
+        "4895",
+        "4896",
+        "4897",
+        "4898",
+        "4899",
+        "4900"
+      ],
+      "source_sha256": "39b46f285d82ac258141ba16fe1f13d6531d1e57e49385f28357450f423a4f79",
+      "graph_sha256": "90948bac4b66acd5b60de92e1f0cb073ef8dc36cc50df7013d0457da294c77c6",
+      "bounds": [
+        13.07963,
+        44.8982,
+        16.29593,
+        47.20583
+      ],
+      "packs": [
+        {
+          "pack": "slovenia-candidates-actual-corridors.json",
+          "stem": "slovenia-candidates",
+          "sha256": "ee247548f49fd6ffb12557ccec1edb9fb5ffc817f4c9b0034e7c407163183fd6",
+          "directions": 0
+        },
+        {
+          "pack": "geo48-rebuild-slovenia-1-candidates-actual-corridors.json",
+          "stem": "geo48-rebuild-slovenia-1-candidates",
+          "sha256": "5d98475a8db6b08d4ae9dfe3f4fc764f3d5536e0095c9373fb697e74cd189f14",
+          "directions": 2
+        }
+      ],
+      "linked_ids": [
+        "4894",
+        "4897",
+        "4900"
+      ],
+      "directions": 2,
+      "target_cities_new": 3
+    }
+  ],
+  "selected_rest_fuel_records": 6190,
+  "offline_tests_passed": 69,
+  "remaining_city_gaps": 1509,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "3a60a211c40a48e24468ee4158d8efacaec78bb88fcad838571118e8dd89e5d5",
+  "profile_candidates_changed": false,
+  "activation": 0
+}

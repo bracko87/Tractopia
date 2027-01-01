@@ -1,0 +1,158 @@
+{
+  "status": "private-offline-source-recovery-complete",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 4350,
+      "cities_with_both_directions": 3366,
+      "directed_candidate_corridors": 7234,
+      "largest_component": 391,
+      "activated": 0,
+      "new_city_candidates": 539
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2832,
+      "cities_with_both_directions": 2168,
+      "directed_candidate_corridors": 5073,
+      "largest_component": 1138,
+      "activated": 0,
+      "new_city_candidates": 137
+    }
+  },
+  "baseline_pack_count": 533,
+  "total_pack_count": 543,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 1208,
+  "total_directed_corridors": 12307,
+  "newly_replayed_directions_including_duplicate": 1228,
+  "duplicate_alternatives_held": 20,
+  "new_complete_source_count": 3,
+  "new_source_count_prepared": 3,
+  "raw_source_bytes": 2808433855,
+  "source_selection": [
+    {
+      "world": "eu",
+      "source_id": "ukraine",
+      "country": "UA",
+      "region": "Ukraine",
+      "url": "https://download.geofabrik.de/europe/ukraine/ukraine-latest.osm.pbf",
+      "source_bytes": 889685461,
+      "target_cities": 298,
+      "other_country_targets_held": 0,
+      "bounds": [
+        21.6447,
+        44.70058,
+        40.383199999999995,
+        52.51434
+      ],
+      "file_stem": "ukraine"
+    },
+    {
+      "world": "eu",
+      "source_id": "central-fed-district",
+      "country": "RU",
+      "region": "Central Fed District",
+      "url": "https://download.geofabrik.de/russia/central-fed-district/central-fed-district-latest.osm.pbf",
+      "source_bytes": 896307694,
+      "target_cities": 283,
+      "other_country_targets_held": 0,
+      "bounds": [
+        31.28659,
+        49.54645,
+        46.166219999999996,
+        59.12959
+      ],
+      "file_stem": "central-fed-district"
+    },
+    {
+      "world": "na",
+      "source_id": "ontario",
+      "country": "CA",
+      "region": "Ontario",
+      "url": "https://download.geofabrik.de/north-america/canada/ontario/ontario-latest.osm.pbf",
+      "source_bytes": 1022440700,
+      "target_cities": 147,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -89.90018,
+        41.40009,
+        -74.07815,
+        49.116859999999996
+      ],
+      "file_stem": "ontario"
+    }
+  ],
+  "seam_reviews": [
+    {
+      "shared_junctions": 4934,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "crimean-fed-district",
+        "ukraine"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 212,
+      "attempted_pairs": 2,
+      "directed_candidates": 3,
+      "reason": "candidate-only",
+      "pair": [
+        "ontario",
+        "quebec"
+      ],
+      "new_directed_candidates": 3
+    },
+    {
+      "shared_junctions": 183,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "central-fed-district",
+        "ukraine"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 181,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "central-fed-district",
+        "volga-fed-district"
+      ],
+      "new_directed_candidates": 4
+    }
+  ],
+  "cache_review": {
+    "regions": 0,
+    "targets": 0,
+    "linked": 0,
+    "directions": 0
+  },
+  "selected_rest_fuel_records": 5537,
+  "offline_tests_passed": 57,
+  "remaining_city_gaps": 2222,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "5682ca41a8d9d6e115e5d6737d134a1c6cf88e43ac059013465df167e6f1129d",
+  "profile_candidates_changed": false,
+  "activation": 0,
+  "source_completeness_audit": {
+    "sources_passed": 3,
+    "verified_ranges": 85,
+    "all_passed": true
+  },
+  "selected_pending_city_targets": 728,
+  "network_candidate_coverage_only": true,
+  "held_source_targets": [],
+  "held_target_count": 0,
+  "road_reference_index_equivalence_passed": true,
+  "target_subgroup_limit": 50,
+  "prior_generic_graphs_referenced_not_duplicated": true
+}

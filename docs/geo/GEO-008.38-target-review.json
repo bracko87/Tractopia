@@ -1,0 +1,32 @@
+[
+  {
+    "region": "ukraine",
+    "status": "prepared",
+    "world": "eu",
+    "standalone_corridors": 463,
+    "standalone_candidate_cities": 259,
+    "targeted_attempted": 50,
+    "targeted_recovered": 22,
+    "targeted_corridors": 34
+  },
+  {
+    "region": "central-fed-district",
+    "status": "prepared",
+    "world": "eu",
+    "standalone_corridors": 462,
+    "standalone_candidate_cities": 251,
+    "targeted_attempted": 32,
+    "targeted_recovered": 18,
+    "targeted_corridors": 26
+  },
+  {
+    "region": "ontario",
+    "status": "prepared",
+    "world": "na",
+    "standalone_corridors": 209,
+    "standalone_candidate_cities": 116,
+    "targeted_attempted": 31,
+    "targeted_recovered": 21,
+    "targeted_corridors": 27
+  }
+]

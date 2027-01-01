@@ -1,0 +1,65 @@
+{
+  "status": "verified-cache-reclamation",
+  "library_baseline": "libfile_b2f60faba49c81919a23defc89b5de2a",
+  "baseline_pack_count": 260,
+  "baseline_sha256": "158a00052b544bc2797ca827dfdb8b7584b0412bbe3304dde2f85048a238752f",
+  "items": [
+    {
+      "path": "geo00819/sources/us-missouri.osm.pbf",
+      "source": "us-missouri",
+      "world": "na",
+      "source_url": "https://download.geofabrik.de/north-america/us/missouri/missouri-latest.osm.pbf",
+      "sha256": "9936f99d6ff4d5d0f33b25bc7b61f8f324f8821b3a2a7b8c627cbc44e4c5d782",
+      "bytes": 203053293,
+      "retained_graph": "geo00819/graphs/us-missouri-candidates.json",
+      "graph_sha256": "5d2f98c6254b42745a80385c1f4db4060d898a6b8c4f035cbcf2eee6a713d2b0",
+      "baseline_pack_count": 2,
+      "pending_assigned_cities": 0,
+      "snapshot_retention": "parsed graph and candidate evidence; raw original snapshot reclaimed"
+    },
+    {
+      "path": "geo00819/sources/wales.osm.pbf",
+      "source": "wales",
+      "world": "eu",
+      "source_url": "https://download.geofabrik.de/europe/united-kingdom/wales/wales-latest.osm.pbf",
+      "sha256": "9873e8bf95c0488368c3702324d6814a0d51bb9b391fa018410172ccca6c1677",
+      "bytes": 151709373,
+      "retained_graph": "geo00819/graphs/wales-candidates.json",
+      "graph_sha256": "e23b9aee9a27f13e2f5e26f8aafc1b0303976a7fe341a1b173a398b0bb52535f",
+      "baseline_pack_count": 2,
+      "pending_assigned_cities": 0,
+      "snapshot_retention": "parsed graph and candidate evidence; raw original snapshot reclaimed"
+    },
+    {
+      "path": "geo00819/sources/us-mississippi.osm.pbf",
+      "source": "us-mississippi",
+      "world": "na",
+      "source_url": "https://download.geofabrik.de/north-america/us/mississippi/mississippi-latest.osm.pbf",
+      "sha256": "3076aea5b64c8d3d2e8e7f2d34d3cc20e44f1c227cbec368506ba45012870247",
+      "bytes": 95622190,
+      "retained_graph": "geo00819/graphs/us-mississippi-candidates.json",
+      "graph_sha256": "5d194b6bf3b7f7e21a92cbacad4e4352a619b4c71ffddbdd82e6c0679ea6275d",
+      "baseline_pack_count": 1,
+      "pending_assigned_cities": 0,
+      "snapshot_retention": "parsed graph and candidate evidence; raw original snapshot reclaimed"
+    },
+    {
+      "path": "geo00812-actual/sources/new-brunswick.osm.pbf",
+      "source": "new-brunswick",
+      "world": "na",
+      "source_url": "https://download.geofabrik.de/north-america/canada/new-brunswick-latest.osm.pbf",
+      "sha256": "c08a21147cf4825d4e0a1a8eb0c77a32b977cef93005006afa7bde27e76b183f",
+      "bytes": 66880087,
+      "retained_graph": "geo00812-actual/graphs/new-brunswick-candidates.json",
+      "graph_sha256": "e559f538fb7e0074e818df36feaddab2d467288de52abdb3346343e39ec48394",
+      "baseline_pack_count": 2,
+      "pending_assigned_cities": 0,
+      "snapshot_retention": "parsed graph and candidate evidence; raw original snapshot reclaimed"
+    }
+  ],
+  "held": [],
+  "reclaimed_bytes": 517264943,
+  "available_bytes_before": 919371776,
+  "available_bytes_after": 1436655616,
+  "available_workspace_bytes_at_packaging": 467525632
+}

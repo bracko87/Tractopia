@@ -1,0 +1,1053 @@
+{
+  "status": "offline-europe-priority-expansion",
+  "prior_pack_count": 260,
+  "new_download_budget_bytes": 859832320,
+  "planned_new_download_bytes": 822212027,
+  "max_source_bytes": 209715200,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "tyne-and-wear",
+      "country": "GB",
+      "region": "Tyne And Wear",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/tyne-and-wear/tyne-and-wear-latest.osm.pbf",
+      "source_bytes": 19717346,
+      "target_cities": 15,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.3941500000000002,
+        54.19034,
+        -0.73222,
+        55.68973
+      ],
+      "file_stem": "tyne-and-wear",
+      "tiles": [
+        {
+          "name": "tyne-and-wear",
+          "bounds": [
+            -2.3941500000000002,
+            54.19034,
+            -0.73222,
+            55.68973
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "tyne-and-wear",
+        "target_cities": 15,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/tyne-and-wear/tyne-and-wear-latest.osm.pbf",
+        "bytes": 19717346,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"12cdce2-663f74f6b25ae\"",
+        "last_modified": "Fri, 01 Jan 2027 00:35:00 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "merseyside",
+      "country": "GB",
+      "region": "Merseyside",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/merseyside/merseyside-latest.osm.pbf",
+      "source_bytes": 25777448,
+      "target_cities": 17,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -3.74648,
+        52.677330000000005,
+        -2.08333,
+        54.295809999999996
+      ],
+      "file_stem": "merseyside",
+      "tiles": [
+        {
+          "name": "merseyside",
+          "bounds": [
+            -3.74648,
+            52.677330000000005,
+            -2.08333,
+            54.295809999999996
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "merseyside",
+        "target_cities": 17,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/merseyside/merseyside-latest.osm.pbf",
+        "bytes": 25777448,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"1895528-663f74da4a137\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:30 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "praha",
+      "country": "CZ",
+      "region": "Praha",
+      "url": "https://download.geofabrik.de/europe/czech-republic/praha/praha-latest.osm.pbf",
+      "source_bytes": 45398617,
+      "target_cities": 23,
+      "other_country_targets_held": 0,
+      "bounds": [
+        13.650509999999999,
+        49.36116,
+        15.22974,
+        50.78333
+      ],
+      "file_stem": "praha",
+      "tiles": [
+        {
+          "name": "praha",
+          "bounds": [
+            13.650509999999999,
+            49.36116,
+            15.22974,
+            50.78333
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "praha",
+        "target_cities": 23,
+        "url": "https://download.geofabrik.de/europe/czech-republic/praha/praha-latest.osm.pbf",
+        "bytes": 45398617,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"2b4ba59-663f6f008c66b\"",
+        "last_modified": "Fri, 01 Jan 2027 00:08:20 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "lancashire",
+      "country": "GB",
+      "region": "Lancashire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/lancashire/lancashire-latest.osm.pbf",
+      "source_bytes": 43488521,
+      "target_cities": 20,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -3.6999999999999997,
+        52.900240000000004,
+        -1.51851,
+        54.71835
+      ],
+      "file_stem": "lancashire",
+      "tiles": [
+        {
+          "name": "lancashire",
+          "bounds": [
+            -3.6999999999999997,
+            52.900240000000004,
+            -1.51851,
+            54.71835
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "lancashire",
+        "target_cities": 20,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/lancashire/lancashire-latest.osm.pbf",
+        "bytes": 43488521,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"2979509-663f74f538aa7\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:59 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "kent",
+      "country": "GB",
+      "region": "Kent",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/kent/kent-latest.osm.pbf",
+      "source_bytes": 54964127,
+      "target_cities": 23,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -0.47679000000000005,
+        50.43169,
+        2.09185,
+        52.09206
+      ],
+      "file_stem": "kent",
+      "tiles": [
+        {
+          "name": "kent",
+          "bounds": [
+            -0.47679000000000005,
+            50.43169,
+            2.09185,
+            52.09206
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "kent",
+        "target_cities": 23,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/kent/kent-latest.osm.pbf",
+        "bytes": 54964127,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"346af9f-663f74d7e48ba\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:28 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "west-midlands",
+      "country": "GB",
+      "region": "West Midlands",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-midlands/west-midlands-latest.osm.pbf",
+      "source_bytes": 60282476,
+      "target_cities": 24,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.81889,
+        51.75656,
+        -0.86217,
+        53.26806
+      ],
+      "file_stem": "west-midlands",
+      "tiles": [
+        {
+          "name": "west-midlands",
+          "bounds": [
+            -2.81889,
+            51.75656,
+            -0.86217,
+            53.26806
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "west-midlands",
+        "target_cities": 24,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-midlands/west-midlands-latest.osm.pbf",
+        "bytes": 60282476,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"397d66c-663f74b72c02a\"",
+        "last_modified": "Fri, 01 Jan 2027 00:33:54 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "noord-holland",
+      "country": "NL",
+      "region": "Noord Holland",
+      "url": "https://download.geofabrik.de/europe/netherlands/noord-holland/noord-holland-latest.osm.pbf",
+      "source_bytes": 191445449,
+      "target_cities": 35,
+      "other_country_targets_held": 0,
+      "bounds": [
+        3.96048,
+        51.57333,
+        5.89167,
+        53.60988
+      ],
+      "file_stem": "noord-holland",
+      "tiles": [
+        {
+          "name": "noord-holland",
+          "bounds": [
+            3.96048,
+            51.57333,
+            5.89167,
+            53.60988
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "noord-holland",
+        "target_cities": 35,
+        "url": "https://download.geofabrik.de/europe/netherlands/noord-holland/noord-holland-latest.osm.pbf",
+        "bytes": 191445449,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"b6939c9-663f6e2a276b6\"",
+        "last_modified": "Fri, 01 Jan 2027 00:04:35 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "galicia",
+      "country": "ES",
+      "region": "Galicia",
+      "url": "https://download.geofabrik.de/europe/spain/galicia/galicia-latest.osm.pbf",
+      "source_bytes": 113230815,
+      "target_cities": 22,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -9.64094,
+        41.52476,
+        -6.90602,
+        44.15175
+      ],
+      "file_stem": "galicia",
+      "tiles": [
+        {
+          "name": "galicia",
+          "bounds": [
+            -9.64094,
+            41.52476,
+            -6.90602,
+            44.15175
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "galicia",
+        "target_cities": 22,
+        "url": "https://download.geofabrik.de/europe/spain/galicia/galicia-latest.osm.pbf",
+        "bytes": 113230815,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"6bfc3df-663f76ba63bdd\"",
+        "last_modified": "Fri, 01 Jan 2027 00:42:54 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "pomorskie",
+      "country": "PL",
+      "region": "Pomorskie",
+      "url": "https://download.geofabrik.de/europe/poland/pomorskie/pomorskie-latest.osm.pbf",
+      "source_bytes": 119567541,
+      "target_cities": 22,
+      "other_country_targets_held": 0,
+      "bounds": [
+        16.37872,
+        53.04554,
+        19.676599999999997,
+        55.25568
+      ],
+      "file_stem": "pomorskie",
+      "tiles": [
+        {
+          "name": "pomorskie",
+          "bounds": [
+            16.37872,
+            53.04554,
+            19.676599999999997,
+            55.25568
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "pomorskie",
+        "target_cities": 22,
+        "url": "https://download.geofabrik.de/europe/poland/pomorskie/pomorskie-latest.osm.pbf",
+        "bytes": 119567541,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"72074b5-663f756dc8b9f\"",
+        "last_modified": "Fri, 01 Jan 2027 00:37:05 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "na",
+      "source_id": "us/louisiana",
+      "country": "US",
+      "region": "Louisiana",
+      "url": "https://download.geofabrik.de/north-america/us/louisiana/louisiana-latest.osm.pbf",
+      "source_bytes": 148339687,
+      "target_cities": 23,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -94.40018,
+        28.945770000000003,
+        -89.13117,
+        33.175149999999995
+      ],
+      "file_stem": "us-louisiana",
+      "tiles": [
+        {
+          "name": "us-louisiana",
+          "bounds": [
+            -94.40018,
+            28.945770000000003,
+            -89.13117,
+            33.175149999999995
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "na",
+        "source_id": "us/louisiana",
+        "target_cities": 23,
+        "url": "https://download.geofabrik.de/north-america/us/louisiana/louisiana-latest.osm.pbf",
+        "bytes": 148339687,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"8d77be7-663f709d6ecc3\"",
+        "last_modified": "Fri, 01 Jan 2027 00:15:33 GMT",
+        "probe_status": "complete"
+      }
+    }
+  ],
+  "source_size_probes": 77,
+  "selection_note": "Nine European regions (five countries) and one North American region selected by current source size, pending target count and geographical diversity. No politically ambiguous cross-country source, no oversized country-wide extract.",
+  "storage_free_bytes_before": 1435009024,
+  "target_recovery": [
+    {
+      "world": "eu",
+      "source_id": "tyne-and-wear",
+      "targets": 3,
+      "linked": 2,
+      "held": 1,
+      "audit": {
+        "target_cities": 3,
+        "attempted_pairs": 2,
+        "newly_linked_targets": 2,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "merseyside",
+      "targets": 1,
+      "linked": 1,
+      "held": 0,
+      "audit": {
+        "target_cities": 1,
+        "attempted_pairs": 8,
+        "newly_linked_targets": 1,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "praha",
+      "targets": 23,
+      "linked": 0,
+      "held": 23,
+      "audit": {
+        "target_cities": 23,
+        "attempted_pairs": 0,
+        "newly_linked_targets": 0,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "lancashire",
+      "targets": 2,
+      "linked": 0,
+      "held": 2,
+      "audit": {
+        "target_cities": 2,
+        "attempted_pairs": 0,
+        "newly_linked_targets": 0,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "kent",
+      "targets": 10,
+      "linked": 4,
+      "held": 6,
+      "audit": {
+        "target_cities": 10,
+        "attempted_pairs": 12,
+        "newly_linked_targets": 4,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "west-midlands",
+      "targets": 4,
+      "linked": 3,
+      "held": 1,
+      "audit": {
+        "target_cities": 4,
+        "attempted_pairs": 8,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "noord-holland",
+      "targets": 11,
+      "linked": 7,
+      "held": 4,
+      "audit": {
+        "target_cities": 11,
+        "attempted_pairs": 37,
+        "newly_linked_targets": 7,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "galicia",
+      "targets": 4,
+      "linked": 2,
+      "held": 2,
+      "audit": {
+        "target_cities": 4,
+        "attempted_pairs": 11,
+        "newly_linked_targets": 2,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "pomorskie",
+      "targets": 19,
+      "linked": 5,
+      "held": 14,
+      "audit": {
+        "target_cities": 19,
+        "attempted_pairs": 11,
+        "newly_linked_targets": 5,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/louisiana",
+      "targets": 2,
+      "linked": 1,
+      "held": 1,
+      "audit": {
+        "target_cities": 2,
+        "attempted_pairs": 10,
+        "newly_linked_targets": 1,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    }
+  ],
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "tyne-and-wear",
+      "target_cities": 15,
+      "parts": [
+        {
+          "name": "tyne-and-wear",
+          "bounds": [
+            -2.3941500000000002,
+            54.19034,
+            -0.73222,
+            55.68973
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/tyne-and-wear/tyne-and-wear-latest.osm.pbf",
+            "sha256": "756461100748a2c9d76ff6c8374a3c52e9aa374a6398ee36fd0262396ab217ca",
+            "bytes": 19717346,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:16:19.622219+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/tyne-and-wear/tyne-and-wear-latest.osm.pbf",
+        "planned_bytes": 19717346,
+        "received_bytes": 19717346,
+        "get_content_length": 19717346,
+        "etag": "\"12cdce2-663f74f6b25ae\"",
+        "last_modified": "Fri, 01 Jan 2027 00:35:00 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/tyne-and-wear/updates",
+        "sha256": "756461100748a2c9d76ff6c8374a3c52e9aa374a6398ee36fd0262396ab217ca",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "merseyside",
+      "target_cities": 17,
+      "parts": [
+        {
+          "name": "merseyside",
+          "bounds": [
+            -3.74648,
+            52.677330000000005,
+            -2.08333,
+            54.295809999999996
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/merseyside/merseyside-latest.osm.pbf",
+            "sha256": "49123cfc16b9031d8debb2731075ab75eca0a5d667c9c76dbc10cafbd2f65fdb",
+            "bytes": 25777448,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:15:54.518266+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/merseyside/merseyside-latest.osm.pbf",
+        "planned_bytes": 25777448,
+        "received_bytes": 25777448,
+        "get_content_length": 25777448,
+        "etag": "\"1895528-663f74da4a137\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:30 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/merseyside/updates",
+        "sha256": "49123cfc16b9031d8debb2731075ab75eca0a5d667c9c76dbc10cafbd2f65fdb",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "praha",
+      "target_cities": 23,
+      "parts": [
+        {
+          "name": "praha",
+          "bounds": [
+            13.650509999999999,
+            49.36116,
+            15.22974,
+            50.78333
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/czech-republic/praha/praha-latest.osm.pbf",
+            "sha256": "73b994fae89e532d9a3efb580261cb9617f3d3b0b5236eb975ab9508b44f6d8b",
+            "bytes": 45398617,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:17:10.922228+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/czech-republic/praha/praha-latest.osm.pbf",
+        "planned_bytes": 45398617,
+        "received_bytes": 45398617,
+        "get_content_length": 45398617,
+        "etag": "\"2b4ba59-663f6f008c66b\"",
+        "last_modified": "Fri, 01 Jan 2027 00:08:20 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/czech-republic/praha/updates",
+        "sha256": "73b994fae89e532d9a3efb580261cb9617f3d3b0b5236eb975ab9508b44f6d8b",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "lancashire",
+      "target_cities": 20,
+      "parts": [
+        {
+          "name": "lancashire",
+          "bounds": [
+            -3.6999999999999997,
+            52.900240000000004,
+            -1.51851,
+            54.71835
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/lancashire/lancashire-latest.osm.pbf",
+            "sha256": "9ed502b571f134d4aff731144bd1978dd2e84588d63ac54f0963ac1ea9a3d693",
+            "bytes": 43488521,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:17:15.109952+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/lancashire/lancashire-latest.osm.pbf",
+        "planned_bytes": 43488521,
+        "received_bytes": 43488521,
+        "get_content_length": 43488521,
+        "etag": "\"2979509-663f74f538aa7\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:59 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/lancashire/updates",
+        "sha256": "9ed502b571f134d4aff731144bd1978dd2e84588d63ac54f0963ac1ea9a3d693",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "kent",
+      "target_cities": 23,
+      "parts": [
+        {
+          "name": "kent",
+          "bounds": [
+            -0.47679000000000005,
+            50.43169,
+            2.09185,
+            52.09206
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/kent/kent-latest.osm.pbf",
+            "sha256": "e32400bb56223c1ec89f456c6c9cb997128eb730c38589cdd08f030fdd228fcb",
+            "bytes": 54964127,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:17:11.372838+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/kent/kent-latest.osm.pbf",
+        "planned_bytes": 54964127,
+        "received_bytes": 54964127,
+        "get_content_length": 54964127,
+        "etag": "\"346af9f-663f74d7e48ba\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:28 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/kent/updates",
+        "sha256": "e32400bb56223c1ec89f456c6c9cb997128eb730c38589cdd08f030fdd228fcb",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "west-midlands",
+      "target_cities": 24,
+      "parts": [
+        {
+          "name": "west-midlands",
+          "bounds": [
+            -2.81889,
+            51.75656,
+            -0.86217,
+            53.26806
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-midlands/west-midlands-latest.osm.pbf",
+            "sha256": "bc6efbc5aed97ddd31fe058a178319060e9f3d19a914ec454ba8d4deb1a327ce",
+            "bytes": 60282476,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:19:15.637300+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/west-midlands/west-midlands-latest.osm.pbf",
+        "planned_bytes": 60282476,
+        "received_bytes": 60282476,
+        "get_content_length": 60282476,
+        "etag": "\"397d66c-663f74b72c02a\"",
+        "last_modified": "Fri, 01 Jan 2027 00:33:54 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/west-midlands/updates",
+        "sha256": "bc6efbc5aed97ddd31fe058a178319060e9f3d19a914ec454ba8d4deb1a327ce",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "noord-holland",
+      "target_cities": 35,
+      "parts": [
+        {
+          "name": "noord-holland",
+          "bounds": [
+            3.96048,
+            51.57333,
+            5.89167,
+            53.60988
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/netherlands/noord-holland/noord-holland-latest.osm.pbf",
+            "sha256": "ca4cb6e2e7c3bd5839e7231861f9bb053fdf89898adcf168396a05aed43e1d4f",
+            "bytes": 191445449,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:20:15.482586+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/netherlands/noord-holland/noord-holland-latest.osm.pbf",
+        "planned_bytes": 191445449,
+        "received_bytes": 191445449,
+        "get_content_length": 191445449,
+        "etag": "\"b6939c9-663f70a2c556a\"",
+        "last_modified": "Fri, 01 Jan 2027 00:15:39 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/netherlands/noord-holland/updates",
+        "sha256": "ca4cb6e2e7c3bd5839e7231861f9bb053fdf89898adcf168396a05aed43e1d4f",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "galicia",
+      "target_cities": 22,
+      "parts": [
+        {
+          "name": "galicia",
+          "bounds": [
+            -9.64094,
+            41.52476,
+            -6.90602,
+            44.15175
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/spain/galicia/galicia-latest.osm.pbf",
+            "sha256": "2a8aed0d10d58ccf16f42a5558474d21ca5d52dea792005e6382d1b62e5ba0bf",
+            "bytes": 113230815,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:20:44.034936+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/spain/galicia/galicia-latest.osm.pbf",
+        "planned_bytes": 113230815,
+        "received_bytes": 113230815,
+        "get_content_length": 113230815,
+        "etag": "\"6bfc3df-663f76ba63bdd\"",
+        "last_modified": "Fri, 01 Jan 2027 00:42:54 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/spain/galicia/updates",
+        "sha256": "2a8aed0d10d58ccf16f42a5558474d21ca5d52dea792005e6382d1b62e5ba0bf",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "pomorskie",
+      "target_cities": 22,
+      "parts": [
+        {
+          "name": "pomorskie",
+          "bounds": [
+            16.37872,
+            53.04554,
+            19.676599999999997,
+            55.25568
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/poland/pomorskie/pomorskie-latest.osm.pbf",
+            "sha256": "1d0369bbd7c0d5675431685b1f731e567fae9a98e123dbe5eb12746e86135df1",
+            "bytes": 119567541,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:20:12.952838+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/poland/pomorskie/pomorskie-latest.osm.pbf",
+        "planned_bytes": 119567541,
+        "received_bytes": 119567541,
+        "get_content_length": 119567541,
+        "etag": "\"72074b5-663f756dc8b9f\"",
+        "last_modified": "Fri, 01 Jan 2027 00:37:05 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/poland/pomorskie/updates",
+        "sha256": "1d0369bbd7c0d5675431685b1f731e567fae9a98e123dbe5eb12746e86135df1",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/louisiana",
+      "target_cities": 23,
+      "parts": [
+        {
+          "name": "us-louisiana",
+          "bounds": [
+            -94.40018,
+            28.945770000000003,
+            -89.13117,
+            33.175149999999995
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/louisiana/louisiana-latest.osm.pbf",
+            "sha256": "2dca648b4769e8d418e66a8c961cac391298a6aaa560bace177ace912f529945",
+            "bytes": 148339687,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:24:21.073199+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/north-america/us/louisiana/louisiana-latest.osm.pbf",
+        "planned_bytes": 148339687,
+        "received_bytes": 148339687,
+        "get_content_length": 148339687,
+        "etag": "\"8d77be7-663f709d6ecc3\"",
+        "last_modified": "Fri, 01 Jan 2027 00:15:33 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/north-america/us/louisiana/updates",
+        "sha256": "2dca648b4769e8d418e66a8c961cac391298a6aaa560bace177ace912f529945",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "galicia",
+        "portugal"
+      ],
+      "shared_junction_ids": 592,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "greater-manchester",
+        "lancashire"
+      ],
+      "shared_junction_ids": 234,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "lancashire",
+        "merseyside"
+      ],
+      "shared_junction_ids": 221,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "noord-holland",
+        "zuid-holland"
+      ],
+      "shared_junction_ids": 140,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "greater-london",
+        "kent"
+      ],
+      "shared_junction_ids": 114,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "texas-east-south",
+        "us-louisiana"
+      ],
+      "shared_junction_ids": 84,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-louisiana",
+        "us-mississippi"
+      ],
+      "shared_junction_ids": 82,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "greater-manchester",
+        "merseyside"
+      ],
+      "shared_junction_ids": 49,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_new_source_bytes": 822212027
+}

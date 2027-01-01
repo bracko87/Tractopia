@@ -1,0 +1,22 @@
+import pathlib,zipfile,hashlib,json,sys
+r=pathlib.Path('geo00830');f=r/'final';old=pathlib.Path('geo00827')
+out=pathlib.Path('/mnt/data/Tractopia-GEO-008.30-Balanced-Road-Expansion.zip')
+with zipfile.ZipFile(out,'x',zipfile.ZIP_DEFLATED,compresslevel=5) as z:
+ for p in sorted(f.glob('*.json')):z.write(p,p.name)
+ for p in sorted(r.glob('*.json')):
+  if p.name not in {'eu-catalogue.json','na-catalogue.json'}:z.write(p,'workflow/'+p.name)
+ for p in sorted(r.glob('*.py')):z.write(p,'workflow/'+p.name)
+ z.write(r/'finalize.sh','workflow/finalize.sh')
+ for p in sorted((r/'scripts').glob('*.py')):z.write(p,'verified-geo-scripts/'+p.name)
+ z.write(r/'scripts/requirements.txt','verified-geo-scripts/requirements.txt')
+ for p in sorted((r/'logs').glob('*.log')):z.write(p,'verification/'+p.name)
+ for p in sorted((r/'sources').glob('*.json')):z.write(p,'source-receipts/'+p.name)
+ for p in sorted((r/'prior-graphs').glob('*.json')):z.write(p,'restored-prior-graphs/'+p.name)
+ for p in sorted((r/'fresh-graphs').glob('*.json')):z.write(p,'prepared-graphs/'+p.name)
+ for p in sorted((r/'profile').rglob('*.json')):
+  if p.is_file():z.write(p,'profile/'+str(p.relative_to(r/'profile')))
+ z.write(old/'source-index/geofabrik-index.json','source-index/geofabrik-index.json')
+ z.write(r/'README.md','README.md')
+with zipfile.ZipFile(out) as z:
+ assert z.testzip() is None
+ print('verified',len(z.namelist()),'entries',out.stat().st_size,hashlib.sha256(out.read_bytes()).hexdigest())

@@ -1,0 +1,376 @@
+{
+  "status": "private-offline-candidate-only",
+  "worlds": {
+    "eu": {
+      "catalogue_cities": 6326,
+      "cities_with_any_candidate": 3089,
+      "cities_with_both_directions": 2368,
+      "directed_candidate_corridors": 5099,
+      "largest_component": 319,
+      "activated": 0,
+      "new_city_candidates": 3
+    },
+    "na": {
+      "catalogue_cities": 3078,
+      "cities_with_any_candidate": 2232,
+      "cities_with_both_directions": 1710,
+      "directed_candidate_corridors": 4025,
+      "largest_component": 886,
+      "activated": 0,
+      "new_city_candidates": 67
+    }
+  },
+  "baseline_pack_count": 359,
+  "total_pack_count": 372,
+  "old_packs_byte_identical": true,
+  "new_directed_corridors": 140,
+  "total_directed_corridors": 9124,
+  "newly_replayed_directions_including_duplicate": 141,
+  "duplicate_alternatives_held": 1,
+  "new_source_count": 6,
+  "raw_source_bytes": 812163881,
+  "source_selection": [
+    {
+      "world": "eu",
+      "source_id": "kujawsko-pomorskie",
+      "country": "PL",
+      "region": "Kujawsko Pomorskie",
+      "url": "https://download.geofabrik.de/europe/poland/kujawsko-pomorskie/kujawsko-pomorskie-latest.osm.pbf",
+      "source_bytes": 106603670,
+      "target_cities": 9,
+      "other_country_targets_held": 0,
+      "bounds": [
+        17.35762,
+        51.99817,
+        20.046529999999997,
+        54.13411
+      ],
+      "file_stem": "kujawsko-pomorskie"
+    },
+    {
+      "world": "eu",
+      "source_id": "lubuskie",
+      "country": "PL",
+      "region": "Lubuskie",
+      "url": "https://download.geofabrik.de/europe/poland/lubuskie/lubuskie-latest.osm.pbf",
+      "source_bytes": 63574606,
+      "target_cities": 6,
+      "other_country_targets_held": 2,
+      "bounds": [
+        14.487269999999999,
+        50.96759,
+        16.36702,
+        53.38371
+      ],
+      "file_stem": "lubuskie"
+    },
+    {
+      "world": "eu",
+      "source_id": "opolskie",
+      "country": "PL",
+      "region": "Opolskie",
+      "url": "https://download.geofabrik.de/europe/poland/opolskie/opolskie-latest.osm.pbf",
+      "source_bytes": 55831901,
+      "target_cities": 7,
+      "other_country_targets_held": 0,
+      "bounds": [
+        16.68437,
+        49.671240000000004,
+        18.95056,
+        51.62281
+      ],
+      "file_stem": "opolskie"
+    },
+    {
+      "world": "na",
+      "source_id": "us/wisconsin",
+      "country": "US",
+      "region": "Wisconsin",
+      "url": "https://download.geofabrik.de/north-america/us/wisconsin/wisconsin-latest.osm.pbf",
+      "source_bytes": 297711989,
+      "target_cities": 37,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -92.14849000000001,
+        41.90308,
+        -87.00757999999999,
+        45.60914
+      ],
+      "file_stem": "us-wisconsin"
+    },
+    {
+      "world": "na",
+      "source_id": "us/kentucky",
+      "country": "US",
+      "region": "Kentucky",
+      "url": "https://download.geofabrik.de/north-america/us/kentucky/kentucky-latest.osm.pbf",
+      "source_bytes": 156767663,
+      "target_cities": 19,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -89.25005,
+        36.21561,
+        -82.05905,
+        39.64895
+      ],
+      "file_stem": "us-kentucky"
+    },
+    {
+      "world": "na",
+      "source_id": "us/idaho",
+      "country": "US",
+      "region": "Idaho",
+      "url": "https://download.geofabrik.de/north-america/us/idaho/idaho-latest.osm.pbf",
+      "source_bytes": 131674052,
+      "target_cities": 15,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -117.65017,
+        41.91297,
+        -110.88244999999999,
+        48.36796
+      ],
+      "file_stem": "us-idaho"
+    }
+  ],
+  "seam_reviews": [
+    {
+      "shared_junctions": 198,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "moravskoslezky",
+        "opolskie"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 36,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "kujawsko-pomorskie",
+        "wielkopolskie"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 34,
+      "attempted_pairs": 2,
+      "directed_candidates": 4,
+      "reason": "candidate-only",
+      "pair": [
+        "us-iowa",
+        "us-wisconsin"
+      ],
+      "new_directed_candidates": 4
+    },
+    {
+      "shared_junctions": 23,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "lubuskie",
+        "wielkopolskie"
+      ],
+      "new_directed_candidates": 0
+    },
+    {
+      "shared_junctions": 4,
+      "attempted_pairs": 0,
+      "directed_candidates": 0,
+      "reason": "no-cross-fragment-route",
+      "pair": [
+        "lodzkie",
+        "opolskie"
+      ],
+      "new_directed_candidates": 0
+    }
+  ],
+  "profile_results": [
+    {
+      "region": "kujawsko-pomorskie",
+      "profile_t": "8",
+      "target_count": 9,
+      "standalone_target_ids": [
+        "4478",
+        "4487",
+        "4499",
+        "4503"
+      ],
+      "direct_anchor_directions": 0,
+      "standalone_directions": 5,
+      "seams": [
+        {
+          "shared_junctions": 9,
+          "reason": "merged-profile-only",
+          "attempted_pairs": 6,
+          "possible_pairs": 48,
+          "directions": 0,
+          "accepted_pairs": 0,
+          "left_anchor_count": 4,
+          "right_anchor_count": 12,
+          "existing_anchor": {
+            "attempted_pairs": 0,
+            "possible_pairs": 0,
+            "directions": 0,
+            "accepted_pairs": 0,
+            "left_anchor_count": 16,
+            "right_anchor_count": 0
+          },
+          "other_region": "lodzkie"
+        },
+        {
+          "shared_junctions": 113,
+          "reason": "merged-profile-only",
+          "attempted_pairs": 30,
+          "possible_pairs": 76,
+          "directions": 0,
+          "accepted_pairs": 0,
+          "left_anchor_count": 4,
+          "right_anchor_count": 19,
+          "existing_anchor": {
+            "attempted_pairs": 0,
+            "possible_pairs": 0,
+            "directions": 0,
+            "accepted_pairs": 0,
+            "left_anchor_count": 23,
+            "right_anchor_count": 0
+          },
+          "other_region": "wielkopolskie"
+        }
+      ]
+    },
+    {
+      "region": "lubuskie",
+      "profile_t": "8",
+      "target_count": 6,
+      "standalone_target_ids": [
+        "4365",
+        "4370",
+        "4393",
+        "4436"
+      ],
+      "direct_anchor_directions": 0,
+      "standalone_directions": 6,
+      "seams": [
+        {
+          "shared_junctions": 0,
+          "reason": "no-identical-shared-junction-or-coordinate-conflict",
+          "other_region": "lodzkie"
+        },
+        {
+          "shared_junctions": 262,
+          "reason": "merged-profile-only",
+          "attempted_pairs": 2,
+          "possible_pairs": 76,
+          "directions": 4,
+          "accepted_pairs": 2,
+          "left_anchor_count": 4,
+          "right_anchor_count": 19,
+          "existing_anchor": {
+            "attempted_pairs": 0,
+            "possible_pairs": 0,
+            "directions": 0,
+            "accepted_pairs": 0,
+            "left_anchor_count": 23,
+            "right_anchor_count": 0
+          },
+          "other_region": "wielkopolskie"
+        }
+      ]
+    },
+    {
+      "region": "opolskie",
+      "profile_t": "8",
+      "target_count": 7,
+      "standalone_target_ids": [
+        "4398",
+        "4463",
+        "4502"
+      ],
+      "direct_anchor_directions": 0,
+      "standalone_directions": 4,
+      "seams": [
+        {
+          "shared_junctions": 39,
+          "reason": "merged-profile-only",
+          "attempted_pairs": 20,
+          "possible_pairs": 36,
+          "directions": 0,
+          "accepted_pairs": 0,
+          "left_anchor_count": 3,
+          "right_anchor_count": 12,
+          "existing_anchor": {
+            "attempted_pairs": 0,
+            "possible_pairs": 0,
+            "directions": 0,
+            "accepted_pairs": 0,
+            "left_anchor_count": 15,
+            "right_anchor_count": 0
+          },
+          "other_region": "lodzkie"
+        },
+        {
+          "shared_junctions": 32,
+          "reason": "merged-profile-only",
+          "attempted_pairs": 22,
+          "possible_pairs": 57,
+          "directions": 0,
+          "accepted_pairs": 0,
+          "left_anchor_count": 3,
+          "right_anchor_count": 19,
+          "existing_anchor": {
+            "attempted_pairs": 0,
+            "possible_pairs": 0,
+            "directions": 0,
+            "accepted_pairs": 0,
+            "left_anchor_count": 22,
+            "right_anchor_count": 0
+          },
+          "other_region": "wielkopolskie"
+        }
+      ]
+    }
+  ],
+  "profile_new_target_cities": 11,
+  "profile_only_after_generic_expansion": 9,
+  "profile_new_directions_replayed": 19,
+  "profile_raw_tag_rechecks": [
+    {
+      "profile": "8",
+      "region": "kujawsko-pomorskie",
+      "raw_ways_checked": 5402,
+      "replayed_corridors": 5
+    },
+    {
+      "profile": "8",
+      "region": "lubuskie",
+      "raw_ways_checked": 2933,
+      "replayed_corridors": 6
+    },
+    {
+      "region": "lubuskie",
+      "seam": "wielkopolskie-seam-pack.json",
+      "replayed_corridors": 4
+    },
+    {
+      "profile": "8",
+      "region": "opolskie",
+      "raw_ways_checked": 3024,
+      "replayed_corridors": 4
+    }
+  ],
+  "selected_rest_fuel_records": 3566,
+  "offline_tests_passed": 56,
+  "remaining_city_gaps": 4083,
+  "windows_postgresql_acceptance": "not-run",
+  "catalogue_sha256": "80eb3db9482ee520b1614afabd3971076083e5b555e268cf655bcbaa49defda0",
+  "baseline_package_sha256": "3bc496de1fc5875122460a03f185afa15fb2be2ee01ac7c3802193811f83ec19",
+  "profile_baseline_package_sha256": "fe1a2ccce4a131e843fae6e0099d5f4bff8b68fdb322c9c0878efc49450a10b6",
+  "profile_seams_baseline_package_sha256": "050f06c8ed78c714a9488f6262f182a73701a36b597ef16890d44a65ff82e86e",
+  "activation": 0
+}

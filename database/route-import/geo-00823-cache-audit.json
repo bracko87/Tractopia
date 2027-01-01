@@ -1,0 +1,34 @@
+{
+  "status": "previous-cache-preserved",
+  "reclaimed_bytes": 0,
+  "raw_cache_scope": "temporary working storage; no guarantee of long-term raw retention",
+  "downloaded": [
+    {
+      "file_stem": "us-iowa.osm.pbf",
+      "bytes": 135228447
+    },
+    {
+      "file_stem": "surrey.osm.pbf",
+      "bytes": 43690590
+    },
+    {
+      "file_stem": "west-yorkshire.osm.pbf",
+      "bytes": 54936787
+    },
+    {
+      "file_stem": "essex.osm.pbf",
+      "bytes": 50563661
+    },
+    {
+      "file_stem": "hertfordshire.osm.pbf",
+      "bytes": 40222231
+    },
+    {
+      "file_stem": "durham.osm.pbf",
+      "bytes": 24060792
+    }
+  ],
+  "old_cache_deleted": false,
+  "available_persistent_bytes": 331911168,
+  "available_workspace_bytes_at_packaging": 331907072
+}

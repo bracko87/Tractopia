@@ -1,0 +1,9 @@
+# GEO-008.23 — Compact-road expansion, private review
+All routes are offline candidates on real sourced OSM geometry. No activation, deployment, database migration or changes to main. OSM attribution: © OpenStreetMap contributors; ODbL 1.0; https://www.openstreetmap.org/copyright.
+
+- Reviewed 6 fresh official source sizes and selected 6 compact regions in England and Iowa, with 101 pending catalogue city targets. One bounded targeted-anchor retry recovered 15 additional candidate cities without expanding road classes. 6 of 6 sources processed, 348,702,508 verified fresh-source bytes. 10 exact shared-junction seam reviews returned 20 new retained directions.
+- No existing raw extracts deleted. New extracts retained in temporary working cache; durable snapshot retention is not guaranteed. Prepared graphs, route packs and source receipts retained in the private workspace/package.
+- Preserved 286 byte-identical route packs and 8,365 prior directions; 191 unique new directions, 8,556 total. 193 new replays passed; 8,884 prior replay records retained. 2 alternatives held.
+- 98 newly linked city candidates (EU 78, NA 20); 4,995 of 9,404 cities have at least one candidate (previously 4,897); EU 2,856, NA 2,139; 3,820 have both inbound and outbound candidates. 6,146 cities examined; 3,271 selected rest/fuel records, not approved for play.
+- 4,409 cities lack candidate directions. 687 gaps remain in prepared regions; 4,378 gaps map to 255 source groups; 31 need source-boundary review. Largest weak components EU 319, NA 807; neither world is fully connected. Candidate road endpoints are not verified city-centre access; truck restrictions, overnight access and cross-component routes still held.
+- 40 offline geography tests and 21 isolated backend/PostgreSQL tests passed. Map page remains on the review branch; no new candidate roads activated. Windows localhost installation not changed or tested directly.

@@ -1,0 +1,671 @@
+{
+  "status": "offline-compact-expansion",
+  "prior_pack_count": 286,
+  "new_download_budget_bytes": 419430400,
+  "planned_new_download_bytes": 348702508,
+  "max_source_bytes": 157286400,
+  "selected": [
+    {
+      "world": "eu",
+      "source_id": "durham",
+      "country": "GB",
+      "region": "Durham",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/durham/durham-latest.osm.pbf",
+      "source_bytes": 24060792,
+      "target_cities": 12,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.4816,
+        53.87429,
+        -0.56028,
+        55.517959999999995
+      ],
+      "file_stem": "durham",
+      "tiles": [
+        {
+          "name": "durham",
+          "bounds": [
+            -2.4816,
+            53.87429,
+            -0.56028,
+            55.517959999999995
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "durham",
+        "target_cities": 12,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/durham/durham-latest.osm.pbf",
+        "bytes": 24060792,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"16f2378-663f74f399ddf\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:57 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "hertfordshire",
+      "country": "GB",
+      "region": "Hertfordshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/hertfordshire/hertfordshire-latest.osm.pbf",
+      "source_bytes": 40222231,
+      "target_cities": 16,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -1.21528,
+        50.98898,
+        0.8086800000000001,
+        52.62938
+      ],
+      "file_stem": "hertfordshire",
+      "tiles": [
+        {
+          "name": "hertfordshire",
+          "bounds": [
+            -1.21528,
+            50.98898,
+            0.8086800000000001,
+            52.62938
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "hertfordshire",
+        "target_cities": 16,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/hertfordshire/hertfordshire-latest.osm.pbf",
+        "bytes": 40222231,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"265be17-663f74890c4b4\"",
+        "last_modified": "Fri, 01 Jan 2027 00:33:05 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "essex",
+      "country": "GB",
+      "region": "Essex",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/essex/essex-latest.osm.pbf",
+      "source_bytes": 50563661,
+      "target_cities": 20,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -0.53842,
+        50.82566,
+        1.93437,
+        52.59194
+      ],
+      "file_stem": "essex",
+      "tiles": [
+        {
+          "name": "essex",
+          "bounds": [
+            -0.53842,
+            50.82566,
+            1.93437,
+            52.59194
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "essex",
+        "target_cities": 20,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/essex/essex-latest.osm.pbf",
+        "bytes": 50563661,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"3038a4d-663f74e7b9506\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:45 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "surrey",
+      "country": "GB",
+      "region": "Surrey",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/surrey/surrey-latest.osm.pbf",
+      "source_bytes": 43690590,
+      "target_cities": 16,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -1.4505400000000002,
+        50.52423,
+        0.57111,
+        52.081579999999995
+      ],
+      "file_stem": "surrey",
+      "tiles": [
+        {
+          "name": "surrey",
+          "bounds": [
+            -1.4505400000000002,
+            50.52423,
+            0.57111,
+            52.081579999999995
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "surrey",
+        "target_cities": 16,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/surrey/surrey-latest.osm.pbf",
+        "bytes": 43690590,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"29aaa5e-663f74ed4a217\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:50 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "eu",
+      "source_id": "west-yorkshire",
+      "country": "GB",
+      "region": "West Yorkshire",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-yorkshire/west-yorkshire-latest.osm.pbf",
+      "source_bytes": 54936787,
+      "target_cities": 19,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -2.55664,
+        52.99904,
+        -0.6626899999999999,
+        54.52561
+      ],
+      "file_stem": "west-yorkshire",
+      "tiles": [
+        {
+          "name": "west-yorkshire",
+          "bounds": [
+            -2.55664,
+            52.99904,
+            -0.6626899999999999,
+            54.52561
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "eu",
+        "source_id": "west-yorkshire",
+        "target_cities": 19,
+        "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-yorkshire/west-yorkshire-latest.osm.pbf",
+        "bytes": 54936787,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"34644d3-663f74e0fee32\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:38 GMT",
+        "probe_status": "complete"
+      }
+    },
+    {
+      "world": "na",
+      "source_id": "us/iowa",
+      "country": "US",
+      "region": "Iowa",
+      "url": "https://download.geofabrik.de/north-america/us/iowa/iowa-latest.osm.pbf",
+      "source_bytes": 135228447,
+      "target_cities": 18,
+      "other_country_targets_held": 0,
+      "bounds": [
+        -97.05031000000001,
+        40.37001,
+        -90.88016999999999,
+        43.80357
+      ],
+      "file_stem": "us-iowa",
+      "tiles": [
+        {
+          "name": "us-iowa",
+          "bounds": [
+            -97.05031000000001,
+            40.37001,
+            -90.88016999999999,
+            43.80357
+          ]
+        }
+      ],
+      "head_receipt": {
+        "world": "na",
+        "source_id": "us/iowa",
+        "target_cities": 18,
+        "url": "https://download.geofabrik.de/north-america/us/iowa/iowa-latest.osm.pbf",
+        "bytes": 135228447,
+        "http_status": "HTTP/2 200 ",
+        "etag": "\"80f6c1f-663f7838e2d10\"",
+        "last_modified": "Fri, 01 Jan 2027 00:49:35 GMT",
+        "probe_status": "complete"
+      }
+    }
+  ],
+  "source_size_probes": 6,
+  "selection_note": "Five compact English regions and Iowa; fresh HEAD validation. Raw extracts temporarily retained separately; persistent graphs and evidence unchanged.",
+  "storage_free_bytes_before": 429813760,
+  "target_recovery": [
+    {
+      "world": "eu",
+      "source_id": "durham",
+      "targets": 2,
+      "linked": 2,
+      "held": 0,
+      "audit": {
+        "target_cities": 2,
+        "attempted_pairs": 2,
+        "newly_linked_targets": 2,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "hertfordshire",
+      "targets": 7,
+      "linked": 2,
+      "held": 5,
+      "audit": {
+        "target_cities": 7,
+        "attempted_pairs": 2,
+        "newly_linked_targets": 2,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "essex",
+      "targets": 3,
+      "linked": 3,
+      "held": 0,
+      "audit": {
+        "target_cities": 3,
+        "attempted_pairs": 3,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "surrey",
+      "targets": 7,
+      "linked": 3,
+      "held": 4,
+      "audit": {
+        "target_cities": 7,
+        "attempted_pairs": 4,
+        "newly_linked_targets": 3,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "eu",
+      "source_id": "west-yorkshire",
+      "targets": 5,
+      "linked": 5,
+      "held": 0,
+      "audit": {
+        "target_cities": 5,
+        "attempted_pairs": 11,
+        "newly_linked_targets": 5,
+        "required_connector_way_count": 0,
+        "anchor_radius_m": 2500,
+        "max_route_m": 150000,
+        "candidate_only": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/iowa",
+      "targets": 0,
+      "linked": 0,
+      "status": "no-new-targets"
+    }
+  ],
+  "preparation_status": [
+    {
+      "world": "eu",
+      "source_id": "durham",
+      "target_cities": 12,
+      "parts": [
+        {
+          "name": "durham",
+          "bounds": [
+            -2.4816,
+            53.87429,
+            -0.56028,
+            55.517959999999995
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/durham/durham-latest.osm.pbf",
+            "sha256": "c2fb7728726cb80a2706c1cad123261de995207a9a21353bb491ff958d7011a9",
+            "bytes": 24060792,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:30:24.903458+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/durham/durham-latest.osm.pbf",
+        "planned_bytes": 24060792,
+        "received_bytes": 24060792,
+        "get_content_length": 24060792,
+        "etag": "\"16f2378-663f74f399ddf\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:57 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/durham/updates",
+        "sha256": "c2fb7728726cb80a2706c1cad123261de995207a9a21353bb491ff958d7011a9",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "hertfordshire",
+      "target_cities": 16,
+      "parts": [
+        {
+          "name": "hertfordshire",
+          "bounds": [
+            -1.21528,
+            50.98898,
+            0.8086800000000001,
+            52.62938
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/hertfordshire/hertfordshire-latest.osm.pbf",
+            "sha256": "5169b696f857b7b35c03741b67e0ce3ab976aab8c12dea76a4a5e7e5ac933598",
+            "bytes": 40222231,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:30:27.700827+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/hertfordshire/hertfordshire-latest.osm.pbf",
+        "planned_bytes": 40222231,
+        "received_bytes": 40222231,
+        "get_content_length": 40222231,
+        "etag": "\"265be17-663f74890c4b4\"",
+        "last_modified": "Fri, 01 Jan 2027 00:33:05 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/hertfordshire/updates",
+        "sha256": "5169b696f857b7b35c03741b67e0ce3ab976aab8c12dea76a4a5e7e5ac933598",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "essex",
+      "target_cities": 20,
+      "parts": [
+        {
+          "name": "essex",
+          "bounds": [
+            -0.53842,
+            50.82566,
+            1.93437,
+            52.59194
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/essex/essex-latest.osm.pbf",
+            "sha256": "b348ab4a390ea78731f2c29d1cd2134f183cd2294bc92db96e58a86e48a8e3c9",
+            "bytes": 50563661,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:30:35.482666+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/essex/essex-latest.osm.pbf",
+        "planned_bytes": 50563661,
+        "received_bytes": 50563661,
+        "get_content_length": 50563661,
+        "etag": "\"3038a4d-663f74e7b9506\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:45 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/essex/updates",
+        "sha256": "b348ab4a390ea78731f2c29d1cd2134f183cd2294bc92db96e58a86e48a8e3c9",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "surrey",
+      "target_cities": 16,
+      "parts": [
+        {
+          "name": "surrey",
+          "bounds": [
+            -1.4505400000000002,
+            50.52423,
+            0.57111,
+            52.081579999999995
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/surrey/surrey-latest.osm.pbf",
+            "sha256": "46b7c13eff195ed9242ddf42422a18c6227c3446cec36faf8b5e2af034878bd5",
+            "bytes": 43690590,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:32:00.470366+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/surrey/surrey-latest.osm.pbf",
+        "planned_bytes": 43690590,
+        "received_bytes": 43690590,
+        "get_content_length": 43690590,
+        "etag": "\"29aaa5e-663f74ed4a217\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:50 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/surrey/updates",
+        "sha256": "46b7c13eff195ed9242ddf42422a18c6227c3446cec36faf8b5e2af034878bd5",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "eu",
+      "source_id": "west-yorkshire",
+      "target_cities": 19,
+      "parts": [
+        {
+          "name": "west-yorkshire",
+          "bounds": [
+            -2.55664,
+            52.99904,
+            -0.6626899999999999,
+            54.52561
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-yorkshire/west-yorkshire-latest.osm.pbf",
+            "sha256": "72188f3131d86f21bfed2cff9bb3568ab8b9a41db8fe55e1e896f362a681fd48",
+            "bytes": 54936787,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:31:22.427967+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/europe/united-kingdom/england/west-yorkshire/west-yorkshire-latest.osm.pbf",
+        "planned_bytes": 54936787,
+        "received_bytes": 54936787,
+        "get_content_length": 54936787,
+        "etag": "\"34644d3-663f74e0fee32\"",
+        "last_modified": "Fri, 01 Jan 2027 00:34:38 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/europe/united-kingdom/england/west-yorkshire/updates",
+        "sha256": "72188f3131d86f21bfed2cff9bb3568ab8b9a41db8fe55e1e896f362a681fd48",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    },
+    {
+      "world": "na",
+      "source_id": "us/iowa",
+      "target_cities": 18,
+      "parts": [
+        {
+          "name": "us-iowa",
+          "bounds": [
+            -97.05031000000001,
+            40.37001,
+            -90.88016999999999,
+            43.80357
+          ],
+          "status": "processed",
+          "reason": null,
+          "source": {
+            "url": "https://download.geofabrik.de/north-america/us/iowa/iowa-latest.osm.pbf",
+            "sha256": "43f882edb59842df12ae40224a2428de894dbd540876ce886ce8f46cf7061f22",
+            "bytes": 135228447,
+            "snapshot": "2026-12-31T21:24:20Z",
+            "attribution": "© OpenStreetMap contributors",
+            "licence": "ODbL 1.0",
+            "terms": "https://www.openstreetmap.org/copyright",
+            "retrieved_processing_time_utc": "2027-01-01T01:35:34.382444+00:00"
+          }
+        }
+      ],
+      "download_receipt": {
+        "source_url": "https://download.geofabrik.de/north-america/us/iowa/iowa-latest.osm.pbf",
+        "planned_bytes": 135228447,
+        "received_bytes": 135228447,
+        "get_content_length": 135228447,
+        "etag": "\"80f6c1f-663f7838e2d10\"",
+        "last_modified": "Fri, 01 Jan 2027 00:49:35 GMT",
+        "snapshot": "2026-12-31T21:24:20Z",
+        "replication_base_url": "https://download.geofabrik.de/north-america/us/iowa/updates",
+        "sha256": "43f882edb59842df12ae40224a2428de894dbd540876ce886ce8f46cf7061f22",
+        "status": "complete-source"
+      },
+      "status": "processed"
+    }
+  ],
+  "seam_plan": [
+    {
+      "pair": [
+        "greater-london",
+        "surrey"
+      ],
+      "shared_junction_ids": 274,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "greater-london",
+        "hertfordshire"
+      ],
+      "shared_junction_ids": 266,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "us-iowa",
+        "us-minnesota"
+      ],
+      "shared_junction_ids": 173,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "essex",
+        "greater-london"
+      ],
+      "shared_junction_ids": 146,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "durham",
+        "tyne-and-wear"
+      ],
+      "shared_junction_ids": 123,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "south-dakota",
+        "us-iowa"
+      ],
+      "shared_junction_ids": 96,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "essex",
+        "hertfordshire"
+      ],
+      "shared_junction_ids": 78,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "greater-manchester",
+        "west-yorkshire"
+      ],
+      "shared_junction_ids": 24,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "lancashire",
+        "west-yorkshire"
+      ],
+      "shared_junction_ids": 18,
+      "status": "seam-review-only"
+    },
+    {
+      "pair": [
+        "kent",
+        "surrey"
+      ],
+      "shared_junction_ids": 16,
+      "status": "seam-review-only"
+    }
+  ],
+  "actual_new_source_bytes": 348702508
+}
